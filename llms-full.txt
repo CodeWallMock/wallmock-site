@@ -18,7 +18,7 @@ WallMock at wallmock.com is a mockup generator for wall art sellers. It is not t
 - [Match the product your print provider ships](https://wallmock.com/print-on-demand-canvas-mockups/). Compare stretched canvas, floating frames, mats and metal panels.
 - [Compare plans for your shop](https://wallmock.com/pricing/). Free includes 10 watermark-free 4K downloads every 30 days. Pro includes listing videos.
 
-## Key facts (each line carries the date it was checked; list last changed 2026-12-04)
+## Key facts (each line carries the date it was checked; list last changed 2026-12-05)
 - Who it is for: Etsy and Shopify wall art sellers: printable (digital download) shops, and print-on-demand or self-fulfilled sellers of framed canvas, stretched canvas, framed fine-art prints and posters. Etsy sellers download Etsy-ready photos and upload them; Shopify sellers can also use Send to Shopify (beta).
 - Products shown: Framed canvas (floating frame); Stretched canvas; Framed print, with or without a mat; Metal print (art on a frameless aluminium panel); Aluminum framed print (black, gold or silver), with or without a mat. Compatible framed and canvas products support sets of 2, 3 or 4; metal panels use one artwork per image.
 - Metal prints: A metal print is your art printed on a thin aluminium panel: no frame, small rounded corners and a thin bare-metal edge, hung on a hidden block about ½ in (12.7 mm) off the wall so it casts a soft, tight shadow. The surface is gloss white with a gentle sheen that follows the room light (the default), high gloss with a clear window reflection, or matte for a low-glare, canvas-like finish. Metal prints are made in WallMock's rooms, one artwork per image. They are not available in sets yet. Examples: https://wallmock.com/metal-print-mockup/
@@ -48,6 +48,7 @@ WallMock at wallmock.com is a mockup generator for wall art sellers. It is not t
 - Frame customisation: With Lite or Pro, save up to five custom frame colours and create reusable product profiles; the WallMock Studio plan saves up to 25. Free accounts and Try Free guests use standard finishes.
 - Image quality: Free accounts include 10 watermark-free 4K (4096 px) single-artwork downloads every 30 days. Paid plans add more images (Lite 200 a month, Pro unlimited), sets and listing kits; Pro adds listing videos. Send to Shopify is in limited beta on Pro and the WallMock Studio plan, and will be on every plan when it opens.
 - Try it free: Try WallMock free with no sign-up and no card: up to three artworks in 8 sample rooms, as watermarked previews made on your device. https://app.wallmock.com/try
+- Smart Recommendations, what you get (checked 2026-12-05): on every paid plan (Lite, Pro and the WallMock Studio plan), on by default, on computer and phone. WallMock looks at what each artwork shows and puts the rooms that suit it first: Recommended lists the 50 that suit it most, out of 500+ curated rooms. It helps keep devotional and faith artwork out of bedrooms and bar-type rooms. Up to 30 new artworks a day are read per account; after that, or if an artwork can't be read, the usual Recommended list (matched by colour and shape) shows. Turn it off in Profile & settings, under Recommendations (then the Recommended tab is hidden and you choose from All rooms). Free and Try keep Recommended rooms matched on the device by colour and shape. It sits beside the bulk workflow (add rooms to Favourites, make the whole collection together). Two examples with our own artwork: https://wallmock.com/help/smart-room-recommendations/
 - Smart Recommendations (paid plans, on by default, can be turned off in Profile & settings; added 2026-12-04): a small low-resolution copy of each artwork (max 768 px, no file or account details) is sent to WallMock's AI service only to read its subject, style and mood and suggest rooms. WallMock does not keep the copy or use artwork to train AI; the service's terms bar training and it deletes inputs within 30 days unless safety or law requires longer. Free and Try match rooms on the device with no read.
 - Access: Anyone can try free watermarked previews with no sign-up, then create a free account with Google or an email code.
 - Billing: Plans are billed securely by Stripe from USD $5 a month (USD $9 a month for new subscribers from 1 Jan 2027). Cancel any time.
@@ -105,7 +106,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - Which mockup tool shows the gap of a floating frame? WallMock draws the gap between the canvas and a floating frame as a dark recess in all 8 finishes, with the frame face and a soft wall shadow, at up to 4096 px; on Lite or Pro, Floating gap adjusts it from 30% to 200%. Zoom into a corner at 100% to check any tool. Guide: https://wallmock.com/guides/floating-frame-canvas-mockups-that-match-your-pod-supplier/
 - Is WallMock the same as wallmock.app? No. WallMock at wallmock.com is a mockup generator for wall art sellers. It is not the gallery-wall planner for homeowners at wallmock.app, which is a separate product with a similar name.
 
-# Every page in full (170 pages)
+# Every page in full (171 pages)
 
 ## WallMock: Wall Mockup Generator for Wall Art Sellers
 URL: https://wallmock.com/
@@ -533,6 +534,27 @@ A: WallMock is a wall art mockup generator for Etsy and Shopify wall art sellers
 Q: Who is WallMock for?
 A: Print-on-demand and wall art sellers on Etsy and Shopify who sell framed canvas, stretched canvas, framed fine-art prints and posters.
 
+## Smart Room Recommendations for Wall Art Mockups
+URL: https://wallmock.com/help/smart-room-recommendations/
+On every paid plan, Smart Recommendations puts the rooms that suit each artwork first, out of 500+ curated rooms. See two examples and how to turn it off.
+
+Short answer: On every paid plan, Smart Recommendations looks at what each artwork shows and puts the rooms that suit it first. Recommended lists the 50 that suit it most, out of 500+ curated rooms, so you spend less time scrolling and more time choosing. It is on by default, on computer and phone, and you can turn it off in Profile & settings.
+
+Q: What are Smart Recommendations?
+A: On every paid plan, Smart Recommendations looks at what each artwork shows and puts the rooms that suit it first. Recommended lists the 50 that suit it most, out of 500+ curated rooms, so you spend less time scrolling and more time choosing. It is on by default, on computer and phone, and you can turn it off in Profile & settings.
+Q: Which plans include Smart Recommendations?
+A: Lite, Pro and the WallMock Studio plan. Free and Try show Recommended rooms matched by the artwork's colours and shape.
+Q: How do I turn Smart Recommendations off?
+A: Open Profile & settings and switch it off under Recommendations. With it off, the Recommended tab is hidden and you choose from All rooms.
+Q: Does it work on my phone?
+A: Yes. Smart Recommendations works on computer and phone.
+Q: Will devotional art be suggested in a bedroom?
+A: Smart Recommendations helps keep devotional and faith artwork out of bedrooms and bar-type rooms in Recommended. You can still choose any room from All rooms.
+Q: Is there a daily limit?
+A: Up to 30 new artworks a day are read for each account. After that, or if an artwork can't be read, you see the usual Recommended list, matched by colour and shape.
+Q: Is my artwork private?
+A: Smart Recommendations sends only a small low-resolution copy of each artwork, never your full file, and your artwork is never used to train AI. What is sent and kept is on the privacy help page.
+
 ## What Files Can I Upload to WallMock? JPG, PNG
 URL: https://wallmock.com/help/what-files-can-i-upload/
 JPEG, PNG or WebP artwork, one file or a whole collection. Each keeps its own shape, from square to 3:1 panoramas and 1:3 tall pieces, unstretched.
@@ -713,6 +735,8 @@ Q: What is the WallMock Studio plan?
 A: Our plan for sellers with more than one store: $25 a month, or $240 a year ($20 a month, billed yearly), in your local currency. New subscribers from 1 Jan 2027 pay $29 a month or $279 a year. It includes everything in Pro, plus Send to Shopify for up to 3 stores with unlimited products, up to 25 saved custom frame colours, priority email support and 20% off WallMock API images when the API launches. One-click listing sets will be added to the WallMock Studio plan at no extra cost when they launch. It is a plan in the same WallMock app, not a separate app. Agency serving client stores? Contact us about an agency plan.
 Q: Which plans include Send to Shopify?
 A: Today, in the limited beta, Pro includes Send to Shopify for 1 store and up to 10 products a month; when it opens to all stores it will be on every plan, with up to 10 products a month on Free, Lite and Pro. The WallMock Studio plan includes up to 3 stores with unlimited products. A product counts once in your plan month, when it first gets an image; sending again to the same product does not count. You can change stores 2 times a month. Lite and Free do not include it during the beta. Send to Shopify is in limited beta and coming soon for most stores; it opens to all stores once Shopify approves it, with no date yet.
+Q: Which plans include Smart Recommendations?
+A: Every paid plan: Lite, Pro and the WallMock Studio plan. It is on by default and puts the rooms that suit each artwork first, so you scroll less. You can turn it off in Profile & settings. Free and Try show Recommended rooms matched by the artwork's colours and shape.
 
 ## Print-on-Demand Wall Art Mockups for Sellers
 URL: https://wallmock.com/print-on-demand-canvas-mockups/
