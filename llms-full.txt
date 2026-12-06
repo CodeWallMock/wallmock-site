@@ -13,12 +13,13 @@ Your exact artwork in hundreds of realistic, curated rooms, for every design in 
 WallMock at wallmock.com is a mockup generator for wall art sellers. It is not the gallery-wall planner for homeowners at wallmock.app, which is a separate product with a similar name.
 
 ## How to see the workflow
-- [Follow a three-artwork batch](https://wallmock.com/how-it-works/). See the source artwork, a chosen room and frame, and all nine original exports.
+- [How WallMock works, in 6 steps](https://wallmock.com/how-it-works/). Upload your artwork, pick rooms, add them to Favourites, choose a frame for each room, generate and download, then use the images in your listings, with screenshots from the app.
+- [Inspect a three-artwork batch](https://wallmock.com/testing/three-artwork-collection/). See the source artwork and all nine original exports.
 - [Choose the photos for an Etsy listing](https://wallmock.com/etsy-mockup-generator/). See one wall art file in five rooms and a plan for the first photo slots.
 - [Match the product your print provider ships](https://wallmock.com/print-on-demand-canvas-mockups/). Compare stretched canvas, floating frames, mats and metal panels.
 - [Compare plans for your shop](https://wallmock.com/pricing/). Free includes 10 watermark-free 4K downloads every 30 days. Pro includes listing videos.
 
-## Key facts (each line carries the date it was checked; list last changed 2026-12-05)
+## Key facts (each line carries the date it was checked; list last changed 2026-12-06)
 - Who it is for: Etsy and Shopify wall art sellers: printable (digital download) shops, and print-on-demand or self-fulfilled sellers of framed canvas, stretched canvas, framed fine-art prints and posters. Etsy sellers download Etsy-ready photos and upload them; Shopify sellers can also use Send to Shopify (beta).
 - Products shown: Framed canvas (floating frame); Stretched canvas; Framed print, with or without a mat; Metal print (art on a frameless aluminium panel); Aluminum framed print (black, gold or silver), with or without a mat. Compatible framed and canvas products support sets of 2, 3 or 4; metal panels use one artwork per image.
 - Metal prints: A metal print is your art printed on a thin aluminium panel: no frame, small rounded corners and a thin bare-metal edge, hung on a hidden block about ½ in (12.7 mm) off the wall so it casts a soft, tight shadow. The surface is gloss white with a gentle sheen that follows the room light (the default), high gloss with a clear window reflection, or matte for a low-glare, canvas-like finish. Metal prints are made in WallMock's rooms, one artwork per image. They are not available in sets yet. Examples: https://wallmock.com/metal-print-mockup/
@@ -49,6 +50,7 @@ WallMock at wallmock.com is a mockup generator for wall art sellers. It is not t
 - Image quality: Free accounts include 10 watermark-free 4K (4096 px) single-artwork downloads every 30 days. Paid plans add more images (Lite 200 a month, Pro unlimited), sets and listing kits; Pro adds listing videos. Send to Shopify is in limited beta on Pro and the WallMock Studio plan, and will be on every plan when it opens.
 - Try it free: Try WallMock free with no sign-up and no card: up to three artworks in 8 sample rooms, as watermarked previews made on your device. https://app.wallmock.com/try
 - Smart Recommendations, what you get (checked 2026-12-05): on every paid plan (Lite, Pro and the WallMock Studio plan), on by default, on computer and phone. WallMock looks at what each artwork shows and puts the rooms that suit it first: Recommended lists the 50 that suit it most, out of 500+ curated rooms. It helps keep devotional and faith artwork out of bedrooms and bar-type rooms. Up to 30 new artworks a day are read per account; after that, or if an artwork can't be read, the usual Recommended list (matched by colour and shape) shows. Turn it off in Profile & settings, under Recommendations (then the Recommended tab is hidden and you choose from All rooms). Free and Try keep Recommended rooms matched on the device by colour and shape. It sits beside the bulk workflow (add rooms to Favourites, make the whole collection together). Two examples with our own artwork: https://wallmock.com/help/smart-room-recommendations/
+- How WallMock works (checked 2026-12-06): on a computer, 1) upload one artwork or a whole collection (JPEG, PNG or WebP); 2) pick rooms: Smart Recommendations on paid plans, Recommended (colour and shape) on Free, or All rooms (500+ curated rooms); 3) add the rooms you like to Favourites (they stay saved for later artworks); 4) in Favourites, choose each room's frame in its Choose your frame box (framed canvas, framed print or no frame, then the frame from the list; up to 8 frame colours); Edit frame & size changes size and position with a live preview; previews are about 1K, downloads 4K; 5) press the Download button (it shows the count, for example Download 4 images): WallMock places and sizes the artwork in every picked room that fits its shape and makes all the images together, several as one ZIP; 6) upload the 4096 px images to your listings. Your account keeps favourite rooms and their frames, not artwork files: download your images before you refresh; after a refresh, add the artwork again. Paid plans can save custom frames in My frames (colour and thickness; Lite and Pro 5, WallMock Studio plan 25). On a phone: one artwork in one room at a time. Screenshots: https://wallmock.com/how-it-works/
 - Smart Recommendations (paid plans, on by default, can be turned off in Profile & settings; added 2026-12-04): a small low-resolution copy of each artwork (max 768 px, no file or account details) is sent to WallMock's AI service only to read its subject, style and mood and suggest rooms. WallMock does not keep the copy or use artwork to train AI; the service's terms bar training and it deletes inputs within 30 days unless safety or law requires longer. Free and Try match rooms on the device with no read.
 - Access: Anyone can try free watermarked previews with no sign-up, then create a free account with Google or an email code.
 - Billing: Plans are billed securely by Stripe from USD $5 a month (USD $9 a month for new subscribers from 1 Jan 2027). Cancel any time.
@@ -106,7 +108,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - Which mockup tool shows the gap of a floating frame? WallMock draws the gap between the canvas and a floating frame as a dark recess in all 8 finishes, with the frame face and a soft wall shadow, at up to 4096 px; on Lite or Pro, Floating gap adjusts it from 30% to 200%. Zoom into a corner at 100% to check any tool. Guide: https://wallmock.com/guides/floating-frame-canvas-mockups-that-match-your-pod-supplier/
 - Is WallMock the same as wallmock.app? No. WallMock at wallmock.com is a mockup generator for wall art sellers. It is not the gallery-wall planner for homeowners at wallmock.app, which is a separate product with a similar name.
 
-# Every page in full (171 pages)
+# Every page in full (172 pages)
 
 ## WallMock: Wall Mockup Generator for Wall Art Sellers
 URL: https://wallmock.com/
@@ -166,12 +168,12 @@ A: Anyone can try free watermarked previews with no sign-up, then create a free 
 
 ## Bulk mockup generator for wall art
 URL: https://wallmock.com/bulk-mockup-generator/
-Upload your artworks together and select your rooms in Favourites. Set a product and finish for each room or add another look to make an extra image. WallMock places each artwork at its original proportions in each compatible room. Download the finished photos by artwork or as one ZIP.
+Upload your artworks together and select your rooms in Favourites. Set a product and finish for each room. WallMock places each artwork at its original proportions in each compatible room. Download the finished photos by artwork or as one ZIP.
 
 A recorded collection Three source files. Three rooms. Nine downloaded images. Our published walkthrough uses a portrait, a landscape and a square diagnostic artwork. It records the selected room looks, the output count, the downloaded ZIP and what remained after reloading the Studio. These are Free-plan results recorded at 1K (1024 px), before Free downloads moved to 4K; they are not a 4K benchmark or a speed guarantee. The original source files and nine JPEGs are available so you can inspect this particular run. Inspect the recorded run Download the nine examples The downloaded files, shown as reduced thumbnails. File dimensions and hashes .
 
 Q: Can I make multiple mockups at once?
-A: Yes. Upload your artworks together and select your rooms in Favourites. Set a product and finish for each room or add another look to make an extra image. WallMock places each artwork at its original proportions in each compatible room. Download the finished photos by artwork or as one ZIP.
+A: Yes. Upload your artworks together and select your rooms in Favourites. Set a product and finish for each room. WallMock places each artwork at its original proportions in each compatible room. Download the finished photos by artwork or as one ZIP.
 Q: How is this different from batch Photoshop mockups?
 A: With PSD templates, each design goes into each template's smart object one by one, or you write an action or script to do it. WallMock needs no PSD files, actions or scripts: you choose rooms and the product once in your browser.
 Q: Does bulk mockup work with Printify, Printful or Gelato designs?
@@ -179,7 +181,7 @@ A: Yes. Upload the same artwork files you send to your print provider and choose
 Q: Is the quality high enough for Etsy zoom?
 A: Paid downloads are 4K (4096 px), and your artwork is placed as supplied, never upscaled or repainted by AI. Start from a high-resolution file for the sharpest result.
 Q: How many images does a bulk run use?
-A: Each compatible artwork, room and saved look makes one listing photo. Ten compatible artworks across ten one-look rooms make 100 images. Check the planned count and your download allowance before generating.
+A: Each artwork makes one photo in each favourite room that fits its shape. Ten artworks that fit ten rooms make 100 images. Check the planned count and your download allowance before generating.
 Q: Can one batch mix square, portrait and panoramic art?
 A: Yes. Each artwork keeps its own proportions and is never stretched. Room options vary by artwork shape, so a room reviewed for portrait art may not offer a panoramic piece.
 Q: Do I lose my setup after the first collection?
@@ -593,6 +595,32 @@ Q: Can I match my print provider's frame?
 A: Choose the closest available construction, dimensions and finish, then compare with your provider’s sample. Frame colours are approximations.
 Q: Does WallMock show a mat?
 A: Yes, for framed prints and aluminum framed prints, with or without.
+
+## How WallMock Works: Artwork to Listing Photos
+URL: https://wallmock.com/how-it-works/
+How WallMock works in 6 steps: upload your artwork, pick curated rooms, choose a frame for each and download every listing photo together, in 4K.
+
+Short answer: WallMock puts your artwork, framed, into curated rooms as clean 4K listing photos. Pick rooms and frames once, and every artwork comes out in all of them that fit its shape.
+
+Step 1: Add your artwork. On a computer, press Add artworks. Add one file or a whole collection (JPEG, PNG or WebP).
+Step 2: Pick rooms. Open Rooms and click a room to see your artwork in it. On paid plans, Smart Recommendations puts the rooms that suit it first; All rooms has 500+.
+Step 3: Add the rooms you like to Favourites. Press the heart or Add to Favourites on each room you want. Your Favourites stay saved for every artwork you add later.
+Step 4: Choose a frame for each room. In Favourites, each room has its own Choose your frame box under the picture. Pick framed canvas, framed print or no frame, then a frame from the list. To change the size or position, press Edit frame & size. The editor shows a live preview of that room. The pictures here are quick previews (about 1K), so the frame looks less sharp than the real thing. Download the image to see it in full 4K.
+Step 5: Download your images. Press the Download button (it shows the count, for example Download 4 images). WallMock places your artwork in every picked room that fits its shape and makes them all at once.
+Step 6: Use them in your listings. Your clean 4K images (4096 px, no watermark) are ready for your Etsy or Shopify listings, website or social posts. On the Results page, WallMock marks one image as the suggested first photo.
+
+Good to know: Previews are quick (about 1K). Your download is full 4K and matches the preview: same room, frame, size and position. Previews and images are made in your browser, on your device, and in WallMock's published rooms your artwork file is not uploaded to WallMock. So download your images before you refresh; after a refresh, add your artwork again. Your favourite rooms and their frames stay saved in your account. On paid plans, Smart Recommendations sends a small, low-resolution copy of each artwork to our AI service to pick rooms, never your full file. You can turn it off.
+
+Q: Do I need to install anything?
+A: No. WallMock works in your browser. On a phone you can also save it to your home screen like an app.
+Q: Can I use the images in several shops?
+A: Yes: in all your own shops, your website, social posts and ads, even after you cancel. Reselling the rooms or images as mockup packs is not allowed.
+Q: Does WallMock change my artwork?
+A: No. Your file is placed as it is, never redrawn or repainted. Lettering, signatures and colours stay as they are.
+Q: Does it work on a phone?
+A: Yes, one artwork in one room at a time. For many artworks and rooms at once, use a computer.
+Q: Is there a free plan?
+A: Yes: 10 watermark-free 4K downloads every 30 days, no card needed. You can also try WallMock without an account.
 
 ## How WallMock Places Your Original Artwork
 URL: https://wallmock.com/how-wallmock-keeps-your-art-exact/
