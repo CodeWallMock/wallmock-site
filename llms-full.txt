@@ -1,6 +1,6 @@
 # WallMock
 
-> WallMock is a bulk wall art mockup generator for print-on-demand, framed art and printable shops. Add several artworks at once, choose rooms and frame styles, and download 4K listing photos grouped by artwork.
+> WallMock is a wall art mockup generator for artists and print-on-demand sellers on Etsy and Shopify. Choose a frame for each room, from floating frames for canvas to wood or aluminium frames for prints. WallMock places the artwork automatically and makes 4K listing photos in batches without Photoshop.
 
 Upload your artworks together, save rooms in Favourites and choose a product and frame finish for each. WallMock fits each artwork to the room at its original proportions and makes one photo for each compatible artwork, room and look. Download photos by artwork or as one ZIP. The recorded demo exported 25 images using five artworks and five rooms. https://wallmock.com/bulk-mockup-generator/#bulk-walkthrough
 
