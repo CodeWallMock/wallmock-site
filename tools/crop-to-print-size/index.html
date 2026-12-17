@@ -23,8 +23,9 @@
 <link rel="stylesheet" href="/site.css?v=5">
 <link rel="stylesheet" href="/public-theme.css?v=1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WallMock","item":"https://wallmock.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://wallmock.com/tools/"},{"@type":"ListItem","position":3,"name":"Crop image for print","item":"https://wallmock.com/tools/crop-to-print-size/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Crop image for print","url":"https://wallmock.com/tools/crop-to-print-size/","description":"Free tool to crop an image for print: 8 × 10, 2:3, 3:4, 5:7, 11 × 14, square, A4 or 3:1 panorama, at full resolution, with the print size at 300 DPI. Nothing uploaded.","applicationCategory":"UtilitiesApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://wallmock.com/tools/crop-to-print-size/","availability":"https://schema.org/InStock"},"publisher":{"@id":"https://wallmock.com/#org"},"dateModified":"2026-11-01"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Crop image for print","url":"https://wallmock.com/tools/crop-to-print-size/","description":"Free tool to crop an image for print: 8 × 10, 2:3, 3:4, 5:7, 11 × 14, square, A4 or 3:1 panorama, at full resolution, with the print size at 300 DPI. Nothing uploaded.","applicationCategory":"UtilitiesApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://wallmock.com/tools/crop-to-print-size/","availability":"https://schema.org/InStock"},"publisher":{"@id":"https://wallmock.com/#org"},"dateModified":"2026-12-17"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I crop an image to 8 × 10?","acceptedAnswer":{"@type":"Answer","text":"Choose the 4:5 shape: 8 × 10 is 4:5, like 4 × 5, 16 × 20 and 24 × 30. The cropper draws the largest 4:5 box your image holds; move it to frame the art, then download. A 2:3 file loses about 16.7% of its height to an 8 × 10 crop."}},{"@type":"Question","name":"Does cropping lower the quality of my art?","acceptedAnswer":{"@type":"Answer","text":"No. The crop keeps the original pixels at full resolution; it only removes the edges. It does leave fewer pixels, so the largest size you can print sharply gets smaller. PNG avoids further lossy compression; JPEG at quality 95 makes a smaller file. Browser export converts colour and removes metadata, as described below."}},{"@type":"Question","name":"What shape is an A4 print?","acceptedAnswer":{"@type":"Answer","text":"All A sizes share one shape, 1:√2 (about 1:1.414). One ISO A crop prints at A5, A4, A3, A2, A1 or A0; only the size changes."}},{"@type":"Question","name":"Why is 8 × 10 a different shape from 8 × 12?","acceptedAnswer":{"@type":"Answer","text":"8 × 10 is 4:5 and 8 × 12 is 2:3. Most cameras and many artworks are 2:3, so they fit 8 × 12, 12 × 18 and 24 × 36 without cropping, but lose part of the image at 8 × 10 or 16 × 20."}},{"@type":"Question","name":"Is my image uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The image is opened and cropped in your browser, and the download is made on your device. Nothing is sent anywhere."}},{"@type":"Question","name":"Can I crop a 3:1 panorama?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose the 1:3 panorama shape and Landscape for a 3:1 crop, such as 12 × 36 or 20 × 60 inches; Portrait gives a tall 1:3 crop."}}]}</script>
+<link rel="stylesheet" href="/assets/tools/ratio-examples.css?v=2">
 </head>
 <body class="">
 <a class="skip" href="#main">Skip to content</a>
@@ -36,13 +37,15 @@
 <main id="main">
 
 <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">WallMock</a></li><li><a href="/tools/">Free tools</a></li><li aria-current="page">Crop image for print</li></ol></nav></div>
-<section class="wrap tool-head">
+<div class="wrap seller-work">
+<div class="seller-tool">
+<section class="seller-title">
   <p class="eyebrow">Free tool</p>
   <h1>Crop image for print</h1>
   <p class="answer"><strong>Short answer:</strong> choose a print shape, such as 4:5 for 8 × 10 or 2:3 for 12 × 18, and the cropper draws the largest box of that shape your image holds. Move or resize it, see how big it prints at 300 DPI, and download the crop at full resolution as a PNG or JPEG. A 4000 × 6000 px file cropped to 8 × 10 keeps 4000 × 5000 px. Your image never leaves your device.</p>
 </section>
 
-<section class="wrap tool" aria-labelledby="tool-h">
+<section class="tool" aria-labelledby="tool-h">
   <h2 id="tool-h" class="sr">Crop your image</h2>
 
   <form class="tool-form" id="ctp" novalidate>
@@ -68,15 +71,34 @@
     <div class="table-scroll narrow"><table class="res"><tbody id="ctp-rows"><tr><th scope="row">Crop</th><td>4,000 × 5,000 px (20 MP), 4:5 portrait</td></tr><tr><th scope="row">Largest print at 300 DPI</th><td>13.3 × 16.7 in (33.9 × 42.3 cm)</td></tr><tr><th scope="row">Largest print at 150 DPI</th><td>26.7 × 33.3 in (67.7 × 84.7 cm)</td></tr><tr><th scope="row">Common 4:5 sizes at 300 DPI</th><td>4 × 5 in, 8 × 10 in</td></tr><tr><th scope="row">Common 4:5 sizes at 150 DPI</th><td>4 × 5 in, 8 × 10 in, 16 × 20 in, 24 × 30 in</td></tr></tbody></table></div>
     <p class="sr" id="ctp-live" aria-live="polite"></p>
   </div>
-  <div class="cta-row tool-bridge"><a class="btn ghost" href="https://app.wallmock.com/try?src=site-tools-crop-to-print-size&amp;utm_source=wallmock.com&amp;utm_medium=tool&amp;utm_campaign=crop-to-print-size">See this ratio framed on a wall: free preview</a></div>
 </section>
+</div>
+<aside class="ratio-promo" aria-labelledby="next-h">
+  <div class="ratio-shots seller-wide-pair">
+    <figure>
+      <img src="/assets/thumbs/w480/mockups/premium/panoramic-3x1-framed-canvas-white-floating-frame-bedroom-blush-dawn-lake.webp" alt="Wide lake panorama in a white floating frame in a bedroom." width="480" height="360" decoding="async">
+      <figcaption>White frame</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/thumbs/w480/mockups/premium/panoramic-3x1-stretched-canvas-living-room-blush-dawn-lake.webp" alt="The same panorama on stretched canvas in a living room." width="480" height="360" decoding="async">
+      <figcaption>Stretched canvas</figcaption>
+    </figure>
+  </div>
+  <div class="ratio-invite">
+    <p class="eyebrow">Made with WallMock</p>
+    <h2 id="next-h">Show the crop you actually sell</h2>
+    <p>Save your crop, then open it in WallMock. Show Etsy buyers the same composition as a framed canvas and a stretched canvas in two different rooms.</p>
+    <p class="ratio-offer"><strong>10 watermark-free 4K downloads every 30 days.</strong> Choose from 500+ rooms for your first 10 downloads, then 8 free rooms. No card required.</p>
+    <div class="ratio-actions">
+      <a class="btn" href="https://app.wallmock.com/create?src=site-crop-free">Create a free account <span aria-hidden="true">→</span></a>
+      <a class="ratio-try" href="https://app.wallmock.com/try?src=site-crop-try">Preview without signing up</a>
+    </div>
+  </div>
+</aside>
+</div>
+<div class="wrap seller-related"><a class="ratio-guide" href="/canvas-print-mockup-generator/">Canvas print mockup generator</a> <a class="ratio-guide" href="/bulk-mockup-generator/">See how bulk mockups work</a></div>
 
-<section class="band soft tool-next" aria-labelledby="next-h"><div class="wrap split">
-  <div><p class="eyebrow">Then show it on a wall</p><h2 id="next-h">Show each size on a wall</h2><p>Once each crop is ready, show buyers the shape and size in a room. WallMock places your exact artwork in 500+ curated rooms as a framed canvas, stretched canvas or framed print, including 3:1 panoramas, for a whole collection at once.</p>
-  <div class="cta-row"><a class="btn" href="https://app.wallmock.com/try?src=site-tools-crop-to-print-size">Try it free</a><a class="btn ghost" href="/canvas-print-mockup-generator/">Canvas print mockup generator</a></div>
-  <p class="small">Try WallMock free with no sign-up and no card: up to three artworks in 8 sample rooms, as watermarked previews made on your device.</p></div>
-  <figure class="strip example"><img src="/assets/mockups/premium/panoramic-3x1-framed-canvas-natural-oak-floating-frame-bedroom-mountains.webp" alt="A long panoramic painting of misty blue mountains in a natural oak floating frame hangs above a dark wood headboard between two glowing bedside lamps." width="1600" height="1198" loading="lazy" decoding="async"><figcaption><strong>Example made with WallMock:</strong> a misty mountain panorama as a 3:1 framed canvas in a natural oak floating frame above a dark wood headboard. The artwork is placed as supplied, not redrawn.</figcaption></figure>
-</div></section>
+
 
 <section class="wrap guide-text">
 <h2>Which shape for which print size</h2>
@@ -106,7 +128,7 @@
 </main>
 <footer class="foot"><div class="wrap">
 <div class="foot-cols"><div><h2>Product</h2><ul><li><a href="/">Wall art mockup generator</a></li><li><a href="/features/">All features</a></li><li><a href="/etsy-mockup-generator/">Etsy mockup generator</a></li><li><a href="/poster-mockup-generator/">Poster mockup generator</a></li><li><a href="/frame-mockup-generator/">Frame mockup generator</a></li><li><a href="/frame-finishes/">Frame colour mockups</a></li><li><a href="/metal-print-mockup/">Metal print mockup</a></li><li><a href="/metal-frame-mockup/">Metal frame mockup</a></li><li><a href="/api/">Mockup API (early access)</a></li><li><a href="/integrations/shopify/">Send to Shopify (beta)</a></li><li><a href="/partners/">Partner pilots (print labs)</a></li><li><a href="/framed-canvas-mockup-generator/">Floating frame canvas mockup</a></li><li><a href="/canvas-print-mockup-generator/">Canvas print mockup generator</a></li><li><a href="/print-on-demand-canvas-mockups/">POD wall art mockup generator</a></li><li><a href="/wall-art-mockup-examples/">Mockup examples (full size)</a></li><li><a href="/gallery-wall-mockup-generator/">Gallery wall mockup generator</a></li><li><a href="/bulk-mockup-generator/">Bulk mockup generator</a></li><li><a href="/printable-wall-art-mockup-generator/">Printable wall art mockups</a></li><li><a href="/panoramic-wall-art-mockup/">Panoramic and tall art mockups</a></li><li><a href="/free-canvas-mockup-generator/">Free canvas mockup generator</a></li><li><a href="/mockup-generator-for-artists/">Mockup generator for artists</a></li><li><a href="/rooms/">Rooms by type</a></li><li><a href="/compare/">Compare mockup tools</a></li><li><a href="/compare/wallmock-vs-wallmockup/">WallMockup alternative</a></li><li><a href="/compare/placeit-alternative/">Placeit alternative</a></li><li><a href="/pricing/">Pricing</a></li></ul></div><div><h2>Free tools</h2><ul><li><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a></li><li><a href="/tools/etsy-photo-checker/">Etsy listing photo checker</a></li><li><a href="/tools/wall-art-size-comparison-chart/">Size comparison chart maker</a></li><li><a href="/tools/art-color-palette/">Art colour palette generator</a></li><li><a href="/tools/print-resolution-checker/">Print resolution checker</a></li><li><a href="/tools/print-size-calculator/">Print size calculator</a></li><li><a href="/tools/aspect-ratio-calculator/">Aspect ratio calculator</a></li><li><a href="/tools/print-size-converter/">Print size converter</a></li><li><a href="/tools/crop-to-print-size/">Crop image for print</a></li><li><a href="/tools/printable-size-pack/">Printable size pack maker</a></li><li><a href="/tools/panorama-triptych-split/">Triptych split calculator</a></li><li><a href="/tools/frame-size-chart/">Standard frame sizes chart</a></li><li><a href="/tools/frame-mat-calculator/">Frame and mat size calculator</a></li><li><a href="/tools/art-size-over-sofa/">Art size over a sofa</a></li><li><a href="/tools/gallery-wall-spacing/">Gallery wall spacing calculator</a></li><li><a href="/tools/gallery-wall-layout-planner/">Gallery wall layout planner</a></li><li><a href="/tools/">All 16 free tools</a></li></ul></div><div><h2>Guides</h2><ul><li><a href="/guides/how-to-make-wall-art-mockups-for-etsy/">How to make wall art mockups for Etsy</a></li><li><a href="/guides/">All guides</a></li></ul></div><div><h2>WallMock</h2><ul><li><a href="/about/">About WallMock</a></li><li><a href="/story/">Why I built WallMock</a></li><li><a href="/editorial-policy/">How we write our guides</a></li><li><a href="/testing/">Testing and examples</a></li><li><a href="/help/">Help</a></li><li><a href="/help/is-wallmock-the-same-as-wallmock-app/">WallMock vs wallmock.app</a></li><li><a href="/how-wallmock-keeps-your-art-exact/">How we keep your art exact</a></li><li><a href="/whats-new/">What&#39;s new</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/refunds/">Refund policy</a></li><li><a href="mailto:hello@wallmock.com">hello@wallmock.com</a></li></ul></div></div>
-<p class="foot-note">Anyone can try free watermarked previews with no sign-up, then create a free account with Google or an email code. Rooms are curated, digitally staged interiors reviewed by WallMock. Updated 2026-11-01.</p>
+<p class="foot-note">Anyone can try free watermarked previews with no sign-up, then create a free account with Google or an email code. Rooms are curated, digitally staged interiors reviewed by WallMock. Updated 2026-12-17.</p>
 </div></footer>
 <script type="module" src="/assets/tools/crop-to-print-size.js?v=1"></script>
 <script>(function(){try{var K="wm-utm",s=sessionStorage,u=JSON.parse(s.getItem(K)||"null");if(!u){u={};new URLSearchParams(location.search).forEach(function(v,n){if((/^utm_(source|medium|campaign|term|content)$/.test(n)&&/^[\w .~-]{1,100}$/.test(v)||/^(gclid|gbraid|wbraid)$/.test(n)&&/^[A-Za-z0-9_-]{20,200}$/.test(v)))u[n]=v});if(Object.keys(u).length)s.setItem(K,JSON.stringify(u))}var k=Object.keys(u);if(!k.length)return;document.querySelectorAll('a[href^="https://app.wallmock.com"]').forEach(function(a){var x=new URL(a.href);k.forEach(function(n){if(!x.searchParams.has(n))x.searchParams.set(n,u[n])});a.href=x.toString()})}catch(e){}})()</script>

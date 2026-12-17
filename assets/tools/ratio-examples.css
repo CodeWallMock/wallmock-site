@@ -57,3 +57,40 @@
   .ratio-shots figcaption{font-size:12px;bottom:6px;left:6px}
   .ratio-shots{aspect-ratio:1.68}
 }
+
+/* Free tools share the example card. Keep the tool and its results first in reading order. */
+.seller-work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;margin-block:28px 24px}
+.seller-work .tool{padding:0}
+.seller-title h1{font-size:clamp(34px,3.5vw,50px);margin:0 0 16px}
+.seller-title .answer{margin:0 0 20px;font-size:16px;line-height:1.5;max-width:none}
+.seller-work .tool-form{grid-template-columns:minmax(0,1fr);gap:12px}
+.seller-work .tool-form>*{min-width:0}
+.seller-work .px,.seller-work .file,.seller-work fieldset,.seller-work .table-scroll{border-radius:12px}
+.seller-work .px select,.seller-work .px input,.seller-work .px textarea{border-radius:6px}
+.seller-work .tool{overflow-wrap:anywhere}
+.seller-work .tool :is(img,select,input){max-width:100%}
+.seller-work .ratio-shots{aspect-ratio:1.85}
+.seller-work .seller-wide-pair{aspect-ratio:2.65}
+.seller-work .seller-wide-pair img{object-position:50% 35%}
+.seller-work .seller-single img{object-position:50% 24%}
+.seller-work .ratio-invite h2{font-size:clamp(26px,2.2vw,33px)}
+.seller-related{display:flex;flex-wrap:wrap;gap:0 24px;padding:0 0 10px;border-bottom:1px solid var(--line)}
+.seller-hub{margin-bottom:var(--step)}
+.seller-hub .lede{margin:18px 0 24px}
+.seller-links{display:grid;max-width:32rem}
+.seller-links a{border-top:1px solid var(--line);font-weight:600;text-decoration:none;padding:14px 0}
+.seller-links a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+.seller-links a:last-child{color:var(--accent)}
+#tools-list{scroll-margin-top:110px}
+@media(max-width:960px){
+  .seller-work{grid-template-columns:minmax(0,1fr);max-width:680px}
+  .seller-work .ratio-shots{max-height:none}
+  .seller-work .ratio-actions a{justify-content:center}
+  .seller-related{max-width:680px}
+}
+@media(max-width:540px){
+  .seller-work{margin-top:18px}
+  .seller-work .px{padding:12px}
+  .seller-work .seller-portrait{aspect-ratio:1.68}
+  .seller-work .seller-wide-pair figcaption{font-size:11px;line-height:1.1;padding:5px 6px}
+}
