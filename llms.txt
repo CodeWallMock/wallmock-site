@@ -1,6 +1,6 @@
 # WallMock
 
-> WallMock is a wall art mockup generator for artists and print-on-demand sellers on Etsy and Shopify. Choose a frame for each room, from floating frames for canvas to wood or aluminium frames for prints. WallMock places the artwork automatically and makes 4K listing photos in batches without Photoshop.
+> WallMock is a wall art mockup generator for artists, printable shops and print-on-demand sellers on Etsy and Shopify. Anyone can preview their own artwork on a wall with no sign-up. Choose a frame for each room, from floating frames for canvas to wood or aluminium frames for prints. WallMock places the artwork automatically and makes 4K listing photos in batches without Photoshop.
 
 WallMock 5 frame update. Compare 4K details of framed paper prints, slim aluminium and floating canvas. The long-artwork frame width adjustment applies to floating canvas only. https://wallmock.com/wallmock-5/
 
@@ -84,6 +84,8 @@ About WallMock and how facts are checked: https://wallmock.com/about/
 Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App privacy policy: https://app.wallmock.com/privacy
 
 ## Questions
+- What is a wall art mockup? A wall art mockup is a picture of your artwork hanging on the wall of a finished room, so buyers can see how it looks before they order. WallMock shows your file as floating-frame canvas, stretched canvas, a framed print or a metal print in curated rooms.
+- Is there a free wall art mockup generator with no sign-up? Yes. The Try WallMock page shows up to three artworks in 8 sample rooms as watermarked previews, with no account and no card. On most screens you can also press “Use my artwork” at the top of the WallMock homepage for a quick wall preview that stays on your device. A Free account adds 10 watermark-free 4K (4096 px) downloads every 30 days.
 - What is WallMock? WallMock is a bulk wall art mockup generator for print-on-demand, framed art and printable shops. Add several artworks at once, choose rooms and frame styles, and download 4K listing photos grouped by artwork.
 - Who is it for? Sellers on Etsy and Shopify who sell framed canvas, stretched canvas, framed fine-art prints or posters, including print-on-demand shops using Printify, Printful or Gelato, and anyone listing many designs.
 - Is my artwork changed or redrawn? WallMock places your file as it is: it is never redrawn, repainted or upscaled by AI. Every artwork keeps its own proportions; it is never stretched to fit a room.
@@ -111,7 +113,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - Is WallMock the same as wallmock.app? No. WallMock at wallmock.com is a mockup generator for wall art sellers. It is not the gallery-wall planner for homeowners at wallmock.app, which is a separate product with a similar name.
 
 ## Main pages
-- [WallMock: Wall Mockup Generator for Wall Art Sellers](https://wallmock.com/)
+- [Wall Art Mockup Generator: Free Wall Mockups](https://wallmock.com/)
 - [WallMockup & Placeit Alternatives Compared](https://wallmock.com/compare/)
 - [Guides for Wall Art Sellers: Mockups, Etsy, Sizes](https://wallmock.com/guides/)
 - [Free Tools for Wall Art Sellers: Sizes, DPI](https://wallmock.com/tools/)
@@ -122,7 +124,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - [Printable Wall Art Mockup Generator for Etsy](https://wallmock.com/printable-wall-art-mockup-generator/)
 - [Panoramic Wall Art Mockup: True 3:1 to 1:3 Shapes](https://wallmock.com/panoramic-wall-art-mockup/)
 - [Mockup Features: Bulk Runs, Frames, Listing Kits](https://wallmock.com/features/)
-- [Frame Mockup Generator: Framed Prints and Mats](https://wallmock.com/frame-mockup-generator/)
+- [Picture Frame Mockup Generator for Wall Art](https://wallmock.com/frame-mockup-generator/)
 - [Floating Frame Canvas Mockup Generator, 8 Colours](https://wallmock.com/framed-canvas-mockup-generator/)
 - [Free Canvas Mockup Generator: What You Get Free](https://wallmock.com/free-canvas-mockup-generator/)
 - [Gallery Wall Mockup Generator for Sets of 2 to 4](https://wallmock.com/gallery-wall-mockup-generator/)
@@ -147,7 +149,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - [Metal Print Mockup Generator, for Collections](https://wallmock.com/metal-print-mockup/)
 - [Metal Frame Mockup: Aluminium Framed Prints](https://wallmock.com/metal-frame-mockup/)
 - [Art Mockup Generator for Artists: Never Redrawn](https://wallmock.com/mockup-generator-for-artists/)
-- [Framed Poster Mockup Generator: 2:3, 3:4, A Sizes](https://wallmock.com/poster-mockup-generator/)
+- [Poster Mockup Generator for Framed Wall Art](https://wallmock.com/poster-mockup-generator/)
 - [Pricing for Wall Art Sellers: Free to Studio](https://wallmock.com/pricing/)
 - [Print on Demand Wall Art Mockups by Provider](https://wallmock.com/print-on-demand-canvas-mockups/)
 - [Privacy: This Website and the WallMock App](https://wallmock.com/privacy/)
@@ -176,7 +178,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - [Mockup di quadri e tele per vendere arte](https://wallmock.com/it/)
 - [Mockups van schilderijen, posters en lijsten](https://wallmock.com/nl/)
 - [Mockup de quadro e moldura para vender arte](https://wallmock.com/pt-br/)
-- [Wall Mockups by Room: 500+ Rooms](https://wallmock.com/rooms/)
+- [Room Mockups for Wall Art, Prints & Canvas](https://wallmock.com/rooms/)
 
 ## Free tools (16, free, no sign-up, run in the browser: https://wallmock.com/tools/)
 - [Etsy Fee Calculator: Fees, Profit, Break-Even](https://wallmock.com/tools/etsy-fee-calculator/): Every Etsy fee, your profit and your break-even price.
@@ -292,7 +294,7 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 - [WallMockup Alternatives: WallMock vs WallMockup](https://wallmock.com/compare/wallmock-vs-wallmockup/)
 
 ## Rooms
-- [Wall Mockups by Room: 500+ Rooms](https://wallmock.com/rooms/): 258 room pages. Full list: https://wallmock.com/sitemap.xml
+- [Room Mockups for Wall Art, Prints & Canvas](https://wallmock.com/rooms/): 258 room pages. Full list: https://wallmock.com/sitemap.xml
 
 ## Automated access
 

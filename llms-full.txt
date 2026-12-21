@@ -1,6 +1,6 @@
 # WallMock
 
-> WallMock is a wall art mockup generator for artists and print-on-demand sellers on Etsy and Shopify. Choose a frame for each room, from floating frames for canvas to wood or aluminium frames for prints. WallMock places the artwork automatically and makes 4K listing photos in batches without Photoshop.
+> WallMock is a wall art mockup generator for artists, printable shops and print-on-demand sellers on Etsy and Shopify. Anyone can preview their own artwork on a wall with no sign-up. Choose a frame for each room, from floating frames for canvas to wood or aluminium frames for prints. WallMock places the artwork automatically and makes 4K listing photos in batches without Photoshop.
 
 WallMock 5 frame update. Compare 4K details of framed paper prints, slim aluminium and floating canvas. The long-artwork frame width adjustment applies to floating canvas only. https://wallmock.com/wallmock-5/
 
@@ -84,6 +84,8 @@ About WallMock and how facts are checked: https://wallmock.com/about/
 Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App privacy policy: https://app.wallmock.com/privacy
 
 ## Questions
+- What is a wall art mockup? A wall art mockup is a picture of your artwork hanging on the wall of a finished room, so buyers can see how it looks before they order. WallMock shows your file as floating-frame canvas, stretched canvas, a framed print or a metal print in curated rooms.
+- Is there a free wall art mockup generator with no sign-up? Yes. The Try WallMock page shows up to three artworks in 8 sample rooms as watermarked previews, with no account and no card. On most screens you can also press “Use my artwork” at the top of the WallMock homepage for a quick wall preview that stays on your device. A Free account adds 10 watermark-free 4K (4096 px) downloads every 30 days.
 - What is WallMock? WallMock is a bulk wall art mockup generator for print-on-demand, framed art and printable shops. Add several artworks at once, choose rooms and frame styles, and download 4K listing photos grouped by artwork.
 - Who is it for? Sellers on Etsy and Shopify who sell framed canvas, stretched canvas, framed fine-art prints or posters, including print-on-demand shops using Printify, Printful or Gelato, and anyone listing many designs.
 - Is my artwork changed or redrawn? WallMock places your file as it is: it is never redrawn, repainted or upscaled by AI. Every artwork keeps its own proportions; it is never stretched to fit a room.
@@ -112,10 +114,14 @@ Contact: hello@wallmock.com. Terms and refunds: https://wallmock.com/terms/. App
 
 # Every page in full (172 pages)
 
-## WallMock: Wall Mockup Generator for Wall Art Sellers
+## Wall Art Mockup Generator: Free Wall Mockups
 URL: https://wallmock.com/
 WallMock is a bulk wall art mockup generator for print-on-demand, framed art and printable shops. Add several artworks at once, choose rooms and frame styles, and download 4K listing photos grouped by artwork.
 
+Q: What is a wall art mockup?
+A: A wall art mockup is a picture of your artwork hanging on the wall of a finished room, so buyers can see how it looks before they order. WallMock shows your file as floating-frame canvas, stretched canvas, a framed print or a metal print in curated rooms.
+Q: Is there a free wall art mockup generator with no sign-up?
+A: Yes. The Try WallMock page shows up to three artworks in 8 sample rooms as watermarked previews, with no account and no card. On most screens you can also press “Use my artwork” at the top of the WallMock homepage for a quick wall preview that stays on your device. A Free account adds 10 watermark-free 4K (4096 px) downloads every 30 days.
 Q: What is WallMock?
 A: WallMock is a bulk wall art mockup generator for print-on-demand, framed art and printable shops. Add several artworks at once, choose rooms and frame styles, and download 4K listing photos grouped by artwork.
 Q: Who is it for?
@@ -290,7 +296,7 @@ A: No. WallMock runs in your web browser, with no PSD files or smart objects to 
 Q: Does WallMock have a Shopify app, an Etsy integration or an API?
 A: Send to Shopify (beta): connect your Shopify store and your mockups go straight onto your products, hero first, with no downloading or re-uploading. It asks for product-edit permission only and never deletes your photos. In the beta it is on Pro (1 store, up to 10 products a month) and the WallMock Studio plan (up to 3 stores, unlimited products); when it opens to all stores it will be on every plan, with up to 10 products a month on Free, Lite and Pro and unlimited products on the WallMock Studio plan. One-click listing sets will be added to the WallMock Studio plan at no extra cost when they launch. The WallMock API is in early access for print companies and platforms. See integrations.
 
-## Picture Frame Mockup Generator for Prints and Posters
+## Picture Frame Mockup Generator for Wall Art
 URL: https://wallmock.com/frame-mockup-generator/
 Make framed print mockups with wood or aluminium frames, with or without a mat. Compare full-room photos and close views of the frame.
 
@@ -720,7 +726,7 @@ A: Yes. Save your favourite rooms and frame once, add the series, and every artw
 Q: Is it free to try?
 A: Try WallMock free with no sign-up and no card: up to three artworks in 8 sample rooms, as watermarked previews made on your device. A free account adds 10 watermark-free 4K downloads every 30 days; paid plans, from $5 a month ($9 for new subscribers from 1 Jan 2027), add more images.
 
-## Framed Poster Mockup Generator for Wall Art
+## Poster Mockup Generator for Framed Wall Art
 URL: https://wallmock.com/poster-mockup-generator/
 Make framed poster mockups for 2:3, 3:4 and A-series artwork. Show the poster at its original proportions with a frame or mat in the room.
 
