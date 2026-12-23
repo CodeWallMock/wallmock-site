@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://wallmock.com/how-wallmock-keeps-your-art-exact/">
 <meta property="og:image" content="https://wallmock.com/assets/evidence-20261029/framed-print-black-frame-white-mat-home-office-one-line-olive.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="article:modified_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-12-22">
 <meta name="theme-color" content="#121314">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -75,10 +75,10 @@
 <tr><td>Detail match, separate check</td><td>0.998</td><td>0.9927 (lowest)</td><td>Detail matches the file almost exactly</td></tr>
 <tr><td>Average colour difference, separate check</td><td>0.41</td><td>0.715 (highest)</td><td>Recorded colour differences for the compared artwork</td></tr>
 <tr><td>Detail match, WallMock's own check</td><td>0.988</td><td>0.9467 (lowest)</td><td>Similarity recorded for the example set</td></tr>
-<tr><td>Average colour difference, renderer check</td><td>0.85</td><td>1.548 (highest)</td><td>Colour difference recorded for the example set</td></tr>
+<tr><td>Average colour difference, WallMock's own check</td><td>0.85</td><td>1.548 (highest)</td><td>Colour difference recorded for the example set</td></tr>
 <tr><td>Mirror control: a look-alike copy of the file</td><td>0.51</td><td>0.8184 (highest)</td><td>A look-alike scores far lower, so the check can tell your file apart</td></tr>
 </tbody></table></div>
-<p>The lowest renderer score, 0.9467, was one panel of a set; the separate check scored that same panel 0.9981. These are recorded comparisons with different methods, so their numbers differ a little.</p>
+<p>The lowest score in WallMock's own check, 0.9467, was one panel of a set; the separate check scored that same panel 0.9981. These are recorded comparisons with different methods, so their numbers differ a little.</p>
 <p><strong>Could a similar picture pass for the original?</strong> The saved checks also include look-alike versions of single artworks. Across 56 single pieces, the closest look-alike scored 0.8184 at most, while the source artwork scored 0.99 or more. The arch-and-sun artwork is almost symmetrical. Its two examples were checked again at a higher comparison resolution; both the original and repeated results are retained in the ledger.</p>
 <p>The separate check also measured the brightness of each colour channel, red, green and blue, against the file: every one was within 0.1%.</p>
 <p>These numbers describe our published example set. They are not a check the app runs on each image you make, and we don't claim they are. The <a href="/assets/exact-art-evidence.json">measurement ledger</a> links to each measured image and lists its SHA-256 hash, artwork ID, recorded measurements and comparison size. It is a historical example set, not a fresh benchmark or an audit of each export. What is the same for every image is how your file is placed: it is never redrawn, repainted or upscaled by AI.</p></section>

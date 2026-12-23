@@ -489,10 +489,6 @@ html:not([data-scrolled]) .fm-band{opacity:0}
   .ms{flex:0 0 80vw;scroll-snap-align:start}
   .home .ms figcaption{font-size:16px}
 }
-/* seo-14 hero: the frame switcher sits in the room. The kitchen render is behind the finish layers (aligned with the film's own room
-   layer, so the camera move that follows is unchanged); each finish layer shows its whole crop, so the frame, its own wall shadow and
-   the wall join the room without a seam (measured: mean edge difference 1-3 levels of 255). The swatches sit on the plain wall above
-   the frame, so the counter, pears and towel stay in view. */
 .fm-backdrop{display:none}
   :where(.film-on) .fm-backdrop{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none}
   :where(.film-on) .fm-object{filter:none}
@@ -562,8 +558,6 @@ html:not([data-scrolled]) .fm-band{opacity:0}
 .fm-mine{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s;pointer-events:none}
 .film[data-mine] .fm-mine{opacity:clamp(0,1 - var(--t) * 4,1);visibility:visible;transition:opacity .35s ease}
 .mine-plate{position:absolute;left:0;top:0;width:100%;height:70.3593%;max-width:none}
-/* the frame is the rendered frame itself: a ring cut from the hero's own finish layer (its corners, mitres, grain, light and floating gap;
-   tools/rings16.py), drawn with border-image at the render's scale (ring px / 1400 x 78.264cqw), so a wood frame keeps its real grain */
 .mine-fr{position:absolute;box-sizing:content-box;--bt:1.733cqw;--br:1.733cqw;--bb:1.621cqw;--bl:1.677cqw;
   left:0;top:0;transform:translate(calc(var(--tx) - var(--bl)),calc(var(--ty) - var(--bt)));width:var(--aw);height:var(--ah);
   border-style:solid;border-color:transparent;border-width:var(--bt) var(--br) var(--bb) var(--bl);padding:0;background:none;
@@ -577,8 +571,7 @@ html:not([data-scrolled]) .fm-band{opacity:0}
 .film[data-mk="metal"] .mine-fr{--bt:0px;--br:0px;--bb:0px;--bl:0px;border:0;border-image:none;border-radius:.45cqw;
   box-shadow:0 0 0 .1cqw rgba(226,229,233,.75),.25cqw .35cqw .35cqw rgba(30,28,18,.45),.9cqw 1.3cqw 1.7cqw rgba(30,28,18,.34)}
 .film[data-mk="metal"] .mine-art{border-radius:.45cqw}
-/* high gloss: the light the renderer adds for High gloss (the high-gloss render minus the gloss render, a window reflection), screened
-   over the art like light on the panel; the art file itself is untouched */
+/* high gloss: a window reflection, screened over the art like light on the panel; the art file itself is untouched */
 .film[data-mk="metal"] .mine-fr::after{content:"";position:absolute;inset:0;border-radius:.45cqw;pointer-events:none;
   background:url(/assets/home/wall/metal-highgloss-light.webp) 0 0/100% 100% no-repeat;mix-blend-mode:screen}
 .film[data-mk="alu-silver"] .mine-fr{--bt:1.230cqw;--br:1.062cqw;--bb:1.118cqw;--bl:1.286cqw;
