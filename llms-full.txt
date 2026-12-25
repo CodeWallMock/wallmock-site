@@ -1866,12 +1866,26 @@ The rooms are curated, digitally staged interiors. How we check that the artwork
 # What's new in WallMock
 https://wallmock.com/whats-new/
 
-The latest: WallMock 7, with frames that look more real in every room and angled rooms that show your art from the side.
+The latest is WallMock 7: frames that look more real in every room, and angled rooms that show your art from the side. It took nearly six months of work to get here.
 
 ## WallMock 7: December 24, 2026
 
 Angled rooms. Nine rooms where the buyer looks at your art from the side and sees how deep the frame is. Lite opens two, Pro and Studio all of them.
 Better frames everywhere. Warmer gold, richer light on metal, more depth beside the canvas and softer, more natural shadows. If you made photos before this date, make them again to get the new look; your artwork stays the same.
+
+## Nearly six months in the making
+
+Work on WallMock began in July 2026. We built and checked it for almost four months before the first free preview opened on October 26. Since then the app has had more than 50 updates.
+That is more than 100 days of building. Much of it went into things you only notice when they are wrong: a frame corner, the gap beside a canvas, the size of a print above a sofa.
+
+2026 | What we built
+
+July | Your file shown exactly as it is, never redrawn. Favorite rooms, so one choice works for every design. Moving and sizing the art by hand. Sets of two.
+August | More square, portrait and wide rooms, and a filter for the saved rooms that suit the shape of your art.
+September | Frames in your own color. Sets of three and four. Every new room checked edge to edge before it joins the library.
+October | More than 500 curated rooms, closer room crops and room suggestions for each artwork. Then the opening: free previews on the 26th, sign-up and paid plans on the 28th.
+November | WallMock 3 with new wood and metal frames, metal prints, and a second look at every room: we moved the art in about 140 of them.
+December | Better room suggestions, saved collections, a faster Studio, the Shopify app, WallMock 5 and WallMock 7.
 
 ## WallMock for Shopify: December 20, 2026
 
@@ -1899,10 +1913,6 @@ Oak, walnut and espresso with real-looking grain, brushed gold and silver, satin
 - October 26: free previews without an account.
 
 - The room library passed 500 curated rooms.
-
-## Before the opening
-
-July 2026: exact artwork, favorite rooms and sets of two. August: more square, portrait and wide rooms. September: frames in your own color, and sets of three and four.
 
 ## What should come next?
 
