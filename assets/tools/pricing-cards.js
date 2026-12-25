@@ -1,18 +1,20 @@
 // Home/pricing cards use WallMock's server region and the app's shared formatter. Price data is public, approved minor units.
 import { CURRENCIES, fetchPricingRegion, formatMoney } from "/pricing-currency.js?v=2";
 
-// Each plan's price for new subscribers from 1 January 2027, per region (minor units; owner 18 Nov 2026, the same amounts as the app's
-// offers.js OFFERS_2027). Shown as ONE plain dated line under today's price until then, monthly and yearly together (seo-14: never
-// crossed out, no second launch paragraph); every [data-price-later] span is painted below, monthly or annual, in the region's currency.
-const LATER_MONTHLY = Object.freeze({
-  lite: Object.freeze({ usd: 900, eur: 900, gbp: 700, cad: 1200, aud: 1400, inr: 54900, brl: 3590 }),
-  pro: Object.freeze({ usd: 1900, eur: 1900, gbp: 1500, cad: 2500, aud: 2900, inr: 119900, brl: 7990 }),
-  studio: Object.freeze({ usd: 2900, eur: 2900, gbp: 2300, cad: 3800, aud: 4400, inr: 179900, brl: 11990 })
-});
-const LATER_ANNUAL = Object.freeze({
-  lite: Object.freeze({ usd: 7900, eur: 7900, gbp: 6300, cad: 10300, aud: 11900, inr: 499900, brl: 31500 }),
-  pro: Object.freeze({ usd: 17900, eur: 17900, gbp: 14300, cad: 23300, aud: 26900, inr: 1099900, brl: 71900 }),
-  studio: Object.freeze({ usd: 27900, eur: 27900, gbp: 22300, cad: 36300, aud: 41900, inr: 1749900, brl: 111900 })
+// The page itself carries the prices for new subscribers from 1 January 2027 (owner, 18 Nov and 25 Dec 2026). Until that moment the app still
+// sells at the amounts below, so every [data-until-january] line says so in the visitor's currency. After it the lines stay empty by themselves.
+const UNTIL = Date.UTC(2027, 0, 1);
+const TODAY = Object.freeze({
+  monthly: Object.freeze({
+    lite: Object.freeze({ usd: 500, eur: 500, gbp: 500, cad: 700, aud: 800, inr: 29900, brl: 1990 }),
+    pro: Object.freeze({ usd: 1500, eur: 1500, gbp: 1250, cad: 2000, aud: 2250, inr: 99900, brl: 5990 }),
+    studio: Object.freeze({ usd: 2500, eur: 2500, gbp: 2000, cad: 3250, aud: 3750, inr: 169900, brl: 9990 })
+  }),
+  annual: Object.freeze({
+    lite: Object.freeze({ usd: 3900, eur: 3900, gbp: 3500, cad: 5500, aud: 5900, inr: 299900, brl: 19104 }),
+    pro: Object.freeze({ usd: 14400, eur: 14400, gbp: 12000, cad: 19200, aud: 21600, inr: 999900, brl: 57504 }),
+    studio: Object.freeze({ usd: 24000, eur: 24000, gbp: 19200, cad: 31200, aud: 36000, inr: 1699900, brl: 95904 })
+  })
 });
 
 const source = document.getElementById("pricing-amounts");
@@ -61,10 +63,10 @@ function mount() {
       node.textContent = formatMoney(cents, currency);
     }
     for (const node of document.querySelectorAll("[data-free-price]")) node.textContent = formatMoney(0, currency);
-    for (const node of document.querySelectorAll("[data-price-later]")) {
-      const table = node.dataset.priceLaterKind === "annual" ? LATER_ANNUAL : LATER_MONTHLY;
-      const cents = Object.hasOwn(table, node.dataset.priceLater) ? table[node.dataset.priceLater][currency] : undefined;
-      if (Number.isSafeInteger(cents) && cents > 0) node.textContent = formatMoney(cents, currency);
+    for (const node of document.querySelectorAll("[data-until-january]")) {
+      const plan = node.dataset.untilJanuary, open = Date.now() < UNTIL && Object.hasOwn(TODAY.monthly, plan);
+      node.hidden = !open;
+      node.textContent = open ? `Until December 31, 7 pm New York time: ${formatMoney(TODAY.monthly[plan][currency], currency)} a month or ${formatMoney(TODAY.annual[plan][currency], currency)} a year. You keep that price while you stay on this plan and billing period.` : "";
     }
     for (const entry of schemas) {
       updateSchema(entry.value, currency);
@@ -85,12 +87,12 @@ function mount() {
   async function refresh() {
     const current = ++request;
     document.documentElement.dataset.pricingState = "loading";
-    help.textContent = "Checking price region… USD reference prices are shown until the check completes.";
+    help.textContent = "Prices in US dollars.";
     const region = await fetchPricingRegion({ endpoint: "https://app.wallmock.com/api/pricing-region" });
     if (current !== request) return;
     paint(region?.currency ?? "usd");
     document.documentElement.dataset.pricingState = region ? "ready" : "unavailable";
-    help.textContent = region ? `Cards show ${region.currency.toUpperCase()}. ${region.source === "fallback" ? "Your connection's country could not be determined, so USD prices apply." : "Price region is set automatically from your connection."} Your existing subscription keeps its billing currency. A VPN or proxy can affect the result. Other price examples are in USD. Taxes may apply at checkout.` : "USD reference prices. Price region could not be checked. The app must load prices before you can subscribe; no different amount is charged silently.";
+    help.textContent = region ? `${region.source === "fallback" ? "We could not tell your country, so prices are in US dollars." : `Prices in ${region.currency.toUpperCase()}, set from your connection.`}` : "Prices in US dollars. The app shows the price for your region before you pay.";
     status.textContent = region ? `Prices shown in ${region.currency.toUpperCase()}.` : "Price region is unavailable. USD reference prices shown.";
   }
   refresh();

@@ -1,70 +1,56 @@
-// Browser widget for /tools/aspect-ratio-calculator/: width and height -> exact ratio, nearest standard print ratio and
-// a same-ratio size. The page ships the static answer for 4000 x 6000 px; this recalculates from the form.
-// seo-14: the "same ratio at this width" default is a real size for the unit (2000 px, 16 in, 40 cm) and follows a unit change
-// until the visitor types their own width; the examples use existing room photos, never the visitor’s dimensions in a URL.
-import { analyse, scaleTo } from "./aspect-ratio.js?v=1";
+// Aspect ratio calculator: type a size or open an image, read its ratio, the sizes that fit and what other shapes cut off.
+import { FAMILIES, familyName, fmt, number, parseSize, round, shapeOf, trimTo } from "./sizes.js?v=7";
+import { $, copy, files, openImage, put, rows, say, watch, wrong } from "./kit.js?v=7";
 
-const $ = (id) => document.getElementById(id);
-const w = $("arc-w"), h = $("arc-h"), unit = $("arc-unit"), sum = $("arc-sum"), body = $("arc-rows"), nw = $("arc-nw"), nout = $("arc-nout");
-const WIDTH_DEFAULT = { px: "2000", in: "16", cm: "40" };
-let lastUnit = unit.value;
-
-const row = (a, b) => { const tr = document.createElement("tr"), th = document.createElement("th"), td = document.createElement("td"); th.scope = "row"; th.textContent = a; td.textContent = b; tr.append(th, td); return tr; };
-
-// The photos are fixed examples. Only the calculator result describes the exact input.
-const examples = {
-  wide: ["panoramic-3x1-framed-canvas-black-floating-frame-living-room-mountains", "A mountain panorama in a black floating frame above a cream sofa.", "Framed canvas", "3:1 panorama"],
-  landscape: ["framed-canvas-black-floating-frame-living-room-dark-horse-in-fog", "A dark horse in mist in a black floating frame above a leather sofa.", "Framed canvas", "Landscape"],
-  square: ["framed-print-natural-oak-frame-white-mat-entryway-square-fig", "A square fig print with a white mat and oak frame above a bench.", "Framed print", "Square"],
-  tall: ["tall-1x3-framed-canvas-natural-oak-floating-frame-hallway-heron-in-fog", "A tall heron painting in a natural oak floating frame in a hallway.", "Natural oak", "1:3 portrait"]
-};
-const shots = $("ratio-shots"), label = $("ratio-example");
-const originals = shots ? Array.from(shots.children) : [];
-let showing = "portrait";
-function showExample(width, height) {
-  if (!shots || !label) return;
-  const key = width === height ? "square" : width / height >= 2.5 ? "wide" :
-    height / width >= 2.5 ? "tall" : width > height ? "landscape" : "portrait";
-  if (key === showing) return;
-  showing = key;
-  const example = examples[key];
-  if (!example) {
-    shots.replaceChildren(...originals);
-    label.textContent = "2:3 examples made with WallMock";
-  } else {
-    const [file, alt, product, shape] = example;
-    const figure = (name, description, caption) => {
-      const next = originals[0].cloneNode(true);
-      const img = next.querySelector("img");
-      img.alt = description;
-      img.src = "/assets/mockups/premium/" + name + ".webp";
-      next.querySelector("figcaption").textContent = caption;
-      return next;
-    };
-    const photos = [figure(file, alt, product)];
-    if (key === "tall") photos.push(figure("tall-1x3-framed-canvas-black-floating-frame-bathroom-heron-in-fog",
-      "The same tall heron in a black floating frame above a bath.", "Black frame"));
-    if (key === "square") photos.push(figure(file, "Detail of the white mat and oak frame around the fig print.", "Frame detail"));
-    shots.replaceChildren(...photos);
-    label.textContent = shape + (photos.length > 1 ? " examples" : " example") + " made with WallMock";
-  }
-  shots.dataset.shape = key;
+const pc = (cut) => (cut < 0.0005 ? "under 0.1%" : `${fmt(cut * 100, 1)}%`);
+const list = (f, unit, dir) => f[unit].map(([a, b]) => (dir === "landscape" ? `${b}\u00a0×\u00a0${a}` : `${a}\u00a0×\u00a0${b}`));
+export const sizesOf = (f, dir) => [["in", 8], ["cm", 6]].map(([u, n]) => { const l = list(f, u, dir).slice(0, n); return l.length ? `${l.join(", ")} ${u}` : ""; }).filter(Boolean).join("; ");
+/** 4000 × 5990 has no short ratio, so it is written as 1:1.498; 24 × 36 is 2:3. */
+export function ratioText(s) {
+  if (s.fit === "exact" && s.family.iso) return s.dir === "landscape" ? "1.414:1" : "1:1.414";
+  const [a, b] = s.whole; if (Math.max(a, b) <= 50) return `${a}:${b}`;
+  const r = fmt(s.r, 3); return s.dir === "landscape" ? `${r}:1` : `1:${r}`;
+}
+export function answer(p) {
+  const s = shapeOf(p.w, p.h), f = s.family, unit = p.unit ?? (Math.min(p.w, p.h) >= 200 ? "px" : ""), name = p.name ?? `${fmt(p.w, 4)} × ${fmt(p.h, 4)}${unit ? ` ${unit}` : ""}`, near = familyName(f, s.dir), fits = sizesOf(f, s.dir), is = `${name} is ${ratioText(s)}`;
+  const off = s.trim.by, much = unit && round(off, unit === "px" ? 0 : 1) > 0 ? `${fmt(off, unit === "px" ? 0 : 1)} ${unit} (${pc(s.cut)})` : pc(s.cut);
+  if (s.fit === "exact") return { s, unit, big: `${is}${f.iso ? ", like every A size" : f.name ? ` (${f.name})` : ""}.`, and: `Fits with nothing cut off: ${fits}.` };
+  if (s.fit === "almost") return { s, unit, big: `${is}. Print it as ${near}.`, and: `Only ${much} comes off the ${s.trim.side}; nobody will see it. Sizes: ${fits}.` };
+  if (s.fit === "close") return { s, unit, big: `${is}. The nearest print shape is ${near}.`, and: `Cut ${much} off the ${s.trim.side} and it fits ${fits}.` };
+  const long = fmt(12 * s.r, 1);
+  return { s, unit, big: `${is}. No common print size has this shape.`, and: `The nearest is ${near}, and that would cut off ${pc(s.cut)}. Ask your printer for a custom size, for example ${s.dir === "landscape" ? `${long} × 12` : `12 × ${long}`} in.` };
+}
+function draw(s) {
+  const k = 88 / Math.max(s.w, s.h), W = Math.max(2, s.w * k), H = Math.max(2, s.h * k), w = s.trim.w * k, h = s.trim.h * k, x = (96 - W) / 2, y = (96 - H) / 2, r = (a, b, c, d, e) => `<rect x="${a.toFixed(1)}" y="${b.toFixed(1)}" width="${c.toFixed(1)}" height="${d.toFixed(1)}" ${e}/>`;
+  $("ar-draw").innerHTML = r(x, y, W, H, 'fill="#e9c9c1" stroke="#a1331f" stroke-width="1"') + (s.fit === "none" ? "" : r(x + (W - w) / 2, y + (H - h) / 2, w, h, 'fill="#e4eae1" stroke="#17272b" stroke-width="1.5"'));
 }
 
-function render() {
-  const W = Number(w.value), H = Number(h.value), u = unit.value;
-  let a;
-  try { a = analyse(W, H); } catch { sum.textContent = "Enter a width and a height above zero."; sum.className = "summary tool-err"; body.replaceChildren(); nout.textContent = ""; showExample(2, 3); return; }
-  showExample(W, H);
-  sum.className = "summary";
-  sum.textContent = a.nearest.exact ? `${W} × ${H} ${u} is exactly ${a.nearest.id}.` : `${W} × ${H} ${u} is closest to ${a.nearest.id}, ${a.nearest.offPct}% off.`;
-  body.replaceChildren(row("Exact ratio", a.exact ?? "no simple whole-number ratio"), row("Decimal (long ÷ short)", String(a.decimal)), row("Orientation", a.orientation),
-    row("Nearest standard ratio", `${a.nearest.id}${a.nearest.exact ? " (exact)" : ` (${a.nearest.offPct}% off)`}`), row("Sizes in that family", a.nearest.sizes), row("Next closest", `${a.next.id} (${a.next.offPct}% off)`));
-  const v = Number(nw.value);
-  nout.textContent = v > 0 ? (() => { const s = scaleTo(W, H, "w", v), sh = u === "px" ? Math.round(s.h) : s.h; return `Same ratio at ${s.w} ${u} wide: ${s.w} × ${sh} ${u}.`; })() : "";
+let last = null, fileName = "";
+function other() {
+  if (!last) return;
+  const v = number($("ar-new").value), wide = $("ar-side").value === "wide", { s, unit } = last, dp = unit === "px" ? 0 : 2;
+  if (!(v > 0) || v > 1e6) { $("ar-other").textContent = "Enter a number above 0."; return; }
+  const o = wide ? (v * s.h) / s.w : (v * s.w) / s.h;
+  $("ar-other").textContent = `${fmt(wide ? v : o, dp)} wide × ${fmt(wide ? o : v, dp)} high${unit ? ` ${unit}` : ""}`;
 }
-for (const el of [w, h, nw]) el.addEventListener("input", render);
-unit.addEventListener("change", () => { if (nw.value === WIDTH_DEFAULT[lastUnit]) nw.value = WIDTH_DEFAULT[unit.value]; lastUnit = unit.value; render(); });
-$("arc").addEventListener("submit", (e) => e.preventDefault());
-render();
-addEventListener("pageshow", render);
+function update() {
+  const text = $("ar-size").value, p = parseSize(text), bad = !p || Math.max(p.w, p.h) > 1e6;
+  wrong("ar-size", bad); $("ar-err").hidden = !bad; $("ar-out").classList.toggle("old7", bad);
+  for (const c of document.querySelectorAll("[data-size]")) c.setAttribute("aria-pressed", String(c.dataset.size === text));
+  if (bad) { $("ar-err").textContent = text.trim() ? `"${text.trim().slice(0, 30)}" is not a size I can read. Type two numbers above 0 with an x between them, like 24x36, or a paper size like A4.` : "Type two numbers with an x between them, like 24x36."; say($("ar-err").textContent); last = null; $("ar-copy").disabled = true; return; }
+  const a = answer(p); last = { ...a, p }; $("ar-copy").disabled = false;
+  $("ar-big").textContent = (fileName ? `${fileName}: ` : "") + a.big; $("ar-and").textContent = a.and; draw(a.s);
+  rows($("ar-rows"), a.s.others.filter((o) => o.cut < 0.5).slice(0, 6).map(({ f, cut }) => [familyName(f, a.s.dir), sizesOf({ in: f.in.filter((_, i) => i < 4), cm: f.iso ? f.cm.slice(0, 4) : f.in.length ? [] : f.cm.slice(0, 3) }, a.s.dir), cut < 1e-4 ? "Nothing" : `${pc(cut)} of the ${trimTo(p.w, p.h, f).side}`]));
+  other(); say(`${a.big} ${a.and}`);
+}
+if ($("ar")) {
+  $("ar-size").addEventListener("input", () => { fileName = ""; });
+  $("ar-size").addEventListener("focus", (e) => e.target.select());
+  for (const c of document.querySelectorAll("[data-size]")) c.addEventListener("click", () => { fileName = ""; $("ar-size").value = c.dataset.size; update(); });
+  files("ar-file", async ([f]) => {
+    try { const i = await openImage(f); i.img.close?.(); $("ar-size").value = `${i.w} x ${i.h} px`; fileName = i.name.length > 28 ? `${i.name.slice(0, 25)}...` : i.name; update(); }
+    catch (e) { $("ar-err").textContent = e.message; $("ar-err").hidden = false; say(e.message, true); }
+  });
+  $("ar-copy").addEventListener("click", (e) => copy(`${last.big}\n${last.and}`, e.currentTarget));
+  watch($("ar"), update);
+}

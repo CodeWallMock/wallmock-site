@@ -28,3 +28,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://wallmock.com/sitemap.xml
+Sitemap: https://wallmock.com/sitemap-rooms-retired.xml

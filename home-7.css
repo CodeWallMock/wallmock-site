@@ -1,0 +1,342 @@
+/* Home page for WallMock 7. Loads after /site.css and /public-theme.css: colours, type, buttons, header and footer come from there.
+   Everything stands on one left and one right edge (--wrap, as on every page of the site), in columns with gaps of 24 px. */
+.home7{overflow-x:clip}
+html:has(body.home7){scroll-behavior:auto}
+.home7 main{padding-bottom:64px}
+.home7 [hidden]{display:none!important}
+/* header: stays on screens tall enough for it; phones keep only the row with the menu and Try it free */
+@media (min-height:560px){.home7 .top{position:sticky;top:0;z-index:30}html:has(body.home7){scroll-padding-top:92px}}
+@media (max-width:920px){
+.home7 .top-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:14px;row-gap:0;padding:4px 0 2px}
+.home7 .top-cta{display:contents}.home7 .mark{grid-area:1/1;min-height:44px}.home7 .nav-in{grid-area:1/2;justify-self:end;min-height:44px;display:inline-flex;align-items:center}
+.home7 .nav{grid-area:2/1;width:auto;min-width:0;margin:0}.home7 .nav a{min-height:44px;display:inline-flex;align-items:center}
+.home7 .nav-try{grid-area:2/2;position:relative;min-height:36px;display:inline-flex;align-items:center;padding:0 14px}.home7 .nav-try::after{content:"";position:absolute;inset:-4px 0}
+}
+@media (max-width:920px) and (min-height:560px){.home7 .top{top:-48px}html:has(body.home7){scroll-padding-top:60px}}
+
+/* words */
+.home7 main h2{font-size:36px;line-height:40px;margin:0}
+/* the headline face writes 0 like the letter o: this number takes its figures from a sister face */
+.fig7{font-family:Charter,"Iowan Old Style",Cambria,"Times New Roman",serif;font-size:.97em;line-height:1;white-space:nowrap}
+.home7 main h3{font:600 17px/24px var(--sans);letter-spacing:0;margin:0 0 4px;text-wrap:balance}
+.home7 main p{margin:0;color:var(--ink-2);text-wrap:pretty}
+.home7 main figure{margin:0}
+.home7 main figcaption{font-size:15px;line-height:24px;color:var(--ink-2)}
+.home7 main ul{list-style:none;margin:0;padding:0}
+.home7 main :is(p,li) a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}
+.nb7,.many7 p a,.shop7 p a,.print7 a{white-space:nowrap}
+.home7 .btn{justify-content:center;min-height:48px;padding:0 20px;font-size:16px;white-space:nowrap}
+.home7 button{font:inherit;color:inherit;cursor:pointer;border-radius:0}
+.sec7{padding-top:88px}
+/* without JavaScript nothing is shown that would do nothing; and until the script has run, the controls only keep their place */
+@media (scripting:none){.home7 .js7{display:none}}
+.home7:not(.on7) .js7{visibility:hidden}
+
+/* a photo that can change: the new one fades in over the old one */
+.box7{position:relative;overflow:hidden;background:#1a1b1d}
+.layer7,.layer7>img{position:absolute;inset:0;width:100%;height:100%}
+.layer7>img{object-fit:cover}
+.layer7>canvas{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;pointer-events:none}
+.box7[data-busy]::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 0;animation:busy7 1.1s .25s ease-in-out infinite}
+@keyframes busy7{60%{transform:scaleX(.8);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes still7{to{transform:none}}
+.box7[data-over]::before{content:"";position:absolute;inset:0;z-index:4;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 5px #0d0e0f}
+
+/* ---- the first screen: one large photo, and the whole batch beside it at the same height ---- */
+.stage7{display:grid;grid-template-columns:minmax(0,700fr) minmax(0,516fr);column-gap:24px;padding-top:31px;grid-template-rows:1fr;grid-template-areas:"ttl lede" "ttl go" "ttl free" "big sheet" "cap count" "frames own" "every own"}
+.ttl7{grid-area:ttl}.lede7{grid-area:lede}.go7{grid-area:go}.free7{grid-area:free}.big7{display:contents}.big7 .box7{grid-area:big;aspect-ratio:700/544}.big7 figcaption{grid-area:cap}
+.frames7{grid-area:frames}.count7{grid-area:count}.every7{grid-area:every}.sheet7{grid-area:sheet}.own7{grid-area:own}
+.home7 main .new7{font-size:15px;line-height:20px;margin:-3px 0 13px}
+.home7 main .new7 a{color:var(--ink-2)}.home7 main .new7 a:hover{color:var(--ink)}
+.ttl7{padding-bottom:15px}
+.ttl7 h1{font-size:50px;line-height:51px;margin:0}
+.ttl7 :is(em,span){white-space:nowrap}
+.home7 main .lede7{font-size:17px;line-height:25px;margin-top:-5px}
+.lede7 b{font-weight:inherit;white-space:nowrap}
+.go7{display:flex;align-items:center;gap:12px}
+.home7 main .go7 p{font-size:14px;line-height:20px;color:var(--muted);margin-left:4px;text-wrap:balance}
+.home7 main .free7{font-size:14px;line-height:20px;color:var(--muted);margin:6px 0 18px;text-wrap:balance}
+.big7 figcaption,.count7,.hint7{align-self:baseline;margin-top:11px}
+.hint7 span+span{display:none}
+.home7 main .hint7{grid-area:cap;justify-self:end;font-size:14px;line-height:24px;color:var(--muted)}
+.home7 main .big7 figcaption{color:var(--ink)}
+.home7 main .count7{font-size:24px;line-height:27px;white-space:nowrap}
+
+/* the sheet is one picture; the page draws its gaps, so every edge is exact */
+.sheet7 .box7{aspect-ratio:516/544;overflow:visible}
+.bars7 :is(i,b){position:absolute;background:var(--paper)}
+.bars7 i{top:0;bottom:0;width:1.1628%;width:round(1.1628%,1px)}.bars7 b{left:0;right:0;height:1.1029%;height:round(1.1029%,1px)}
+.tiles7{position:absolute;inset:0;display:grid;grid-template-columns:80fr 112fr 88fr 112fr 100fr;grid-template-rows:repeat(5,minmax(0,1fr));gap:1.1029% 1.1628%}
+.home7 .tiles7 button{position:relative;padding:0;border:0;background:none;cursor:zoom-in}
+.home7 .tiles7 button:active{transform:none}
+/* its line stands in the gap around it, so nothing covers the photo itself */
+.tiles7 button::after{content:"";position:absolute;inset:-3px;transition:box-shadow .15s}
+@media (hover:hover){.tiles7 button:hover::after{box-shadow:inset 0 0 0 2px rgb(236 232 225/.5)}}
+@media (prefers-reduced-motion:reduce){.tiles7 button::after{transition:none}.box7[data-busy]::after{animation:still7 0s .25s forwards}}
+/* the photo that is shown large */
+.tiles7 button[aria-current=true]::after{box-shadow:inset 0 0 0 2px var(--ink)}
+.tiles7[inert] button::after{box-shadow:none;transition:none}
+.home7 .tiles7 button:focus-visible{outline:none;box-shadow:inset 0 0 0 3px var(--accent),inset 0 0 0 6px #0d0e0f}
+.tiles7 button:focus-visible::after{box-shadow:none}
+
+/* each choice is a small frame around a canvas; the colours are taken from the photos */
+[data-look] i{--c:#e9e4da;box-sizing:border-box;flex:none;width:30px;height:23px;border:5px solid;border-color:var(--t) var(--r) var(--b) var(--l);background:var(--c);box-shadow:inset 0 0 0 1px #0b0b0c,0 0 0 1px rgb(255 255 255/.16)}
+[data-look=mixed]{--t:#7d5040;--r:#e7e5e1;--b:#c9ad82;--l:#c79c58}
+[data-look=oak],[data-look=printoak]{--t:#d2b78d;--r:#b89a6f;--b:#a98b60;--l:#c9ad82}
+[data-look=walnut]{--t:#7d5040;--r:#663d2e;--b:#583527;--l:#8a5540}
+[data-look=espresso]{--t:#5d4a3f;--r:#43332a;--b:#3a2c24;--l:#544236}
+[data-look=black],[data-look=printblack]{--t:#2c2c2d;--r:#191919;--b:#141415;--l:#222223}
+[data-look=white]{--t:#f3f1ee;--r:#dad7d2;--b:#cfcbc5;--l:#e7e5e1}
+[data-look=gold]{--t:#c79c58;--r:#a87e40;--b:#946b33;--l:#d3a964}
+[data-look=silver]{--t:#c3c3c2;--r:#969694;--b:#868684;--l:#b3b3b1}
+[data-look=navy]{--t:#33455f;--r:#1f2c41;--b:#1a2537;--l:#293a53}
+[data-look=printoak] i,[data-look=printblack] i{--c:#8f8879;border-width:3px;box-shadow:inset 0 0 0 4px #f4f2ed,0 0 0 1px rgb(255 255 255/.16)}
+[data-look=canvas]{--r:#b3ab9d}
+[data-look=canvas] i{border-width:0 5px 0 0;box-shadow:none}
+[data-look=metal]{--t:#fff;--r:#fff;--b:#fff;--l:#fff}
+[data-look=metal] i{--c:#9fa7ad;border-width:1px;border-radius:2px;box-shadow:none}
+
+.frames7{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:14px}
+.home7 main .frames7 p{line-height:20px;color:var(--muted);font-size:14px;white-space:nowrap}
+.frames7 :is(b,span){display:block}.frames7 b{font-weight:400;font-size:15px;color:var(--ink)}
+.six7{flex:1;display:flex;justify-content:space-between}
+.six7 button{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;font-size:15px;color:var(--ink-2)}
+.looks7 button::after,.six7 button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px}
+:is(.six7,.looks7) [aria-pressed=true]{color:var(--ink)}
+:is(.six7,.looks7) [aria-pressed=true]::after{background:var(--ink)}
+@media (hover:hover){:is(.six7,.looks7,.rooms7) button:hover{color:var(--ink)}}
+.own7{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;gap:12px 14px;margin-top:14px}
+.home7 .own7 .btn{min-height:44px;font-size:15px;padding:0 16px;font-weight:600}
+.file7{position:relative;cursor:pointer}
+.file7 input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.file7:has(:focus-visible){outline:3px solid var(--accent);outline-offset:3px}
+.note7{flex:1 1 200px}.home7 main .own7 p{font-size:14px;line-height:20px;color:var(--muted);text-wrap:balance}
+[data-back]:not([hidden])~.note7 .drop7{display:none}@media (hover:none){.drop7{display:none}}
+.home7 main .every7{font-size:14px;line-height:20px;color:var(--muted);margin-top:16px}
+.alone7{display:none}
+/* two buttons and a line of text may stand here; the space for it is the gap below, so nothing on the page moves */
+.stage7 .own7{margin-bottom:-16px}
+/* a window a little lower than 900 px (a 14-inch laptop): the same two columns, with tighter words, so the frame choices are on the first screen too.
+   The large photo is 531 px high instead of 544: 6.5 px less at its top and at its bottom, where every frame has at least 16 px of wall (sheet-pics.py) */
+@media (min-width:1272px) and (min-height:855px) and (max-height:899px){
+.stage7{grid-template-columns:700px 503.67px;justify-content:space-between;padding-top:28px}
+.home7 main .new7{margin-bottom:10px}.ttl7{padding-bottom:14px}.ttl7 h1{font-size:44px;line-height:45px}
+.home7 main .lede7{font-size:16px;line-height:24px}.lede7 span{display:none}.go7{margin-top:7px}.home7 main .free7{font-size:13px;line-height:18px;margin:5px 0 9px}
+.big7 .box7{aspect-ratio:auto;height:531px}.big7 .layer7{inset:-6.5px 0 auto;height:auto;aspect-ratio:700/544}
+.home7 main :is(.big7 figcaption,.count7,.hint7){margin-top:5px}
+.frames7,.stage7 .own7{margin-top:11px}.home7 .stage7 :is(.six7 button,.own7 .btn){min-height:40px}
+}
+/* a lower window (most laptops): photo, sheet and choices side by side, so all of it is on the first screen */
+@media (min-width:1272px) and (max-height:854px){
+.stage7{grid-template-columns:566px 417px minmax(0,1fr);grid-template-rows:auto auto auto auto auto 1fr auto;grid-template-areas:"ttl lede go" "ttl free go" "big sheet count" "big sheet frames" "big sheet own" "big sheet ." "cap every every";padding-top:32px}
+.ttl7{padding-bottom:8px}
+.ttl7 h1{font-size:46px;line-height:48px}
+.home7 main .lede7{font-size:16px;line-height:24px}
+.go7{flex-direction:column;align-items:stretch;align-self:start;gap:8px;margin:-1px 0 12px}
+.home7 .go7 .btn{min-height:44px;padding:0 12px}
+.home7 main .go7 p{margin:0;white-space:nowrap;font-size:13px}
+.home7 main .free7{font-size:13px;align-self:end;margin:6px 0 11px}
+.home7 main .big7 figcaption{padding-right:226px;margin-top:7px}.home7 main .hint7{font-size:13px;margin-top:7px}
+.home7 main .count7{margin-top:-4px;white-space:normal}.count7 span{display:block}
+.frames7{display:block}.home7 main .frames7 p{display:flex;justify-content:space-between;margin-bottom:4px}
+.six7{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.six7 button{border-bottom:1px solid var(--line);min-height:44px}
+.six7 button::after{bottom:-1px}
+/* own artwork: the second button has its place at the end, so nothing moves when it comes */
+.stage7 .own7{min-height:164px;margin:26px 0 0;gap:8px}.stage7 .own7>*{flex:1 1 100%}.stage7 .note7{min-height:60px}.stage7 [data-back]{order:1}
+.home7 main .every7{align-self:baseline;margin-top:7px;line-height:24px;font-size:13px}
+/* one filled button at a time: the one in the menu is quiet here, because the large one stands right under it */
+.home7 .nav-try{background:transparent;color:var(--ink);border-color:#77736d}.home7 .nav-try:hover{background:#1e1f22}
+}
+
+/* ---- how it works, in one slim row ---- */
+.how7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.home7 main .how7 h3{font:400 19.5px/28px var(--serif);letter-spacing:-.015em;margin-bottom:4px}
+.how7 p{font-size:16px;line-height:24px}
+.home7 main .how7 .same7{grid-column:1/3;margin-top:20px;color:var(--ink)}
+.home7 main .see7{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px;white-space:nowrap}
+
+/* ---- frames ---- */
+.head7{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-items:start;margin-bottom:28px}
+.joint7{display:grid;grid-template-columns:minmax(0,450fr) minmax(0,450fr) minmax(0,292fr);column-gap:24px}
+.joint7>.head7{grid-column:1/-1}.home7 main .head7 p{text-wrap:balance}
+.joint7 figure img{width:100%;height:auto;aspect-ratio:1}
+.home7 main .joint7 figcaption{padding-top:6px;line-height:20px}
+/* eight small corners, exactly as high as the two large ones; their last names stand on the same line as the captions */
+.board7{display:flex;flex-direction:column;gap:8px}
+.board7 ul{flex:1 1 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px 12px}
+.board7 li{display:flex;flex-direction:column;min-height:0;font-size:15px;line-height:20px;color:var(--ink-2)}
+.board7 img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;margin-bottom:6px}
+.home7 main .board7 p{font-size:14px;line-height:18px;color:var(--muted);margin:12px 0 -2px}
+.home7 main :is(.kinds7,.finish7,.yours7){margin-top:28px}
+.home7 main .finish7 p{text-wrap:balance}.home7 main .two7{display:flex;flex-wrap:wrap;gap:4px 24px;white-space:nowrap}
+
+/* ---- angled rooms ---- */
+.side7{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px);grid-template-rows:auto auto auto auto 1fr;column-gap:40px}
+.side7>*{grid-column:1}
+.side7>.view7{grid-column:2;grid-row:1/-1}
+.view7 .box7{aspect-ratio:1}
+.view7 figcaption{padding-top:8px}
+.tell7 h2{margin-top:-7px!important}.tell7 p{margin-top:12px!important}
+.looks7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:24px;margin-top:30px;border-top:1px solid var(--line)}
+.looks7 button{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;border-bottom:1px solid var(--line);background:none;font-size:15px;text-align:left;text-wrap:balance;color:var(--ink-2);white-space:nowrap}
+.looks7 button::after{bottom:-1px}
+.rooms7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.rooms7 button{position:relative;display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;background:none;text-align:left;white-space:nowrap;font-size:14px;line-height:20px;color:var(--ink-2)}
+.rooms7 img{width:100%;height:auto;aspect-ratio:1;margin-bottom:6px}
+.rooms7 button::after{content:"";position:absolute;left:0;right:0;top:0;aspect-ratio:1}
+.rooms7 [aria-pressed=true]{color:var(--ink)}
+.rooms7 [aria-pressed=true]::after{box-shadow:0 0 0 1px var(--paper),0 0 0 3px var(--ink)}
+.home7 .rooms7 button:focus-visible{outline:none}.rooms7 button:focus-visible::after{box-shadow:inset 0 0 0 3px var(--accent),inset 0 0 0 6px #0d0e0f}
+.side7 .own7{grid-area:auto;grid-column:1;align-content:center;margin-top:22px;min-height:60px}.side7 .note7{flex-basis:180px}
+.home7 main .which7{align-self:end;margin:18px 0 25px;font-size:15px;line-height:24px}
+
+/* ---- rooms, whole, at one height ---- */
+.many7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}
+.strip7{grid-column:1/-1;display:flex;gap:8px}
+.strip7 div{flex:var(--r) 1 0;aspect-ratio:var(--r)}
+.strip7 img{width:100%;height:100%;object-fit:cover}
+
+/* ---- your art and your shop ---- */
+.shop7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+.pine7{position:relative;min-height:320px}
+.pine7 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 0}
+.shop7 h2{margin:-7px 0 14px!important}.shop7 h3:first-child{margin-top:-6px!important}
+.shop7 p+p{margin-top:12px!important}
+.shop7 p+h3{margin-top:22px!important}
+
+/* ---- plans: four open columns, one lime line ---- */
+.plans7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:28px 0 28px}
+.plans7 .plan{background:none;border:0;border-top:1px solid var(--line);box-shadow:none;padding:16px 0 0}
+.plans7 .plan-pick{border-top-color:var(--accent);box-shadow:inset 0 2px 0 var(--accent)}
+.home7 main .plans7 .price{font-size:15px;color:var(--muted)}/* the serif face has old-style figures, in which a zero reads as an o */
+.plans7 .price span{font:600 32px/44px var(--sans);letter-spacing:-.02em;font-variant-numeric:lining-nums;white-space:nowrap;margin-right:4px}
+.home7 main .plans7 .plan-year{margin:2px 0 14px;font-size:14px;line-height:20px;color:var(--muted)}
+.home7 main .plans7 ul{display:grid;align-content:start;gap:7px;margin:0 0 20px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;line-height:21px;color:var(--ink-2)}
+.plans7 ul strong{color:var(--ink);font-weight:600}
+@media (min-width:561px){.plans7{row-gap:0}.plans7 .plan{display:grid;grid-row:span 5;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}}
+.plans7 .btn{margin-top:auto;width:100%;padding:0 8px}.plans7 li{text-wrap:balance}
+.print7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px}
+.home7 main .print7 p{font-size:14px;line-height:21px;color:var(--muted);text-wrap:wrap}
+.print7 p+p{margin-top:8px!important}
+.home7 main .print7 .plan-later{color:var(--ink-2)}
+/* the line about the currency: the one that is true. Both take the same place, so nothing moves when the prices arrive */
+.cur7{display:grid}.cur7>span{grid-area:1/1}.own-cur7{visibility:hidden}
+html[data-pricing-state=ready]:not([data-pricing-currency=usd]) .own-cur7{visibility:visible}html[data-pricing-state=ready]:not([data-pricing-currency=usd]) .usd7{visibility:hidden}
+
+/* ---- questions ---- */
+.ask7{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:20px}
+.faq7{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-items:start}
+.faq7 details{border-top:1px solid var(--line)}
+.faq7 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;padding:8px 0;font-weight:600;font-size:16px;line-height:1.35;text-wrap:balance}
+.faq7 summary::-webkit-details-marker{display:none}
+.faq7 summary::after{content:"+";font:400 24px/1 var(--serif);color:var(--muted);flex:none}
+.faq7 details[open] summary::after{content:"–"}
+.home7 main .faq7 p{font-size:15px;line-height:24px;max-width:66ch;margin:0 0 16px}
+
+/* ---- links to the other pages, and the footer ---- */
+.home7 main .more7 h2{font-size:28px;line-height:32px}
+.more7-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 24px;margin:18px 0 14px}
+.home7 main .more7 h3{font-size:14px;line-height:20px;color:var(--muted);margin-bottom:6px}
+.home7 main .more7 li a{display:flex;align-items:center;min-height:32px;font-size:15px;color:var(--ink-2);text-decoration:none;text-wrap:balance}
+.home7 main .more7 li a:hover{color:var(--ink);text-decoration:underline}
+.home7 main .more7 .small{font-size:13px;line-height:19px;color:var(--muted);text-wrap:balance}
+@media (min-width:861px){
+/* the words about the corners stand over the second corner */
+.joint7 .head7{grid-template-columns:450fr 766fr}.joint7 .head7 p{max-width:450px}
+.home7 .foot-cols{grid-template-columns:468fr 222fr 272fr 206fr}
+.home7 .foot-cols a{text-wrap:balance}.home7 .foot-cols>:first-child ul{display:block;columns:2;column-gap:24px}.home7 .foot-cols>:first-child li{break-inside:avoid;margin-bottom:6px}
+}
+/* small laptops and tablets */
+@media (min-width:861px) and (max-width:1099px){.plans7 .price span{display:block}}
+@media (min-width:861px) and (max-width:1271px){
+.ttl7 h1{font-size:48px;line-height:49px;max-width:9.7em}
+.home7 main .lede7{font-size:16px;line-height:24px}.lede7 span{display:none}
+.go7{flex-wrap:wrap;gap:10px 12px;margin-top:12px}.home7 main .go7 p{margin-left:0;flex-basis:100%}.home7 main .free7{margin-top:0}
+.frames7{display:block}.home7 main .frames7 p{display:flex;gap:12px}
+.home7 main .count7{font-size:clamp(19px,2.1vw,24px)}.hint7{display:none}
+.stage7 .own7{align-items:flex-start}.stage7 .note7{padding-top:2px}
+}
+
+/* ---- phones ---- */
+@media (max-width:860px){
+.home7{--wrap:calc(100% - 32px)}
+.home7 main{padding-bottom:28px;font-size:16px;line-height:24px}
+.home7 main h2{font-size:28px;line-height:32px}
+.sec7{padding-top:44px}
+.stage7{display:flex;flex-direction:column;padding-top:14px}.count7{order:1}.sheet7{order:2}.sheet7~*{order:3}
+.home7 main .new7{font-size:14px;margin:0 0 12px}
+.ttl7{padding-bottom:10px}.ttl7 h1{font-size:36px;line-height:38px}
+.home7 main .lede7{font-size:15.5px;line-height:23px;margin:0 0 14px}.lede7 span{display:none}
+.go7{flex-wrap:wrap;gap:8px 10px}.home7 .go7 .btn{padding:0 14px}.home7 main .go7 p{flex-basis:100%;margin:0}
+.home7 main .count7{margin:12px 0 10px;font-size:clamp(16px,5.3vw,24px);line-height:26px}
+.home7 main .big7{display:block;margin:16px -16px 0}.big7 figcaption{margin:8px 16px 0}
+.sheet7{margin:0 -16px;scroll-margin-top:110px}
+.home7 main .hint7{justify-self:auto;margin:10px 0 0;line-height:20px}
+.frames7{display:block;margin-top:16px}.home7 main .frames7 p{display:flex;justify-content:space-between}
+.six7{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 8px}
+.six7 button{flex-direction:column;justify-content:center;gap:5px;min-height:56px;font-size:13px;line-height:16px}
+.home7 .tiles7 button{cursor:pointer}
+/* the photos at the edges of the screen: their line stays inside it */
+.tiles7 button:nth-child(5n+1)::after{left:0}.tiles7 button:nth-child(5n)::after{right:0}
+.home7 main .every7{margin-top:10px}
+.stage7 .own7{margin:16px 0 0}.home7 .own7 .btn{min-height:48px}.drop7{display:none}
+.home7 main .alone7{display:block;font-size:14px;line-height:20px;margin-top:4px}.home7 main .free7{margin:8px 0 0}
+/* one photo of the sheet, large, over the sheet itself: same place, same size, nothing moves */
+.sheet7:has(.spot7)+.hint7 span:first-child{display:none}.sheet7:has(.spot7)+.hint7 span+span{display:inline}
+.stage7:has(.spot7) .count7{position:relative;visibility:hidden}.stage7:has(.spot7) .count7::after{content:"One of 25 listing photos";position:absolute;inset:0 auto auto 0;visibility:visible}.stage7:has(.spot7) #frame-l span{visibility:hidden}
+.spot7{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;background:var(--paper)}
+.spot7 .box7{flex:none;aspect-ratio:700/544}
+.spot7>div:last-child{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:12px 16px 0}
+.home7 main .spot7 p{font-size:15px;line-height:20px;color:var(--ink)}
+.home7 .spot7 .btn{width:100%;min-height:48px;font-size:15px;font-weight:600;padding:0 14px}
+}
+
+/* phones and small tablets: the page below the first screen */
+@media (max-width:860px){
+.how7{display:block;margin-top:32px;padding-top:16px}
+.home7 main .how7 h3{font-size:20px;line-height:26px;margin:0}.how7 div+div{margin-top:10px}.how7 div p{display:none}
+.home7 main .how7 .same7{margin-top:14px;text-wrap:balance}.home7 main .see7{margin-top:2px}.home7 main .see7{gap:0 18px;font-size:15px}.see7 a{display:inline-flex;align-items:center;min-height:44px}
+.head7{display:block;margin-bottom:18px}.home7 main .head7 p{margin-top:10px}
+.joint7{column-gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.board7{grid-column:1/-1;margin-top:20px}.board7 ul{flex:none;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto;gap:6px 12px}.board7 li{font-size:13px;line-height:16px}.board7 img{flex:none;height:auto;aspect-ratio:300/176}
+.home7 main :is(.kinds7,.finish7,.yours7){grid-column:1/-1;margin-top:22px}
+.kinds7 li{display:inline;line-height:28px}.kinds7 li+li::before{content:", "}.kinds7 li:last-child::after{content:"."}.kinds7 li+li a{text-transform:lowercase}
+.side7{display:block}
+.side7 .view7{margin:16px -16px 0}.view7 figcaption{padding-inline:16px}
+.home7 main .tell7 h2{margin:0!important}
+.looks7{column-gap:12px;margin-top:12px}.looks7 button{min-height:46px;gap:8px;font-size:13.5px;line-height:16px;white-space:normal;text-wrap:balance}.looks7 button i{width:26px;height:20px}
+.rooms7{gap:6px;margin-top:18px}.rooms7 button{font-size:13px;line-height:18px}.rooms7 img{margin-bottom:5px}
+.side7 .own7{margin-top:16px}
+.home7 main .which7{margin:10px 0 0;font-size:16px}
+.many7{display:block}.home7 main .many7 p{margin-top:10px}.strip7{margin:18px -16px 0;gap:4px}
+.shop7{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}.pine7{display:none}
+.home7 main .shop7 h2{margin:0 0 10px!important}.home7 main .shop7 h3:first-child{margin-top:5px!important}
+.plans7{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;margin:18px 0 22px}.plans7 .plan:nth-child(n+3){margin-top:30px}.print7{column-gap:16px}
+.faq7{display:block}
+.ask7{display:block;margin-bottom:16px}.ask7 p{margin-top:6px!important}
+.faq7 summary{min-height:44px}.faq7>*+*{margin-top:0}
+.more7-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}.home7 main .more7 li a{min-height:36px;padding-block:9px;font-size:14px;line-height:18px}
+.home7 .foot-cols{grid-template-columns:minmax(0,1fr);gap:26px}
+.home7 .foot-cols ul{display:block;columns:2;column-gap:16px}.home7 .foot-cols li{break-inside:avoid;margin:0}.home7 .foot-cols li a{display:inline-block;padding-block:4px;line-height:20px}
+}
+@media (max-width:560px){
+.home7 .go7 .btn{flex:1 1 auto}
+.joint7{display:block}.joint7 figure img{aspect-ratio:3/2;object-fit:cover;object-position:50% 0}.joint7 figure+figure{margin-top:14px}
+.strip7{flex-wrap:wrap}.strip7 div{flex-basis:calc(var(--r)*32vw)}
+.plans7{grid-template-columns:minmax(0,1fr);gap:22px}.plans7 .plan:nth-child(n+3){margin-top:0}.print7{display:block}.print7 div+div{margin-top:8px}.home7 main .print7 p{font-size:13.5px;line-height:20px}
+.plans7 .plan{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline;padding-top:12px}.plans7 .plan>:is(ul,.btn,.plan-year){grid-column:1/-1}.plans7 .price,.home7 main .plans7 .plan-year{text-align:right}.plans7 .price span{font-size:28px;line-height:36px}.plans7 .price span:last-child:first-child:not([data-price-plan]){margin-right:0}
+.shop7{display:block}.home7 main .shop7 h3:first-child{margin-top:20px!important}
+.pine7{display:block;min-height:0;aspect-ratio:5/4;margin:0 -16px 16px}.home7 main .files7{display:none}
+.home7 .own7{gap:10px}.home7 .own7 .btn{flex:1 1 0;padding:0 10px}.home7 .note7{flex:1 1 100%;min-height:40px}.home7 main .which7{margin-top:4px}
+.home7 main .plans7 .plan-year{margin:0 0 10px}.home7 main .plans7 ul{gap:4px;padding-top:12px;margin-bottom:14px}
+}
+@media (max-width:385px){.home7 .rooms7 button{font-size:12px}}
+/* the narrowest phones: names may take two lines */
+@media (max-width:359px){.home7 .rooms7 button{white-space:normal;line-height:16px}}
+
+.home7 main .plans7 .until7{font-size:14px;line-height:20px;margin:0 0 14px;color:var(--ink)}
+@media (max-width:560px){.plans7 .plan>.yr7{grid-column:1/-1}}
+@media (min-width:1001px) and (max-width:1180px){.home7 main .plans7 .until7{min-height:100px}}
+@media (max-width:389px){.home7 main .plans7 .until7{min-height:80px}}
+.home7 .until7[hidden]{display:none}
