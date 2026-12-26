@@ -13,7 +13,7 @@
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
 - Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
 - Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (unlimited photos, fair use, for bulk sellers). Existing subscribers keep their price, and existing Pro subscribers keep unlimited photos, for as long as they stay subscribed. Current prices and other currencies: https://wallmock.com/pricing/
-- Shopify: WallMock for Shopify is a separate app with its own plans (Free, Pro US$19, Studio US$29 a month): https://apps.shopify.com/wallmock
+- Shopify: WallMock for Shopify is a separate app with its own plans (Free; Lite US$9 a month for 200 photos, Pro US$19 for 2,000, Studio US$29 for unlimited photos): https://apps.shopify.com/wallmock
 - Etsy: there is no connection to Etsy. Sellers download the photos and add them to the listing.
 - API: in early access, not open yet.
 - Exact-art test, October 2026: 68 placed artworks from 30 files compared with the originals by two checks; all passed. https://wallmock.com/how-wallmock-keeps-your-art-exact/
@@ -1262,7 +1262,7 @@ For Shopify there is a separate app, WallMock for Shopify, that sends photos to 
 
 ### How do credits work?
 
-One credit is one finished 4K photo. Lite has 200 a month and Pro 2,000, also on the yearly plans. Previews, failed or canceled photos and repeat downloads cost nothing. Unused credits end with the month. Studio has no monthly count, and neither has a Pro plan started at an earlier price, while it stays on the same billing period. Fair use applies: up to 300 images a day can be made on WallMock’s server, and photos made on your own device do not count toward that.
+One credit is one finished 4K photo. Lite has 200 a month and Pro 2,000, also on the yearly plans. Previews, failed or canceled photos and repeat downloads cost nothing. Unused credits end with the month. Studio has no monthly count, and neither has a Pro plan started at an earlier price, while it stays on the same billing period. Fair use applies: up to 300 images a day can be made on WallMock’s server, or 600 on Studio, and photos made on your own device do not count toward that.
 
 ### How do I cancel?
 
@@ -1380,10 +1380,11 @@ WallMock for Shopify makes room mockups of your artwork and adds them to your pr
 Plan | Price | What you get
 
 Free | US$0 | 50 previews and 10 clean 4K photos every 30 days, for 1 store and 10 products a month. All 500+ rooms for your first 10 photos, then 8 rooms
-Pro | US$19 a month or US$179 a year | Unlimited previews and clean photos under fair use, the full room library and listing videos, for 1 store and 10 products a month
-Studio | US$29 a month or US$279 a year | Everything in Pro, with unlimited products a month
+Lite | US$9 a month or US$79 a year | 200 clean 4K photos a month, unlimited previews and the full room library with 2 angled rooms, for 1 store and 10 products a month
+Pro | US$19 a month or US$179 a year | 2,000 clean 4K photos a month, everything in Lite, every angled room and listing videos, for 1 store and 10 products a month
+Studio | US$29 a month or US$279 a year | Unlimited clean 4K photos under fair use, everything in Pro and unlimited products a month
 
-Shopify bills these plans and shows them in your currency. They were read from the App Store listing on December 23, 2026.
+Shopify bills these plans and shows them in your currency. The App Store listing has the current prices.
 
 ## Shopify app or WallMock on the web?
 
@@ -1647,7 +1648,7 @@ Nothing is charged. You get 10 more every 30 days; unused ones do not add up. Af
 Previews stay unlimited. You get 2,000 new photos when your next month starts, or you can move to Studio. On a yearly plan the photos also come month by month. Unused photos do not add up.
 
 - Is Studio really unlimited?
-Yes, for 4K photos and previews, under fair use. Up to 300 images a day can be made on WallMock's server; photos made on your own device do not count toward that.
+Yes, for 4K photos and previews, under fair use. On Studio, up to 600 images a day can be made on WallMock's server; photos made on your own device do not count toward that.
 
 - I subscribed at an earlier price. What changes for me?
 Nothing. You keep your price, and Pro keeps unlimited photos, for as long as you stay subscribed to the same plan and billing period. The new prices and the 2,000 photos on Pro are for new subscriptions, and for you only if you change your plan or billing period.
