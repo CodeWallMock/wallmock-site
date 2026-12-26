@@ -12,7 +12,7 @@
 - Photo size: 4096 pixels on the long side on every plan.
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
 - Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
-- Prices for new subscribers from January 1, 2027: Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (unlimited photos, fair use), Studio US$29 or US$279. Existing subscribers keep their price. Current prices and other currencies: https://wallmock.com/pricing/
+- Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (unlimited photos, fair use, for bulk sellers). Existing subscribers keep their price, and existing Pro subscribers keep unlimited photos, for as long as they stay subscribed. Current prices and other currencies: https://wallmock.com/pricing/
 - Shopify: WallMock for Shopify is a separate app with its own plans (Free, Pro US$19, Studio US$29 a month): https://apps.shopify.com/wallmock
 - Etsy: there is no connection to Etsy. Sellers download the photos and add them to the listing.
 - API: in early access, not open yet.

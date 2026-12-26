@@ -335,8 +335,4 @@ html[data-pricing-state=ready]:not([data-pricing-currency=usd]) .own-cur7{visibi
 /* the narrowest phones: names may take two lines */
 @media (max-width:359px){.home7 .rooms7 button{white-space:normal;line-height:16px}}
 
-.home7 main .plans7 .until7{font-size:14px;line-height:20px;margin:0 0 14px;color:var(--ink)}
 @media (max-width:560px){.plans7 .plan>.yr7{grid-column:1/-1}}
-@media (min-width:1001px) and (max-width:1180px){.home7 main .plans7 .until7{min-height:100px}}
-@media (max-width:389px){.home7 main .plans7 .until7{min-height:80px}}
-.home7 .until7[hidden]{display:none}
