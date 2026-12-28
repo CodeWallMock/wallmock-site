@@ -12,7 +12,7 @@
 - Photo size: 4096 pixels on the long side on every plan.
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
 - Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
-- Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Existing subscribers keep their price, and existing Pro and Studio subscribers keep unlimited photos, for as long as they stay subscribed. Current prices and other currencies: https://wallmock.com/pricing/
+- Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Existing subscribers keep their price, and existing Pro and Studio subscribers keep unlimited photos, for as long as they stay subscribed. Coming soon, not on sale yet: Business, US$59 a month for 30,000 photos, and connecting your own ChatGPT or Claude on Studio and Business. More photos than that: a custom plan by email, hello@wallmock.com. Current prices and other currencies: https://wallmock.com/pricing/
 - Shopify: WallMock for Shopify is a separate app with its own plans (Free; Lite US$9 a month for 200 photos, Pro US$19 for 2,000, Studio US$29 for 10,000): https://apps.shopify.com/wallmock
 - Etsy: there is no connection to Etsy. Sellers download the photos and add them to the listing.
 - API: in early access, not open yet.
@@ -1648,7 +1648,7 @@ Nothing is charged. You get 10 more every 30 days; unused ones do not add up. Af
 WallMock makes no more clean photos until your next month starts. Nothing extra is charged, and previews stay unlimited. You can move to a bigger plan at any time. On a yearly plan the photos also come month by month. Unused photos do not add up.
 
 - What if I need more than 10,000 photos a month?
-WallMock Business is coming soon: 30,000 photos for US$79 a month, and you can connect your own ChatGPT or Claude. Email hello@wallmock.com and we will tell you when it opens.
+WallMock Business is coming soon: 30,000 photos for US$59 a month. Connecting your own ChatGPT or Claude is coming to Studio and Business too. If you need even more photos, email hello@wallmock.com about a custom plan.
 
 - I subscribed at an earlier price. What changes for me?
 Nothing. You keep your price, and Pro and Studio keep unlimited photos, for as long as you stay subscribed to the same plan and billing period. The new prices, the 2,000 photos on Pro and the 10,000 on Studio are for new subscriptions, and for you only if you change your plan or billing period.
