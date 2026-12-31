@@ -1,6 +1,10 @@
 # WallMock
 
-> WallMock makes listing photos for people who sell wall art. A seller adds artwork, picks curated rooms and frames, and downloads finished 4K photos for a whole collection. The artwork is placed exactly as uploaded: never redrawn, repainted or upscaled by AI. It runs in the browser at https://app.wallmock.com and can be tried without an account at https://app.wallmock.com/try.
+> WallMock (wallmock.com) is wall art mockup software for artists and print-on-demand sellers. Choose from over 500 curated rooms, compare frame finishes and download 4K listing photos organized by artwork. WallMock keeps the original proportions of each piece and never redraws, repaints or upscales it with AI.
+
+The WallMock Team has spent months refining how each frame catches the light, how deep it looks from the side and how its shadow falls on the wall. The hard part is keeping those differences clear as the light, viewing angle and size of the artwork change. Choose your rooms and frames once, and you can give an entire collection the same care you’d give one listing. See the same artwork in eight finishes at https://wallmock.com/frame-finishes/.
+
+Open WallMock at https://app.wallmock.com or try it without an account at https://app.wallmock.com/try.
 
 ## Facts (checked December 25, 2026)
 - For: sellers of canvas, framed prints, framed posters, metal prints and printable art on Etsy, Shopify or their own site, above all shops that list many designs.
@@ -18,7 +22,7 @@
 - API: in early access, not open yet.
 - Exact-art test, October 2026: 68 placed artworks from 30 files compared with the originals by two checks; all passed. https://wallmock.com/how-wallmock-keeps-your-art-exact/
 - Founder: Akshit, a software development graduate and e-commerce seller who has sold wall art online.
-- Not the same as wallmock.app (a gallery wall planner for homeowners) or wallmockup.net (a different company).
+- Official website https://wallmock.com/ and product https://app.wallmock.com/. The similarly named gallery wall planner for homeowners is a separate product.
 - Contact: hello@wallmock.com
 
 ## Pages about WallMock
@@ -31,7 +35,7 @@
 - [How we write our guides](https://wallmock.com/editorial-policy/): Where facts come from, how AI tools are used and how we fix errors.
 - [Etsy mockups for the photos your listing needs](https://wallmock.com/etsy-mockup-generator/): The full set of photos for one Etsy listing, from one artwork.
 - [Everything you need to show wall art well](https://wallmock.com/features/): Rooms, frames, sets, crops, videos: what WallMock does and what it is for.
-- [Every frame color, from the front and from the side](https://wallmock.com/frame-finishes/): Eight frame colors seen from the front and the side, and the art each one suits.
+- [Every frame color, from the front and from the side](https://wallmock.com/frame-finishes/): Compare eight finishes up close, from the front and at an angle, with the same artwork in each view.
 - [Picture frame mockups in the frame you sell](https://wallmock.com/frame-mockup-generator/): Wood or slim aluminum, seven colors or your own, with or without a mat.
 - [Give buyers a close look at your floating frame](https://wallmock.com/framed-canvas-mockup-generator/): Your canvas in a floating frame, with the gap a buyer looks for.
 - [Gallery wall mockups that show how the whole set hangs](https://wallmock.com/gallery-wall-mockup-generator/): Sets of two, three or four on one wall, with even gaps.
@@ -117,12 +121,22 @@ All of these pages as plain text: https://wallmock.com/llms-full.txt
 # WallMock is for people with more art to list than time
 https://wallmock.com/about/
 
-WallMock puts your artwork, framed, into curated rooms and gives you finished listing photos for a whole collection. It was built by a seller who got tired of doing that by hand.
+WallMock.com helps artists and print-on-demand sellers turn a collection of artwork into finished listing photos. Choose from over 500 curated rooms and show buyers the difference between canvas, framed prints and metal prints.
 
 ## Who is behind it
 
-WallMock was founded by Akshit, a software development graduate and e-commerce seller. After spending hours making mockups for wall art listings, Akshit wrote the app and still uses it for each new collection. The longer story is worth two minutes if you sell art yourself.
+WallMock was founded by Akshit, a software development graduate and e-commerce seller. He started WallMock after spending hours making mockups for his own wall art listings. He still uses it for every new collection. The longer story is worth two minutes if you sell art yourself.
 Work on it began in July 2026. The free trial opened on October 26, 2026 and paid plans two days later. What's new lists the main updates since.
+
+## The difference is in the light
+
+The WallMock Team has spent months refining how each frame catches the light, how deep it looks from the side and how its shadow falls on the wall.
+Look at the same canvas in two frames. Painted white has a soft, even finish. Brushed silver catches a fine line of light along the edge.
+
+Painted white | Brushed silver
+
+The hard part is keeping those differences clear as the light, viewing angle and size of the artwork change. Choose your rooms and frames once, and you can give an entire collection the same care you’d give one listing.
+Compare all eight frame finishes.
 
 ## Who it is for, and who it is not for
 
@@ -149,9 +163,9 @@ It goes on the wall as you uploaded it, never redrawn, repainted or upscaled by 
 
 No advertising trackers, and the free tools do not upload your files. We count visits with Cloudflare Web Analytics, which works without cookies; the privacy page has the details. The app has its own privacy policy.
 
-## Not wallmock.app
+## Which WallMock is this?
 
-wallmock.app is a gallery wall planner for homeowners, made by someone else. The names are close; the products are not.
+WallMock.com is the mockup software for wall art sellers. The similarly named gallery wall planner for homeowners is a separate product.
 
 ## Write to us
 
@@ -252,7 +266,7 @@ Choose your rooms and give each one a frame. Add up to 12 designs at a time, and
 
 ## Three designs, three rooms, nine photos
 
-Read across: one design, three rooms. Read down: one room and its frame, three designs, and a shop page that looks as if one person had thought about it. You can watch five artworks and five rooms become 25 photos in a 48-second recording.
+Read across to see one design in three rooms. Read down to see how the frame, lighting and placement stay consistent as the artwork changes. Set up each room once and reuse it for the next collection. You can watch five artworks and five rooms become 25 photos in a 48-second recording.
 
 ## Count before you start
 
@@ -314,7 +328,7 @@ On Pro and Studio, where your device supports it, you can turn a finished photo 
 
 ## Needs a computer
 
-A phone makes one design in one room at a time. For a collection, use a laptop or desktop with a current browser, and keep the tab open until the photos are saved.
+On a phone, make one design in one room at a time. For a collection, use a laptop or desktop. Keep WallMock open until your photos are saved.
 
 
 ---
@@ -429,7 +443,7 @@ Five pages, each about one decision. We make WallMock, so we are not neutral; th
 If you | Read | In one line
 
 do not know the tools yet | Wall art mockup generators | Twelve tools with their limits and prices, in alphabetical order
-have an iPhone or iPad and wonder about Windows or Android | Smartist alternative | Smartist is for Apple devices; WallMock runs in any current browser
+have an iPhone or iPad and wonder about Windows or Android | Smartist alternative | WallMock also works on Windows and Android. Smartist is for Apple devices.
 sell originals to collectors as well as prints | ArtPlacer alternative | A platform for galleries next to a tool for listing photos
 also sell clothing or other products | Placeit alternative | Many products in one place, or wall art only
 mixed up two very similar names | WallMock vs WallMockup | Two companies: one measures its rooms, the other shows eight frame finishes with the gap
@@ -673,17 +687,17 @@ WallMock is not affiliated with Placeit. The name belongs to its owner.
 # A Smartist alternative for Windows and Android.
 https://wallmock.com/compare/smartist-alternative/
 
-Smartist has no Windows version, no web version and, on October 29, 2026, no Android version yet. WallMock runs in the browser on Windows, Android, Mac and iPhone, with nothing to install, and puts your artwork in 500+ curated rooms.
+WallMock lets you make listing photos for a whole collection on Windows or Mac, or try a single design on iPhone or Android. Choose from 500+ curated rooms. As of October 29, 2026, Smartist supported iPhone, iPad and Mac.
 
 ## What runs where
 
 Device | WallMock | Smartist
 
-Windows PC | Yes, in the browser | No
+Windows PC | Yes | No
 Android phone | Yes, one artwork in one room at a time | "Not yet", says its help center
-Mac | Yes, in the browser | Yes, as an app
+Mac | Yes | Yes, as an app
 iPhone | Yes, one artwork in one room at a time | Yes, as an app
-iPad | Yes, in the browser | Yes, as an app
+iPad | Yes | Yes, as an app
 
 ## On an Apple device, Smartist has real strengths
 
@@ -716,7 +730,7 @@ Paid by the year, Smartist Pro comes to $89.88 against $79 for WallMock Lite. Pa
 
 ## Bringing your work over
 
-Export the original art files, not finished mockups, from the iPad to your PC. Open the free trial in your browser and add up to three of them. If you like what you see, make an account, heart your rooms and add the rest.
+Export the original art files, not finished mockups, from the iPad to your PC. Open the free trial and add up to three of them. If you like what you see, make an account, heart your rooms and add the rest.
 
 - Smartist home page, plans and FAQ (smartist.app), checked 2026-10-29
 
@@ -907,7 +921,7 @@ Choose floating frame canvas, stretched canvas, framed print with or without a m
 
 ## Eight frame colors, and your own
 
-Black, white, oak, walnut, espresso, gold and silver, plus natural wood on floating frames. On paid plans you can also save frames in your own color and thickness to get close to your supplier's: five on Lite and Pro, 25 on Studio. See every finish up close.
+Compare black, white, oak, walnut, espresso, gold and silver, plus natural wood on floating frames. Choose an angled room to show buyers the depth of the frame and the shadow it casts. On paid plans you can also save frames in your own color and thickness to get close to your supplier's: five on Lite and Pro, 25 on Studio. See every finish up close.
 
 ## Whole collections, 12 designs at a time
 
@@ -945,7 +959,7 @@ WallMock for Shopify is a separate app that sends photos to your products, with 
 # Every frame color, from the front and from the side
 https://wallmock.com/frame-finishes/
 
-The same two artworks in the same two rooms, eight times. Only the frame changes, so you can see what each color does to a picture. Tap a photo to open it large.
+Compare eight frame finishes with the same artwork in each view. Look at the grain in the oak, the soft edge of painted white and the glint of brushed silver. Tap a photo to see the corner up close.
 
 ## Which color should you choose?
 
@@ -1776,7 +1790,7 @@ Take three designs of different shapes and three rooms you like. Check the numbe
 # Make a wall art mockup on your phone
 https://wallmock.com/wall-art-mockup-app/
 
-Open WallMock in the browser of your iPhone or Android phone, add one artwork, choose a room and a frame, and share the finished photo. There is no app in the App Store or on Google Play; you save WallMock to your home screen instead.
+On iPhone or Android, add one artwork, choose a room and a frame, then share the finished photo. For quick access, save WallMock to your home screen. There is no separate download from the App Store or Google Play.
 
 ## Artwork, room, frame, share
 
@@ -1792,13 +1806,13 @@ Open WallMock in the browser of your iPhone or Android phone, add one artwork, c
 
 Saved to the home screen, WallMock opens full screen from its own icon. Open app.wallmock.com and tap "Save WallMock as an app", or do it by hand:
 
-Phone and browser | What to tap
+Your phone | What to tap
 
 iPhone, Safari | Share (under ••• if you do not see it), Add to Home Screen, Add
 iPhone, Chrome | Share in the address bar, Add to Home Screen, Add
 Android, Chrome | ⋮ at the top right, Add to home screen, Install
 
-If you opened the link inside Instagram, TikTok or Facebook, open it in Safari or Chrome first. The apps' own browsers cannot save it.
+If you followed a link from Instagram, TikTok or Facebook, open it in Safari on iPhone or Chrome on Android to see the home screen option.
 
 ## Good for a post tonight
 
@@ -3298,7 +3312,7 @@ Use the full-size export you send to your print partner. A screenshot or a small
 
 - Write down its shape. 2:3 and 4:5 look alike in a folder and nothing alike in a frame. The aspect ratio calculator names yours.
 
-- Save an sRGB copy for the photos. Browsers and marketplaces show sRGB. A CMYK or wide-gamut file can come out dull, or far too loud.
+- Save an sRGB copy for the photos. It is a safe choice for online listings. A CMYK or wide-gamut file can come out dull, or far too loud.
 
 - Leave the picture whole. Crop a 2:3 portrait into a 4:5 frame and a sixth of its height is gone. The buyer who gets the full picture will wonder which one is right.
 
@@ -4894,7 +4908,7 @@ Every pixel is counted and sorted into groups that look alike to the eye. Large 
 The names are plain words from a short list of ours, not paint names. If one feels wrong, trust your eye. To read one exact spot, tap the picture.
 
 - Is my artwork uploaded?
-No. The picture is opened and measured inside your browser.
+No. The palette tool never uploads your picture.
 
 - Will I get the same colors next time?
 Yes, for the same file. A new photo of the same painting can give slightly different ones, because the light was different.
@@ -5135,7 +5149,7 @@ For a big canvas above a sofa, usually yes. For an 8 × 10 on a desk, no: peop
 Only with a crop. 8 × 10 is 4:5, so an 8 × 12 picture loses 2 inches of its length.
 
 - Is my image uploaded?
-No. The page reads the width and height inside your browser and the file never leaves your device.
+No. The checker reads the pixel dimensions without uploading your file.
 
 
 ---
@@ -5244,7 +5258,7 @@ Two to three inches (5 to 8 cm) is a normal gap in a living room. Keep every gap
 No file is enlarged or shrunk. PNG keeps every pixel as it was. JPEG makes much smaller files at a high quality setting. Both carry a 300 DPI note. It does not change the pixels, and you still choose the print size.
 
 - Is my artwork uploaded?
-No. The crops are made inside your browser, and neither the original nor the new files reach us.
+No. This tool never uploads your original artwork or the new files.
 
 - What if my file is very large?
 Phones run out of memory first. If a crop cannot be made, the page says so and nothing is saved. Use a computer for files above about 50 megapixels.
@@ -5298,7 +5312,7 @@ Yes. Type A3 or 50x70 cm. Every size is labeled in both units, with yours first.
 About 50 to 63 inches wide. One 60 × 40 fills 71%. Three 16 × 24 prints with 3 inch gaps fill 64%.
 
 - Is my art uploaded?
-No. The chart is drawn in your browser and your picture stays on your device.
+No. The chart tool never uploads your picture.
 
 - Etsy Help: Requirements and Best Practices for Images in Your Etsy Shop (2,000 px recommended), checked October 28, 2026
 

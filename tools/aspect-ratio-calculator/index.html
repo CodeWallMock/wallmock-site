@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="/pages-7.css?v=7">
 <link rel="stylesheet" href="/tools-7.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WallMock","item":"https://wallmock.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://wallmock.com/tools/"},{"@type":"ListItem","position":3,"name":"Aspect ratio calculator for prints","item":"https://wallmock.com/tools/aspect-ratio-calculator/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Aspect ratio calculator for prints","url":"https://wallmock.com/tools/aspect-ratio-calculator/","description":"Type 24x36, A4 or 4000 x 6000, or open your image. See the ratio, the print sizes that fit with nothing cut off, and how much every other size would crop.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://wallmock.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Aspect ratio calculator for prints","url":"https://wallmock.com/tools/aspect-ratio-calculator/","description":"Type 24x36, A4 or 4000 x 6000, or open your image. See the ratio, the print sizes that fit with nothing cut off, and how much every other size would crop.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://wallmock.com/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What ratio is 24 × 36?","acceptedAnswer":{"@type":"Answer","text":"2:3, the same shape as 8 × 12, 12 × 18, 16 × 24 and 20 × 30 inches. At 300 DPI it needs a file of 7200 × 10800 pixels."}},{"@type":"Question","name":"What ratio is 11 × 14?","acceptedAnswer":{"@type":"Answer","text":"11:14. It is close to 4:5 but not the same, so an 8 × 10 file loses 1.8% of its width at 11 × 14. The only other common size with this shape is 22 × 28 inches."}},{"@type":"Question","name":"Is A4 the same as 2:3?","acceptedAnswer":{"@type":"Answer","text":"No. Every A size is 1:1.414 and 2:3 is 1:1.5. A 2:3 file printed on A4 loses 5.7% of its height."}},{"@type":"Question","name":"Does the unit change the ratio?","acceptedAnswer":{"@type":"Answer","text":"No. 4000 × 6000 pixels, 12 × 18 inches and 40 × 60 cm are all 2:3."}}]}</script>
 </head>
 <body class="p7">
@@ -49,7 +49,7 @@
 </div>
 <div class="more7">
 <div class="file7"><span>Open an image instead</span><input type="file" id="ar-file" accept="image/*" aria-label="Open an image to read its size"></div>
-<p class="hint7">Your image stays in your browser. Nothing is uploaded.</p>
+<p class="hint7">This calculator never uploads your image.</p>
 <div class="f7"><span class="lab7">Same shape at another size</span><div class="row7"><input type="text" inputmode="decimal" id="ar-new" value="16" autocomplete="off" aria-label="New side"><select id="ar-side" aria-label="Which side is that"><option value="wide">wide</option><option value="high">high</option></select></div><output class="ok7" id="ar-other" for="ar-new ar-side">16 wide × 24 high</output></div>
 </div>
 </form>

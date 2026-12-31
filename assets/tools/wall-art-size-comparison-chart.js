@@ -79,7 +79,7 @@ function update(e) {
 }
 if ($("sc")) {
   files("sc-art", async ([f]) => { $("sc-aerr").hidden = true; try { const n = await openImage(f); art?.img.close?.(); art = n; $("sc-aname").textContent = `${n.name.length > 30 ? `${n.name.slice(0, 27)}...` : n.name}, cut to each shape`; $("sc-aclear").hidden = false; update(); } catch (e) { $("sc-aerr").textContent = e.message; $("sc-aerr").hidden = false; say(e.message, true); } });
-  $("sc-aclear").addEventListener("click", () => { art?.img.close?.(); art = null; $("sc-aname").textContent = "Optional. It stays in your browser."; $("sc-aclear").hidden = true; $("sc-art").focus({ preventScroll: true }); update(); });
-  $("sc-save").addEventListener("click", () => { const c = document.createElement("canvas"), [W, H] = picture(); draw(c, W, H, shown); const jpg = !!art; c.toBlob((b) => { if (!b) { say("The picture could not be made in this browser.", true); return; } save(b, `wall-art-size-chart.${jpg ? "jpg" : "png"}`); say("Chart saved.", true); }, jpg ? "image/jpeg" : "image/png", 0.93); });
+  $("sc-aclear").addEventListener("click", () => { art?.img.close?.(); art = null; $("sc-aname").textContent = "Optional. Nothing is uploaded."; $("sc-aclear").hidden = true; $("sc-art").focus({ preventScroll: true }); update(); });
+  $("sc-save").addEventListener("click", () => { const c = document.createElement("canvas"), [W, H] = picture(); draw(c, W, H, shown); const jpg = !!art; c.toBlob((b) => { if (!b) { say("Could not save the chart. Try a smaller image or another device.", true); return; } save(b, `wall-art-size-chart.${jpg ? "jpg" : "png"}`); say("Chart saved.", true); }, jpg ? "image/jpeg" : "image/png", 0.93); });
   watch($("sc"), update);
 }

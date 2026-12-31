@@ -1,4 +1,4 @@
-// Small helpers the free tools share: reading fields and files, copying, saving. Files are opened in the browser and never leave it.
+// Small helpers the free tools share: reading fields and files, copying, saving. No file uploads.
 import { number, parseSize } from "./sizes.js?v=7";
 
 export const $ = (id) => document.getElementById(id);
@@ -33,13 +33,13 @@ export async function copy(text, button) {
   let ok = false;
   if (navigator.clipboard?.writeText) ok = await Promise.race([navigator.clipboard.writeText(text).then(() => true, () => false), new Promise((r) => setTimeout(() => r(false), 1500))]);
   if (!ok) { const t = el("textarea"); t.value = text; t.readOnly = true; t.style.cssText = "position:fixed;top:0;opacity:0"; document.body.append(t); t.select(); try { ok = document.execCommand("copy"); } catch {} t.remove(); button?.focus({ preventScroll: true }); }
-  say(ok ? "Copied." : "Your browser did not allow copying. Select the text and copy it yourself.", true);
+  say(ok ? "Copied." : "Could not copy automatically. Select the text and copy it manually.", true);
   if (button) { const was = button.dataset.label ?? (button.dataset.label = button.textContent); button.textContent = ok ? "Copied" : "Not copied"; clearTimeout(button.timer); button.timer = setTimeout(() => { button.textContent = was; }, 1600); }
   return ok;
 }
 export function save(blob, name) { const a = el("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
 
-/** Opens an image file in the browser, turned the way the camera meant it. Throws a plain sentence when it cannot. */
+/** Opens an image in its original orientation. Throws a plain sentence when it cannot. */
 export async function openImage(file) {
   let img = null;
   if ("createImageBitmap" in window) { try { img = await createImageBitmap(file, { imageOrientation: "from-image" }); } catch {} }

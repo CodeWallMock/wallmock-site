@@ -1,4 +1,4 @@
-// Printable size pack: one artwork -> crops for the sizes buyers frame, one crop for one size, or two or three panels. Everything happens in the browser.
+// Printable size pack: one artwork -> crops for the sizes buyers frame, one crop for one size, or two or three panels.
 import { ISO, baseName, crop, cutShare, familyById, familyName, fmt, largest, long2short, number, orientation, panels, printAt, round, sheet, toIn } from "./sizes.js?v=7";
 import { withDpi, zip } from "./zip.js?v=7";
 import { $, copy, el, files, openImage, put, rows, save, say, watch, wrong } from "./kit.js?v=7";
@@ -98,9 +98,9 @@ function update() {
   $("sp-cards").classList.toggle("one7", m === "one"); $("sp-cards").hidden = !cards.length; cards.forEach(fillCard); summary();
 }
 
-/** Draws one file at full size and checks that the browser really drew it (phones refuse very large pictures without a word). */
+/** Check for a missing image on devices that cannot handle very large files. */
 async function make(w, h, paint, [mime, ext]) {
-  const big = new Error(`${fmt(w)} × ${fmt(h)} px is more than this browser can make. Try a computer, or a smaller file.`);
+  const big = new Error(`${fmt(w)} × ${fmt(h)} px is too large for this device. Try a smaller size or use a computer.`);
   if (w > MAX_SIDE || h > MAX_SIDE || w * h > MAX_AREA) throw big;
   const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d"); if (!x) throw big;
   x.fillStyle = "#fff"; x.fillRect(w - 1, h - 1, 1, 1); let seen = 0; try { seen = x.getImageData(w - 1, h - 1, 1, 1).data[3]; } catch {} if (!seen) throw big;

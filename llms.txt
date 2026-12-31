@@ -1,6 +1,10 @@
 # WallMock
 
-> WallMock makes listing photos for people who sell wall art. A seller adds artwork, picks curated rooms and frames, and downloads finished 4K photos for a whole collection. The artwork is placed exactly as uploaded: never redrawn, repainted or upscaled by AI. It runs in the browser at https://app.wallmock.com and can be tried without an account at https://app.wallmock.com/try.
+> WallMock (wallmock.com) is wall art mockup software for artists and print-on-demand sellers. Choose from over 500 curated rooms, compare frame finishes and download 4K listing photos organized by artwork. WallMock keeps the original proportions of each piece and never redraws, repaints or upscales it with AI.
+
+The WallMock Team has spent months refining how each frame catches the light, how deep it looks from the side and how its shadow falls on the wall. The hard part is keeping those differences clear as the light, viewing angle and size of the artwork change. Choose your rooms and frames once, and you can give an entire collection the same care you’d give one listing. See the same artwork in eight finishes at https://wallmock.com/frame-finishes/.
+
+Open WallMock at https://app.wallmock.com or try it without an account at https://app.wallmock.com/try.
 
 ## Facts (checked December 25, 2026)
 - For: sellers of canvas, framed prints, framed posters, metal prints and printable art on Etsy, Shopify or their own site, above all shops that list many designs.
@@ -18,7 +22,7 @@
 - API: in early access, not open yet.
 - Exact-art test, October 2026: 68 placed artworks from 30 files compared with the originals by two checks; all passed. https://wallmock.com/how-wallmock-keeps-your-art-exact/
 - Founder: Akshit, a software development graduate and e-commerce seller who has sold wall art online.
-- Not the same as wallmock.app (a gallery wall planner for homeowners) or wallmockup.net (a different company).
+- Official website https://wallmock.com/ and product https://app.wallmock.com/. The similarly named gallery wall planner for homeowners is a separate product.
 - Contact: hello@wallmock.com
 
 ## Pages about WallMock
@@ -31,7 +35,7 @@
 - [How we write our guides](https://wallmock.com/editorial-policy/): Where facts come from, how AI tools are used and how we fix errors.
 - [Etsy mockups for the photos your listing needs](https://wallmock.com/etsy-mockup-generator/): The full set of photos for one Etsy listing, from one artwork.
 - [Everything you need to show wall art well](https://wallmock.com/features/): Rooms, frames, sets, crops, videos: what WallMock does and what it is for.
-- [Every frame color, from the front and from the side](https://wallmock.com/frame-finishes/): Eight frame colors seen from the front and the side, and the art each one suits.
+- [Every frame color, from the front and from the side](https://wallmock.com/frame-finishes/): Compare eight finishes up close, from the front and at an angle, with the same artwork in each view.
 - [Picture frame mockups in the frame you sell](https://wallmock.com/frame-mockup-generator/): Wood or slim aluminum, seven colors or your own, with or without a mat.
 - [Give buyers a close look at your floating frame](https://wallmock.com/framed-canvas-mockup-generator/): Your canvas in a floating frame, with the gap a buyer looks for.
 - [Gallery wall mockups that show how the whole set hangs](https://wallmock.com/gallery-wall-mockup-generator/): Sets of two, three or four on one wall, with even gaps.
