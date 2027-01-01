@@ -24,6 +24,82 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://wallmock.com/#app","name":"WallMock","url":"https://wallmock.com/","image":"https://wallmock.com/logo.png","screenshot":"https://wallmock.com/assets/hero.webp","applicationCategory":"DesignApplication","operatingSystem":"Windows, macOS, iOS, iPadOS, Android","description":"WallMock makes room photos for wall art sellers: your exact artwork as floating frame canvas, stretched canvas, framed print, framed poster or metal print, up to 100 artworks in one run on the Studio plan.","publisher":{"@id":"https://wallmock.com/#org"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","url":"https://app.wallmock.com/create","availability":"https://schema.org/InStock","description":"Free includes 10 selected rooms, 10 watermark-free downloads in total, up to 4K and 100 watermarked previews every 30 days."},{"@type":"Offer","name":"Lite","price":"9","priceCurrency":"USD","url":"https://wallmock.com/pricing/","availability":"https://schema.org/InStock","category":"Subscription","priceSpecification":{"@type":"UnitPriceSpecification","price":"9","priceCurrency":"USD","billingDuration":"P1M","unitText":"month"},"description":"200 clean 4K (up to 4096 px) images a month and unlimited previews, billed monthly, or $79 a year"},{"@type":"Offer","name":"Pro","price":"19","priceCurrency":"USD","url":"https://wallmock.com/pricing/","availability":"https://schema.org/InStock","category":"Subscription","priceSpecification":{"@type":"UnitPriceSpecification","price":"19","priceCurrency":"USD","billingDuration":"P1M","unitText":"month"},"description":"2,000 clean 4K (up to 4096 px) images a month, unlimited previews and listing videos, billed monthly, or $179 a year"},{"@type":"Offer","name":"WallMock Studio plan","price":"29","priceCurrency":"USD","url":"https://wallmock.com/pricing/","availability":"https://schema.org/InStock","category":"Subscription","priceSpecification":{"@type":"UnitPriceSpecification","price":"29","priceCurrency":"USD","billingDuration":"P1M","unitText":"month"},"description":"10,000 clean 4K (up to 4096 px) images a month, everything in Pro and up to 25 saved frame colors, billed monthly, or $279 a year"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Start free. Pay when your shop needs more photos.","url":"https://wallmock.com/pricing/","description":"Start free with 10 clean photos in total, up to 4K. Lite is $9 a month for 200 images, Pro $19 for 2,000, Studio $29 for 10,000. Cancel any time.","dateModified":"2027-01-01","isPartOf":{"@id":"https://wallmock.com/#website"},"publisher":{"@id":"https://wallmock.com/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens after my 10 free downloads?","acceptedAnswer":{"@type":"Answer","text":"Nothing is charged. The 10 downloads do not refill. You can still preview the 10 Free rooms. Earlier Free downloads count toward the ten. If you already used ten, you have no free downloads left. Paid plans add a monthly allowance, room recommendations and bulk downloads."}},{"@type":"Question","name":"What happens when I have used my photos for the month?","acceptedAnswer":{"@type":"Answer","text":"WallMock makes no more clean photos until your next month starts. Nothing extra is charged, and previews stay unlimited. You can move to a bigger plan at any time. On a yearly plan the photos also come month by month. Unused photos do not add up."}},{"@type":"Question","name":"What if I need more than 10,000 photos a month?","acceptedAnswer":{"@type":"Answer","text":"WallMock Business is coming soon: 30,000 photos for US$59 a month. If you need even more photos, email hello@wallmock.com about a custom plan."}},{"@type":"Question","name":"I subscribed at an earlier price. What changes for me?","acceptedAnswer":{"@type":"Answer","text":"Nothing. You keep your price, and Pro and Studio keep unlimited photos, for as long as you stay subscribed to the same plan and billing period. The new prices, the 2,000 photos on Pro and the 10,000 on Studio are for new subscriptions, and for you only if you change your plan or billing period."}},{"@type":"Question","name":"Do these plans send photos to my Shopify store?","acceptedAnswer":{"@type":"Answer","text":"That is the job of WallMock for Shopify , a separate app in the Shopify App Store with its own plans, billed by Shopify. With a plan from this page you download the photos and upload them wherever you sell. Sending to a connected store requires an eligible paid plan."}}]}</script>
+<style>
+/* Pricing only. Two groups remain on one page, with real links for smaller screens. */
+.p7 main#main {padding-top:30px}
+.p7 #main .plan-intro .crumb {margin:0 0 12px}
+.p7 #main .plan-intro h1 {font-size:clamp(36px,3.7vw,56px);max-width:none;margin:0 0 12px}
+.p7 #main .plan-intro .short {font-size:18px;line-height:1.45;max-width:90ch;margin:0 0 25px;color:var(--muted)}
+.p7 #main .plan-guide {display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:15px;margin:0 0 18px}
+.p7 #main .plan-jumps {display:none}
+.p7 #main .plan-grouping {display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin:0 0 18px}
+.p7 #plans .audience {display:flex;flex-direction:column;min-width:0;scroll-margin-top:14px}
+.p7 #plans .audience>h2 {display:flex;align-items:center;gap:10px;margin:0 0 14px;font:500 25px/1.18 var(--serif);letter-spacing:-.02em}
+.p7 #plans .audience>h2 svg {width:24px;height:24px;flex-shrink:0;color:var(--link)}
+.p7 #plans .plans7 {grid-template-columns:repeat(3,minmax(0,1fr));flex:1;margin:0;border-radius:16px;overflow:clip}
+.p7 #plans .volume .plans7 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.p7 #plans .plans7>article {padding:23px clamp(15px,1.3vw,21px) 18px;min-width:0;gap:0;scroll-margin-top:24px}
+.p7 #plans .plans7 .pick7 {background:#eff5ec;box-shadow:inset 0 4px #548266}
+.p7 #plans .plans7 #plan-studio {background:#172e30;color:#fff;border-color:#172e30}
+.p7 #plans .plans7 h3 {font:600 22px/28px var(--sans);letter-spacing:-.026em;margin:0 0 5px}
+.p7 #plans .plans7 .who7 {font-size:14px;line-height:20px;min-height:40px;margin-bottom:12px;text-wrap:pretty}
+.p7 #plans .plans7 .amount7 {display:flex;align-items:baseline;gap:4px 6px;flex-wrap:wrap;line-height:1.4;font-size:14px}
+.p7 #plans .amount7 strong {line-height:1.15;font-family:var(--serif);font-size:clamp(26px,2.35vw,35px);letter-spacing:-.034em;overflow-wrap:anywhere}
+.p7 #plans .plans7 .year7 {font-size:14px;line-height:21px;margin:3px 0 17px}
+.p7 #plans .plans7 ul {font-size:14.5px;line-height:1.42;margin:0 0 22px;padding:0}
+.p7 #plans .plans7 li {padding:8px 0 8px 19px;position:relative;margin:0;text-wrap:pretty}
+.p7 #plans .plans7 li:before {content:"";position:absolute;left:1px;top:14px;width:9px;height:5px;transform:rotate(-45deg);border-bottom:1.7px solid var(--link);border-left:1.7px solid var(--link)}
+.p7 #plans .plans7 li:first-child {font-weight:600}
+.p7 #plans .plans7 .btn {justify-content:center;text-align:center;padding:8px;line-height:1.25;min-height:46px;width:100%;font-size:15px;border-radius:10px}
+.p7 #plans #plan-studio :is(.year7,.who7) {color:#d7e1df}
+.p7 #plans #plan-studio li {border-color:#385252}
+.p7 #plans #plan-studio li:before {border-color:var(--accent)}
+.p7 #plans #plan-studio .btn {color:var(--ink);background:var(--accent);border-color:var(--accent)}
+.p7 #plans #plan-studio .btn:hover {background:#e3ffaf}
+.p7 #plans #plan-studio a:focus-visible {outline:3px solid white;outline-offset:3px}
+.p7 #plans .plans7 article {display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;align-items:start}
+.p7 #plans .plans7 .btn {align-self:end}
+@supports not (grid-template-rows:subgrid) {.p7 #plans .plans7 article{display:flex;align-items:stretch;grid-row:auto}}
+@media(max-width:1120px){
+.p7 #main .plan-grouping {grid-template-columns:1fr;gap:32px}
+.p7 #main .plan-jumps {display:flex;gap:12px;flex-wrap:wrap}
+.p7 #main .plan-jumps a {font-weight:600;display:inline-flex;align-items:center;gap:7px;text-decoration:none;border:1px solid var(--line);padding:9px 15px;border-radius:40px;min-height:44px}
+.p7 #main .plan-jumps a:hover {background:var(--soft)}
+.p7 #plans .plans7>article+article {border-top:none;border-left:1px solid var(--line)}
+.p7 #plans .plans7 .who7 {min-height:0}
+.p7 #plans .plans7>article {padding:22px}
+.p7 #plans .plans7 ul {font-size:15px}
+.p7 #plans .amount7 strong {font-size:34px}
+}
+@media(max-width:740px){
+.p7 main#main {padding-top:22px}
+.p7 #main .plan-intro .short {font-size:16px;margin:0 0 17px}
+.p7 #main .plan-guide {gap:12px;font-size:14px;margin:0 0 23px}
+.p7 #main .plan-jumps {display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.p7 #main .plan-jumps a {padding:8px 11px;line-height:1.32;justify-content:space-between;border-radius:10px;background:var(--soft);font-size:14px}
+.p7 #plans .audience .plans7 {grid-template-columns:minmax(0,1fr);border:0;gap:14px;overflow:visible}
+.p7 #plans .audience>h2 {font-size:24px;margin-bottom:12px}
+.p7 #plans .plans7>article {display:flex;align-items:stretch;grid-row:auto;padding:20px;border-radius:14px;border:1px solid var(--line)}
+.p7 #plans .plans7 .who7 {margin-bottom:13px}
+.p7 #plans .plans7 .year7 {margin-bottom:13px}
+.p7 #plans .plans7 ul {margin-bottom:16px}
+.p7 #plans .plans7 li {padding-block:7px}
+.p7 #plans .plans7 li:before {top:13px}
+}
+.p7 #main .plan-intro+.wide7 {margin-top:0;padding-top:0}
+.p7 #plans .plans7 {grid-template-rows:auto auto auto auto auto minmax(0,1fr)}
+.p7 #plans .plans7 article .btn {grid-row:5;margin:0 0 18px}
+.p7 #plans .plans7 article ul {grid-row:6;margin:0}
+.p7 #plans .plans7 article .year7 {min-height:0}
+@media(min-width:1121px){
+.p7 #main .plan-guide {margin-bottom:10px;justify-content:flex-start}
+
+.p7 #main .plan-intro .short {margin-bottom:12px}
+.p7 #plans .volume>h2 {padding-right:0}
+.p7 #main .plan-grouping {margin-top:16px}
+}
+@media(max-width:740px){.p7 #plans .plans7 {grid-template-rows:auto}.p7 #plans .plans7 article .btn {margin:0 0 16px}.p7 #plans .plans7 article ul{margin:0}}
+</style>
 </head>
 <body class="p7">
 <a class="skip" href="#main">Skip to content</a>
@@ -33,24 +109,22 @@
 <div class="top-cta"><a class="nav-in" href="https://app.wallmock.com/create?src=site-pricing">Sign in</a><a class="nav-try" href="https://app.wallmock.com/create?src=site-pricing">Sign up free</a></div>
 </div></header>
 <main id="main">
-<div class="wrap"><p class="crumb"><a href="/">WallMock</a></p><h1>Start free. Pay when your shop needs more photos.</h1><p class="short">Try your art in 10 rooms with Free. Paid plans add over 500 rooms, custom frames and bulk downloads for whole collections.</p></div><div class="wrap body wide7"><section class="plans7" id="plans" aria-label="Plans">
-<article id="plan-free"><h2 id="free">Free</h2><p class="who7">To try it on real listings</p>
+<div class="wrap plan-intro"><p class="crumb"><a href="/">WallMock</a></p><h1>Start free. Pay when your shop needs more photos.</h1><p class="short">Try your art in 10 rooms with Free. Paid plans add over 500 rooms, custom frames and bulk downloads for whole collections.</p></div><div class="wrap body wide7"><nav class="plan-guide" aria-label="Choose a plan"><div class="plan-jumps"><a href="#artists">Artists &amp; small shops <span aria-hidden="true">↓</span></a><a href="#volume">Bulk sellers &amp; teams <span aria-hidden="true">↓</span></a></div><a href="#compare">Compare photo and queue limits <span aria-hidden="true">↓</span></a></nav><div class="plan-grouping" id="plans"><section class="audience artists" id="artists" aria-labelledby="artists-title"><h2 id="artists-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h18v16H3z M3 16l5-5 5 5 3-3 5 5 M17 8a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 1 1 2.8 0"/></svg>Artists &amp; small shops</h2><div class="plans7"><article id="plan-free"><h3 id="free">Free</h3><p class="who7">To try it on real listings</p>
 <p class="amount7"><strong data-free-price>USD 0</strong></p><p class="year7">No card needed</p>
-<ul><li>10 clean downloads in total, up to 4K</li><li>100 previews every 30 days<br>Watermarked, up to 1024 px</li><li>10 selected rooms</li><li>One artwork at a time</li><li>Five finishes and four product types</li></ul>
-<a class="btn ghost" href="https://app.wallmock.com/create?src=site-pricing">Create a free account</a></article>
-<article id="plan-lite"><h2 id="lite">Lite</h2><p class="who7">For a new or small shop</p>
+<a class="btn ghost" href="https://app.wallmock.com/create?src=site-pricing">Create a free account</a>
+<ul><li>10 clean downloads in total, up to 4K</li><li>100 previews every 30 days<br>Watermarked, up to 1024 px</li><li>10 selected rooms</li><li>One artwork at a time</li><li>Five finishes and four product types</li></ul></article><article id="plan-lite"><h3 id="lite">Lite</h3><p class="who7">For a new or small shop</p>
 <p class="amount7"><strong data-price-plan="lite" data-price-kind="monthly">USD 9</strong> a month</p><p class="year7">or <span data-price-plan="lite" data-price-kind="annual">USD 79</span> a year</p>
-<ul><li>200 clean photos a month, up to 4K</li><li>Up to 12 designs per desktop queue</li><li>Unlimited previews</li><li>All 500+ rooms and 2 <a href="#angled-rooms">angled rooms</a></li><li>Sets of two, three and four</li><li>The rooms that suit each artwork shown first</li><li>5 saved frame colors of your own</li></ul>
-<a class="btn ghost" href="https://app.wallmock.com/plans?src=site-pricing">Choose Lite</a></article>
-<article id="plan-pro" class="pick7"><h2 id="pro">Pro</h2><p class="who7">For shops that list every week</p>
+<a class="btn ghost" href="https://app.wallmock.com/plans?src=site-pricing">Choose Lite</a>
+<ul><li>200 clean photos a month, up to 4K</li><li>Up to 12 designs per desktop queue</li><li>Unlimited previews</li><li>All 500+ rooms and 2 <a href="#angled-rooms">angled rooms</a></li><li>Sets of two, three and four</li><li>The rooms that suit each artwork shown first</li><li>5 saved frame colors of your own</li></ul></article><article id="plan-pro" class="pick7"><h3 id="pro">Pro</h3><p class="who7">For shops that list every week</p>
 <p class="amount7"><strong data-price-plan="pro" data-price-kind="monthly">USD 19</strong> a month</p><p class="year7">or <span data-price-plan="pro" data-price-kind="annual">USD 179</span> a year</p>
-<ul><li>2,000 clean photos a month, up to 4K</li><li>Up to 25 designs per desktop queue</li><li>Everything in Lite</li><li>Every <a href="#angled-rooms">angled room</a>, including new ones</li><li>Listing videos</li><li>Your emails are answered first</li></ul>
-<a class="btn" href="https://app.wallmock.com/plans?src=site-pricing">Choose Pro</a></article>
-<article id="plan-studio"><h2 id="studio">Studio</h2><p class="who7">For bulk sellers and big catalogs</p>
+<a class="btn" href="https://app.wallmock.com/plans?src=site-pricing">Choose Pro</a>
+<ul><li>2,000 clean photos a month, up to 4K</li><li>Up to 25 designs per desktop queue</li><li>Everything in Lite</li><li>Every <a href="#angled-rooms">angled room</a>, including new ones</li><li>Listing videos</li><li>Your emails are answered first</li></ul></article></div></section><section class="audience volume" id="volume" aria-labelledby="volume-title"><h2 id="volume-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg>Bulk sellers &amp; teams</h2><div class="plans7"><article id="plan-studio"><h3 id="studio">Studio</h3><p class="who7">For bulk sellers and big catalogs</p>
 <p class="amount7"><strong data-price-plan="studio" data-price-kind="monthly">USD 29</strong> a month</p><p class="year7">or <span data-price-plan="studio" data-price-kind="annual">USD 279</span> a year</p>
-<ul><li>10,000 clean photos a month, up to 4K</li><li>Up to 100 designs per desktop queue</li><li>Everything in Pro</li><li>25 saved frame colors of your own</li><li>20% off WallMock API images when the API opens</li></ul>
-<a class="btn ghost" href="https://app.wallmock.com/plans?src=site-pricing">Choose Studio</a></article>
-</section>
+<a class="btn ghost" href="https://app.wallmock.com/plans?src=site-pricing">Choose Studio</a>
+<ul><li>10,000 clean photos a month, up to 4K</li><li>Up to 100 designs per desktop queue</li><li>Everything in Pro</li><li>25 saved frame colors of your own</li><li>20% off WallMock API images when the API opens</li></ul></article><article id="plan-business"><h3 id="business">Business</h3><p class="who7">For larger catalogs and teams</p>
+<p class="amount7"><strong>USD 59</strong> a month</p><p class="year7">Coming soon</p>
+<a class="btn ghost" href="mailto:hello@wallmock.com?subject=WallMock%20Business">Ask about Business</a>
+<ul><li><strong>30,000 photos a month</strong></li><li>Custom plans for higher volumes</li></ul></article></div></section></div>
 <p class="fine7">Cancel any time. Payment by Stripe. <a href="/refunds/">Refund policy</a>. Taxes may apply at checkout. <span id="pricing-currency-help">Prices in US dollars.</span></p>
 <p class="sr" id="pricing-currency-status" role="status"></p>
 
