@@ -104,7 +104,7 @@ function startFilm() {
     const say = (t) => { msg.textContent = t; msg.classList.add("fd-err"); live.textContent = t; };
     const after = () => {
       msg.textContent = ""; msg.classList.remove("fd-err");
-      const a = document.createElement("a"); a.href = "https://app.wallmock.com/try?src=site-home-drop"; a.textContent = "See it in more rooms, free";
+      const a = document.createElement("a"); a.href = "https://app.wallmock.com/create?src=site-home-drop"; a.textContent = "Create a free account";
       const b = document.createElement("button"); b.type = "button"; b.textContent = "Back to the sample"; b.addEventListener("click", reset);
       msg.append(a, " · ", b);
     };
