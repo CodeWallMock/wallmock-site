@@ -1,23 +1,23 @@
 # WallMock
 
-> WallMock (wallmock.com) is wall art mockup software for artists and print-on-demand sellers. Choose from over 500 curated rooms, compare frame finishes and download 4K listing photos organized by artwork. WallMock keeps the original proportions of each piece and never redraws, repaints or upscales it with AI.
+> WallMock (wallmock.com) is wall art mockup software for artists and print-on-demand sellers. Choose from over 500 curated rooms, compare frame finishes and download listing photos up to 4K organized by artwork. WallMock keeps the original proportions of each piece and never redraws, repaints or upscales it with AI.
 
 The WallMock Team has spent months refining how each frame catches the light, how deep it looks from the side and how its shadow falls on the wall. The hard part is keeping those differences clear as the light, viewing angle and size of the artwork change. Choose your rooms and frames once, and you can give an entire collection the same care you’d give one listing. See the same artwork in eight finishes at https://wallmock.com/frame-finishes/.
 
-Open WallMock at https://app.wallmock.com or try it without an account at https://app.wallmock.com/try.
+Sign in or create a free account at https://app.wallmock.com/create.
 
-## Facts (checked December 25, 2026)
+## Facts (checked January 1, 2027)
 - For: sellers of canvas, framed prints, framed posters, metal prints and printable art on Etsy, Shopify or their own site, above all shops that list many designs.
 - Products shown: floating frame canvas, stretched canvas, framed prints with or without a mat, frameless metal prints, slim aluminum frames in black, gold or silver. Loose, unframed posters are not included.
 - Frame colors: black, white, natural oak, walnut, espresso, gold, silver, and natural wood on floating frames. Paid plans also save frames in your own color (5 on Lite and Pro, 25 on Studio).
 - Rooms: more than 500 curated, digitally staged interiors. Eighteen angled rooms show the art from the side, so the depth of the frame is visible (2 on Lite, all on Pro and Studio, none on Free).
 - Shapes: any, from square to 3:1 panoramas and 1:3 tall pieces. Art is never stretched or cropped to fit a room.
-- Collections: on a computer, every artwork is made in every chosen room that suits its shape: up to 100 artworks in one run on Studio, 25 on Pro or 12 on Lite, with up to 20 front-facing rooms each. Paid phone queues save smaller ZIP parts. Use a supported desktop browser to save directly to a folder.
-- Photo size: up to 4096 pixels on the long side on every plan. Square crops may be smaller.
+- Paid collections on phones and computers. A regular batch holds up to 12 designs. Queue up to 12 on Lite, 25 on Pro or 100 on Studio, each in up to 20 compatible front-facing rooms. Phone queues save smaller ZIP parts.
+- Download size on every plan is up to 4K (4096 pixels on the long side). Square crops are often smaller.
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
-- Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
-- Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Existing subscribers keep their price, and existing Pro and Studio subscribers keep unlimited photos, for as long as they stay subscribed. Coming soon, not on sale yet: Business, US$59 a month for 30,000 photos, and connecting your own ChatGPT or Claude on Studio and Business. More photos than that: a custom plan by email, hello@wallmock.com. Current prices and other currencies: https://wallmock.com/pricing/
-- Shopify: WallMock for Shopify is a separate app with its own plans (Free; Lite US$9 a month for 200 photos, Pro US$19 for 2,000, Studio US$29 for 10,000): https://apps.shopify.com/wallmock
+- Free Studio beta requires an account. No card required. One artwork at a time, 10 rooms, five finishes, four products. Other rooms are locked examples. Get 100 watermarked previews every 30 days at up to 1024 pixels and 10 clean downloads up to 4K in total. The download allowance never renews. Earlier Free downloads count. Free Studio sends the artwork to WallMock for temporary processing when you request a preview or download. Bulk work, recommendations, custom frame colors, thickness and detail controls require a paid plan.
+- Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Earlier subscriptions keep the price and earlier Pro and Studio subscribers keep unlimited photos while the same plan and billing period stay active. Coming soon, not on sale yet: Business, US$59 a month for 30,000 photos, with details to be confirmed before launch. More photos than that: a custom plan by email, hello@wallmock.com. Current prices and other currencies: https://wallmock.com/pricing/
+- Shopify plans are billed by Shopify. Sending to products needs an eligible paid plan. Check current prices and availability in Shopify. https://apps.shopify.com/wallmock
 - Etsy: there is no connection to Etsy. Sellers download the photos and add them to the listing.
 - API: in early access, not open yet.
 - Exact-art test, October 2026: 68 placed artworks from 30 files compared with the originals by two checks; all passed. https://wallmock.com/how-wallmock-keeps-your-art-exact/
@@ -29,26 +29,26 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [WallMock is for people with more art to list than time](https://wallmock.com/about/): Who builds WallMock, and how we check what we publish.
 - [A wall art mockup API, in early access](https://wallmock.com/api/): Room photos made from your own system. In early access.
 - [Akshit](https://wallmock.com/authors/ak/): Who is responsible for the guides on this site.
-- [Make listing photos for your whole wall art collection.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, then up to 100 designs in one run on Studio.
+- [Create a consistent set of listing photos for every design.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, then up to 100 designs in one run on Studio.
 - [Show the frames you make, in rooms people want to live in](https://wallmock.com/business/): For print labs, framers, marketplaces and large art shops.
 - [Canvas mockups, framed or stretched](https://wallmock.com/canvas-print-mockup-generator/): Bare stretched canvas or a floating frame, in the room you choose.
 - [How we write our guides](https://wallmock.com/editorial-policy/): Where facts come from, how AI tools are used and how we fix errors.
-- [Etsy mockups for the photos your listing needs](https://wallmock.com/etsy-mockup-generator/): The full set of photos for one Etsy listing, from one artwork.
+- [Etsy wall art mockups for canvas, prints and posters](https://wallmock.com/etsy-mockup-generator/): The full set of photos for one Etsy listing, from one artwork.
 - [Everything you need to show wall art well](https://wallmock.com/features/): Rooms, frames, sets, crops, videos: what WallMock does and what it is for.
 - [Every frame color, from the front and from the side](https://wallmock.com/frame-finishes/): Compare eight finishes up close, from the front and at an angle, with the same artwork in each view.
 - [Picture frame mockups in the frame you sell](https://wallmock.com/frame-mockup-generator/): Wood or slim aluminum, seven colors or your own, with or without a mat.
 - [Give buyers a close look at your floating frame](https://wallmock.com/framed-canvas-mockup-generator/): Your canvas in a floating frame, with the gap a buyer looks for.
 - [Gallery wall mockups that show how the whole set hangs](https://wallmock.com/gallery-wall-mockup-generator/): Sets of two, three or four on one wall, with even gaps.
 - [WallMock help](https://wallmock.com/help/): Short answers about plans, files, frames, privacy and signing in.
-- [How WallMock works](https://wallmock.com/how-it-works/): From your artwork file to a finished set of listing photos.
+- [Wall art mockup examples for your shop](https://wallmock.com/how-it-works/): Canvas, framed prints and metal prints, side by side, and what Free and paid plans include.
 - [Your artwork stays exactly as you made it](https://wallmock.com/how-wallmock-keeps-your-art-exact/): How we compared 68 placed artworks with their files, and how to test any tool.
-- [Room photos for your wall art, sent straight to your Shopify products](https://wallmock.com/integrations/shopify/): Make room photos and send them to your products.
+- [Room photos for your wall art, sent straight to your Shopify products](https://wallmock.com/integrations/shopify/): Send room photos to your products with an eligible paid plan.
 - [Show how your metal print catches the light](https://wallmock.com/metal-print-mockup/): A frameless aluminum panel in Gloss, High gloss or Matte.
 - [Show the whole panorama on the wall](https://wallmock.com/panoramic-wall-art-mockup/): 2:1 and 3:1 art, whole, above a sofa or a bed.
 - [Poster mockups that show the paper and frame](https://wallmock.com/poster-mockup-generator/): Posters and printables, framed, with a mat or without.
 - [Start free. Pay when your shop needs more photos.](https://wallmock.com/pricing/): What each plan includes, in your currency.
 - [Why I built WallMock](https://wallmock.com/story/): How selling wall art online turned into this tool.
-- [What we have tested, and the files to check it](https://wallmock.com/testing/): Two tests with their original files, and what they cannot show.
+- [What we have tested, and the files to check it](https://wallmock.com/testing/): Three tests, with files you can open, and what they cannot show.
 - [Three artworks, three rooms, nine downloads](https://wallmock.com/testing/three-artwork-collection/): A recorded run with all nine downloads and the source files.
 - [Make a wall art mockup on your phone](https://wallmock.com/wall-art-mockup-app/): One artwork, one room, a finished photo to share.
 - [Wall art mockup examples you can open at full size](https://wallmock.com/wall-art-mockup-examples/): Canvas, frames, mats, metal and panoramas in different rooms.
@@ -64,7 +64,6 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 
 ## Guides
 
-- [How to make 1,000 Etsy wall art mockups in batches](https://wallmock.com/guides/etsy-bulk-listing-wall-art/): Estimate photos, compare queues and inspect a sample collection.
 - [Toplu tablo mockup](https://wallmock.com/tr/toplu-tablo-mockup/): Turkish collection planner and size examples.
 - [Etsy wall-art mockups after the AI update: a practical guide for POD sellers](https://wallmock.com/guides/ai-wall-art-mockup-generator/): What AI mockups do well, what happens to your artwork, and a five-minute check.
 - [Etsy’s AI policy update: a detailed 2026 seller guide](https://wallmock.com/guides/are-ai-mockups-allowed-on-etsy/): Which listings need an unedited photo, what counts as editing, and the dates.
@@ -83,6 +82,7 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [How to photograph artwork for Etsy: the unedited photo, step by step](https://wallmock.com/guides/how-to-photograph-artwork-for-etsy/): Window light, a level phone and no glare: the real photo your listing needs.
 - [How to price framed canvas and framed prints on Etsy](https://wallmock.com/guides/how-to-price-wall-art-on-etsy/): A full sum for one canvas, a price formula, and the 20% sale trap.
 - [How to sell wall art on Etsy: from the first product to steady listings](https://wallmock.com/guides/how-to-sell-wall-art-on-etsy/): One artwork from file to finished listing, then the first month.
+- [How to make 1,000 Etsy wall art mockups in batches](https://wallmock.com/guides/etsy-bulk-listing-wall-art/): Plan 125 listings, review 99- and 1,000-photo tests and download a sample ZIP.
 - [Mockup licenses and commercial use: can you sell with bought or free mockups?](https://wallmock.com/guides/mockup-licences-and-commercial-use/): What a mockup license has to allow, and a message to send when it is vague.
 - [Print on demand metal prints: suppliers, surfaces and listing photos](https://wallmock.com/guides/print-on-demand-metal-prints/): Who ships where, white or silver base, gloss or matte, and the photos.
 - [Print on demand posters and framed posters: paper, frames and listing photos](https://wallmock.com/guides/print-on-demand-posters-and-framed-posters/): Five partners compared on paper, frame, size and how it arrives.
