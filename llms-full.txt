@@ -12,8 +12,8 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - Frame colors: black, white, natural oak, walnut, espresso, gold, silver, and natural wood on floating frames. Paid plans also save frames in your own color (5 on Lite and Pro, 25 on Studio).
 - Rooms: more than 500 curated, digitally staged interiors. Eighteen angled rooms show the art from the side, so the depth of the frame is visible (2 on Lite, all on Pro and Studio, none on Free).
 - Shapes: any, from square to 3:1 panoramas and 1:3 tall pieces. Art is never stretched or cropped to fit a room.
-- Collections: on a computer, every artwork is made in every chosen room that suits its shape: up to 12 artworks at a time with up to 20 rooms each, so at most 240 photos in one run; the next 12 use the same rooms. On a phone it is one artwork in one room at a time.
-- Photo size: 4096 pixels on the long side on every plan.
+- Collections: on a computer, every artwork is made in every chosen room that suits its shape: up to 100 artworks in one run on Studio, 25 on Pro or 12 on Lite, with up to 20 front-facing rooms each. Paid phone queues save smaller ZIP parts. Use a supported desktop browser to save directly to a folder.
+- Photo size: up to 4096 pixels on the long side on every plan. Square crops may be smaller.
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
 - Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
 - Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Existing subscribers keep their price, and existing Pro and Studio subscribers keep unlimited photos, for as long as they stay subscribed. Coming soon, not on sale yet: Business, US$59 a month for 30,000 photos, and connecting your own ChatGPT or Claude on Studio and Business. More photos than that: a custom plan by email, hello@wallmock.com. Current prices and other currencies: https://wallmock.com/pricing/
@@ -29,7 +29,7 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [WallMock is for people with more art to list than time](https://wallmock.com/about/): Who builds WallMock, and how we check what we publish.
 - [A wall art mockup API, in early access](https://wallmock.com/api/): Room photos made from your own system. In early access.
 - [Akshit](https://wallmock.com/authors/ak/): Who is responsible for the guides on this site.
-- [Make listing photos for your whole wall art collection.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, up to 12 designs photographed at a time.
+- [Make listing photos for your whole wall art collection.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, then up to 100 designs in one run on Studio.
 - [Show the frames you make, in rooms people want to live in](https://wallmock.com/business/): For print labs, framers, marketplaces and large art shops.
 - [Canvas mockups, framed or stretched](https://wallmock.com/canvas-print-mockup-generator/): Bare stretched canvas or a floating frame, in the room you choose.
 - [How we write our guides](https://wallmock.com/editorial-policy/): Where facts come from, how AI tools are used and how we fix errors.
@@ -63,6 +63,9 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [WallMock vs WallMockup: similar names, different tools.](https://wallmock.com/compare/wallmock-vs-wallmockup/): Two similar names, two companies, two strengths.
 
 ## Guides
+
+- [How to make 1,000 Etsy wall art mockups in batches](https://wallmock.com/guides/etsy-bulk-listing-wall-art/): Estimate photos, compare queues and inspect a sample collection.
+- [Toplu tablo mockup](https://wallmock.com/tr/toplu-tablo-mockup/): Turkish collection planner and size examples.
 - [Etsy wall-art mockups after the AI update: a practical guide for POD sellers](https://wallmock.com/guides/ai-wall-art-mockup-generator/): What AI mockups do well, what happens to your artwork, and a five-minute check.
 - [Etsy’s AI policy update: a detailed 2026 seller guide](https://wallmock.com/guides/are-ai-mockups-allowed-on-etsy/): Which listings need an unedited photo, what counts as editing, and the dates.
 - [Best print on demand for wall art: which provider for which seller](https://wallmock.com/guides/best-print-on-demand-for-wall-art/): Pick by product, region and largest size, then test one sample properly.
@@ -262,7 +265,7 @@ Write to hello@wallmock.com. When a guide is wrong, we fix it and change its dat
 # Make listing photos for your whole wall art collection.
 https://wallmock.com/bulk-mockup-generator/
 
-Choose your rooms and give each one a frame. Add up to 12 designs at a time, and every design comes out in every room that suits its shape, sorted by artwork and ready to upload. The next 12 use the same rooms.
+Choose your rooms and give each one a frame. Add your designs: up to 100 in one run on Studio, 25 on Pro and 12 on Lite. Every design comes out in every room that suits its shape, sorted by artwork and ready to upload.
 
 ## Three designs, three rooms, nine photos
 
@@ -270,14 +273,14 @@ Read across to see one design in three rooms. Read down to see how the frame, li
 
 ## Count before you start
 
-Designs × rooms = photos. A room that does not suit a shape is skipped, and the app shows the number before anything is made. One run takes up to 12 designs with up to 20 rooms each, so at most 240 photos.
+Designs × rooms = photos. A room that does not suit a shape is skipped, and the app shows the number before anything is made. On a computer, one run takes up to 100 designs on Studio, 25 on Pro or 12 on Lite, with up to 20 front-facing rooms each. Every photo counts toward your monthly photos.
 
 Designs | Rooms | Photos | Runs | Fits in
 
 10 | 5 | 50 | 1 | Lite, a quarter of the month
 40 | 5 | 200 | 4 | Lite, the whole month
-100 | 6 | 600 | 9 | Pro or Studio
-1,000 | 6 | 6,000 | 84 | Studio
+100 | 6 | 600 | 4 or 1 | Pro or Studio
+1,000 | 6 | 6,000 | 10 | Studio
 
 Free makes 10 clean photos every 30 days, enough to test your own files. Pro makes 2,000 a month and Studio 10,000. Plans and prices.
 
@@ -303,7 +306,7 @@ One design, three rooms, and each room gives it the frame you chose there. Set i
 
 ## Then into Printify, Etsy or Shopify
 
-The photos are the part you can do together, 12 designs at a time. Listing them is only partly so:
+The photos are the part you can do together. Listing them is only partly so:
 
 Step | All at once? | How
 
@@ -320,15 +323,15 @@ Printify and Etsy help pages, checked October 29, 2026.
 
 Photoshop and PSD files. You own every detail, and you replace the picture in every file for every design, or build an action that does. Good if you already have templates you love.
 A tool for many products. If wall art is one shelf next to mugs and shirts, MyDesigns makes mockups for many product types and manages the listings too (its pages, checked November 25, 2026).
-A tool with measured rooms. WallMockup sets a print size for each design and takes up to 20 artworks in a run, against 12 here (its pages, checked December 23, 2026). The two compared.
+A tool with measured rooms. WallMockup sets a print size for each design and takes up to 20 artworks in a run (its pages, checked December 23, 2026). WallMock takes up to 100 on Studio, 25 on Pro and 12 on Lite. The two compared.
 
 ## A video for the ones that sell
 
 On Pro and Studio, where your device supports it, you can turn a finished photo into an eight-second video that starts at the frame corner and pulls back to the room. Begin with your best sellers.
 
-## Needs a computer
+## Phone or computer?
 
-On a phone, make one design in one room at a time. For a collection, use a laptop or desktop. Keep WallMock open until your photos are saved.
+Paid plans also support bulk queues on a phone. Download smaller numbered ZIP parts and confirm each one. For a large catalogue, a supported desktop browser can save parts to a folder. Keep WallMock open until your photos are saved.
 
 
 ---
@@ -477,7 +480,7 @@ You do both. Some painters sell originals through a gallery and prints on Etsy. 
 | WallMock | ArtPlacer
 
 Rooms | 500+ curated rooms, 18 of them angled | 2,900+ room mockups on the Basic plan (pricing page; its home page gives another number)
-Many designs at once | Up to 12 artworks in up to 20 rooms you saved, per run | Instant Mockups: up to 3 artworks, 12 rooms per run, Refresh for more
+Many designs at once | Per run, up to 100 artworks on Studio, 25 on Pro or 12 on Lite, each in up to 20 rooms you saved | Instant Mockups: up to 3 artworks, 12 rooms per run, Refresh for more
 Floating frame | Gap shown, eight finishes; width and gap can be set on paid plans | Adjustable gap width
 Canvas sides | Seen in the angled rooms; no choice of color | White, black or mirrored edge
 Size on the wall | Estimated wall scale in 332 rooms | Art placed to scale
@@ -502,7 +505,7 @@ ArtPlacer facts from its own pages, October 26 and 29, 2026. Its gallery plans c
 
 ## Where WallMock is ahead
 
-Count the work. Sixty designs in six rooms are 360 photos, which is a job for Pro. With up to three artworks per run, that is twenty runs, and the rooms come in sets of twelve that the tool picks. WallMock takes up to 12 artworks per run, so it is five runs, all in the six rooms you chose, with the photos sorted by artwork. Next month you add twenty more designs and the rooms are waiting.
+Count the work. Sixty designs in six rooms are 360 photos, which is a job for Pro. With up to three artworks per run, that is twenty runs, and the rooms come in sets of twelve that the tool picks. WallMock takes up to 25 artworks per run on Pro, so it is three runs, or a single run on Studio, all in the six rooms you chose, with the photos sorted by artwork. Next month you add twenty more designs and the rooms are waiting.
 It also hangs sets of two, three or four on one wall and shows metal prints and aluminum frames. Both make videos: WallMock on Pro and Studio, ArtPlacer with 1 or 2 video credits every 30 days on its Artist plans (its pricing page, October 26, 2026).
 
 ## Trying it next to ArtPlacer
@@ -586,7 +589,7 @@ A native Apple app with 3,000+ interiors on Pro, your own room and a camera view
 
 ### WallMock
 
-Floating frame canvas in eight finishes with the gap visible, stretched canvas, framed prints with or without a mat, metal prints and aluminum frames. You choose rooms and frames once, then add up to 12 designs at a time, and each one comes out in all of them. Your artwork is never redrawn, repainted or upscaled by AI. The limits are in the next part.
+Floating frame canvas in eight finishes with the gap visible, stretched canvas, framed prints with or without a mat, metal prints and aluminum frames. You choose rooms and frames once, then add up to 100 designs in one run on Studio, and each one comes out in all of them. Your artwork is never redrawn, repainted or upscaled by AI. The limits are in the next part.
 
 ### WallMockup
 
@@ -602,7 +605,7 @@ Over 1,000 measured rooms, and a print size for each artwork in a run of up to 2
 
 - Half your shop is mugs and shirts.
 
-- You want to make mockups for many designs on your phone. Ours needs a computer for that.
+- You need to save a whole collection directly to a folder on a phone. WallMock uses separate ZIP downloads on phones.
 
 - You want video on the cheapest plan. It starts with Pro.
 
@@ -628,7 +631,7 @@ We read these pages; we did not run a lab test of the tools. "Not stated" means 
 # A Placeit alternative made for wall art sellers.
 https://wallmock.com/compare/placeit-alternative/
 
-Placeit is one subscription for mockups of many kinds of products, plus logos, designs and videos. If you sell art for walls, WallMock does that one job in more depth: your exact artwork in the frame you ship, in 500+ rooms, up to 12 designs in one run.
+Placeit is one subscription for mockups of many kinds of products, plus logos, designs and videos. If you sell art for walls, WallMock does that one job in more depth: your exact artwork in the frame you ship, in 500+ rooms, up to 100 designs in one run on Studio.
 
 ## Stay with Placeit if
 
@@ -644,7 +647,7 @@ Placeit is one subscription for mockups of many kinds of products, plus logos, d
 
 Whatever tool you use, check four things in a wall art template: is it canvas or paper, is there a gap inside the frame, is there a mat, does the shape of the picture survive?
 In WallMock those are products you choose, each with its own edge and shadow. A 3:1 panorama stays 3:1, and nothing in the picture is redrawn.
-The other reason is volume. On the Placeit pages we read, no way to run many designs through many scenes at once is described. In WallMock you save the rooms, add up to 12 designs at a time and download the photos together.
+The other reason is volume. On the Placeit pages we read, no way to run many designs through many scenes at once is described. In WallMock you save the rooms, add up to 100 designs in one run on Studio and get the photos sorted by artwork.
 
 ## The numbers
 
@@ -694,9 +697,9 @@ WallMock lets you make listing photos for a whole collection on Windows or Mac, 
 Device | WallMock | Smartist
 
 Windows PC | Yes | No
-Android phone | Yes, one artwork in one room at a time | "Not yet", says its help center
+Android phone | Yes, including bulk queues on paid plans | "Not yet", says its help center
 Mac | Yes | Yes, as an app
-iPhone | Yes, one artwork in one room at a time | Yes, as an app
+iPhone | Yes, including bulk queues on paid plans | Yes, as an app
 iPad | Yes | Yes, as an app
 
 ## On an Apple device, Smartist has real strengths
@@ -715,7 +718,7 @@ If you own an iPad and visit clients, read this part first.
 
 ## For a shop, WallMock saves the repeating
 
-Smartist's pages describe arranging one wall at a time. They do not say whether many designs can each get their own set of mockups in one go. That is what WallMock is built around. Thirty new designs in six saved rooms are 180 photos in three runs, because one run takes up to 12 designs. That still fits into one month of Lite.
+Smartist's pages describe arranging one wall at a time. They do not say whether many designs can each get their own set of mockups in one go. That is what WallMock is built around. Thirty new designs in six saved rooms are 180 photos: three runs on Lite, two on Pro or one on Studio. That still fits into one month of Lite.
 And it shows the products a print partner ships: canvas in a floating frame with the gap visible, in eight finishes; framed prints with a mat or without; metal prints; slim aluminum frames. Smartist has a Float frame type, custom frames and mats too; its pages do not describe the gap.
 
 ## Price and picture size
@@ -761,7 +764,7 @@ Size on the wall | You enter the size; 332 rooms show it against an estimated wa
 Floating frame canvas | Eight finishes with the gap shown; width, gap and canvas depth can be set on paid plans | Its frame guide lists adjustable width and gap; its canvas guide shows a front view without a floating frame of its own
 Mats | None, or one of five colors | Single or double, on supported frames
 Also shown | Metal prints, slim aluminum frames, your own frame colors | Free title, tag and image crop tools
-Many designs in one run | Up to 12 designs in up to 20 saved rooms, so at most 240 photos | Up to 20 artworks and 100 previews in total; print size set per artwork
+Many designs in one run | 12 designs per regular batch, desktop queues of 25 on Pro or 100 on Studio, up to 20 compatible front-facing rooms | Up to 20 artworks and 100 previews in total; print size set per artwork
 Sets on one wall | Two, three or four, on paid plans | Gallery walls for sets and bundles
 Free | 10 clean 4K photos every 30 days, for as long as you like | 7-day trial, up to 10 exports in 24 hours
 Price | Lite $9 a month or $79 a year for 200 photos a month; Pro $19 or $179; Studio $29 or $279 | Pro Monthly $4.99, exports not capped; 100 credits for $5.99 once
@@ -772,7 +775,7 @@ WallMockup's own pages, read December 23, 2026.
 
 - "How big is it really?" is your most common message. Measured rooms answer that better than our estimate does.
 
-- Your designs come in different print sizes. You can set one for each artwork before the run, and a run takes up to 20 artworks against 12 here.
+- Your designs come in different print sizes. You can set one for each artwork before the run. A run there takes up to 20 artworks, more than the 12 on our Lite plan; our Pro takes 25 and our Studio 100.
 
 - You want to spend as little as possible. $4.99 against $9 or $19 is a clear difference.
 
@@ -872,7 +875,7 @@ Etsy takes up to 20 photos and 2 videos in one listing. You do not need all 20. 
 
 - Heart the rooms that suit your shop and choose the frame you ship.
 
-- Add the artwork, check the preview and download. The photos are 4096 pixels on the long side; Etsy recommends at least 2000 on the short one.
+- Add the artwork, check the preview and download. The photos are up to 4096 pixels on the long side; Etsy recommends at least 2000 on the short one.
 
 - Open the listing on Etsy, drop the photos in and drag the best one to the front.
 
@@ -923,9 +926,9 @@ Choose floating frame canvas, stretched canvas, framed print with or without a m
 
 Compare black, white, oak, walnut, espresso, gold and silver, plus natural wood on floating frames. Choose an angled room to show buyers the depth of the frame and the shadow it casts. On paid plans you can also save frames in your own color and thickness to get close to your supplier's: five on Lite and Pro, 25 on Studio. See every finish up close.
 
-## Whole collections, 12 designs at a time
+## Whole collections, up to 100 designs in one run
 
-Heart your rooms once. Add up to 12 artworks at a time, and each one comes out in every room that suits its shape, in the frame you chose for that room, sorted by artwork. With 20 rooms that is 240 photos in one run. How a collection run works.
+Heart your rooms once. Add up to 100 artworks in one run on Studio, 25 on Pro or 12 on Lite, and each one comes out in every room that suits its shape, in the frame you chose for that room, sorted by artwork. For example, 25 artworks in 8 rooms that suit them make 200 photos. How a collection run works.
 
 ## Ready for the listing
 
@@ -1121,7 +1124,7 @@ A 5 mm gap and a 12 mm gap look like two different frames, so set it once and sa
 
 - Click through the rooms and heart the ones you want to keep.
 
-- Download the photos: 4096 pixels on the long side, with your artwork exactly as you uploaded it.
+- Download the photos: up to 4096 pixels on the long side, with your artwork exactly as you uploaded it.
 
 With several designs, add them together and every one comes out in every room you kept. How a collection run works.
 
@@ -1222,7 +1225,7 @@ No. We make listing photos for people who sell wall art. wallmock.app is a separ
 
 ### What files can I upload?
 
-JPEG, PNG or WebP, up to 12 files at a time. Use the file you send to your printer. Any shape works, from square to a 3:1 panorama and a 1:3 tall piece, and it is never stretched or cropped to fit a room.
+JPEG, PNG or WebP, up to 12 files at a time, or up to 100 in the Bulk queue on Studio. Use the file you send to your printer. Any shape works, from square to a 3:1 panorama and a 1:3 tall piece, and it is never stretched or cropped to fit a room.
 
 ### Does WallMock change my artwork?
 
@@ -1251,11 +1254,11 @@ On every paid plan, WallMock looks at what an artwork shows and puts the 50 room
 
 ### Can I make photos for a whole collection at once?
 
-Yes, on a computer. Heart the rooms you want, choose a frame for each, and add up to 12 artworks at a time, in up to 20 rooms each. You download the photos together, sorted by artwork, and the next 12 use the same rooms. How the collection run works. On a phone you make one artwork in one room at a time.
+Yes, with a paid plan. On a computer, heart the rooms you want, choose a frame for each, and add up to 12 artworks at a time, in up to 20 rooms each. For bigger collections, open Bulk queue in Favourites: one run takes up to 25 artworks on Pro and 100 on Studio. The photos come sorted by artwork. How the collection run works. On a phone, choose Bulk queue for several designs. Save and confirm each ZIP part.
 
 ### How large are the photos?
 
-4096 pixels on the long side, on every plan. Etsy recommends at least 2000 pixels on the shortest side, so there is room to crop.
+Up to 4096 pixels on the long side on every plan. Square crops may be smaller. Etsy recommends at least 2000 pixels on the shortest side, so there is room to crop.
 
 ### Can I see my art on my own wall?
 
@@ -1293,7 +1296,7 @@ Choose your rooms and frames once. After that, every new artwork comes out as a 
 
 ## 1. Add your artwork
 
-Drop in one file, or up to 12 at a time: JPEG, PNG or WebP, any shape from square to a 3:1 panorama. Use the same file you send to your printer. WallMock never redraws it.
+Drop in one file or a whole collection, up to 100 in one run on Studio: JPEG, PNG or WebP, any shape from square to a 3:1 panorama. Use the same file you send to your printer. WallMock never redraws it.
 
 ## 2. Heart the rooms you like
 
@@ -1305,7 +1308,7 @@ Every favorite has its own frame: a walnut floating frame in the living room, a 
 
 ## 4. Download everything together
 
-One button makes each artwork in every room you picked that suits its shape. The photos are 4096 pixels on the long side, sorted by artwork, without a watermark. What you saw in the preview is what you download.
+One button makes each artwork in every room you picked that suits its shape. The photos are up to 4096 pixels on the long side, sorted by artwork, without a watermark. What you saw in the preview is what you download.
 
 ## 5. Put them in your listing
 
@@ -1317,7 +1320,7 @@ Your rooms and frames are still there. Add the new artworks, check the previews,
 
 ## Good to know
 
-- Whole collections need a computer. On a phone you make one artwork in one room at a time.
+- Paid plans include Bulk queue on phones and computers. On phones, check each ZIP as it arrives. A supported desktop browser can save the parts to a folder.
 
 - Your originals are not stored in your account. Download your photos before you close or refresh the page.
 
@@ -1455,7 +1458,7 @@ The aluminum frame comes in black, gold and silver, with a mat or without. At ab
 
 - Download the photos in 4K.
 
-Metal prints and aluminum frames are on every plan. More designs take the same four steps, up to 12 at a time: see a collection run.
+Metal prints and aluminum frames are on every plan. More designs take the same four steps, up to 100 in one run on Studio: see a collection run.
 
 ## Check these before you list
 
@@ -1563,7 +1566,7 @@ Pairs and trios sell as a set only if the photo shows them as one. On Lite, Pro 
 
 - Heart the rooms you like and download the photos in 4K.
 
-These four steps are on every plan. Many posters go faster together, up to 12 at a time: whole collections.
+These four steps are on every plan. Many posters go faster together, up to 100 in one run on Studio: whole collections.
 
 
 ---
@@ -1639,7 +1642,7 @@ These rooms show your artwork from the side, so buyers see the depth of the fram
 
 - Black, white, oak, walnut, espresso, gold and silver, plus natural wood for floating frames.
 
-- Up to 12 artworks at a time, each in up to 20 rooms you picked.
+- Up to 12 artworks at a time, each in up to 20 rooms you picked. On a computer, the Bulk queue takes up to 25 in one run on Pro and 100 on Studio.
 
 ## Prices by currency
 
@@ -1778,7 +1781,7 @@ The artworks were a portrait (2:3), a landscape (3:2) and a square. Before we pr
 
 ## What it does not tell you
 
-This was one small run on one computer, recorded when free downloads were 1024 pixels on the long side; today they are 4096. It says nothing about very large collections, phones or your supplier's frames.
+This was one small run on one computer, recorded when free downloads were 1024 pixels on the long side; today they are up to 4096. It says nothing about very large collections, phones or your supplier's frames.
 
 ## Repeat it with your own art
 
@@ -1800,7 +1803,7 @@ On iPhone or Android, add one artwork, choose a room and a frame, then share the
 
 - Pick the product and the finish. Canvas, framed print, metal print or aluminum frame. Size and position are set for you, and you can move them.
 
-- Tap Generate, then Share or Download. The photo is 4096 pixels on the long side.
+- Tap Generate, then Share or Download. The photo is up to 4096 pixels on the long side.
 
 ## Put it next to your other apps
 
@@ -1823,9 +1826,9 @@ Finished a painting at nine in the evening? Photograph it or export the file, ha
 You want | Phone | Computer
 
 One photo to share | Yes | Yes
-Many designs in many rooms | No, one artwork in one room at a time | Yes, up to 12 designs at a time
-Pairs, trios, sets of four | No | Yes, on paid plans
-Listing kit with crops and alt text | No | Yes, on paid plans
+Many designs in many rooms | Yes, paid queues save smaller ZIP parts | Yes, up to 100 designs in one run on Studio
+Pairs, trios, sets of four | Yes, on paid plans | Yes, on paid plans
+Save a queue straight to a folder | Download ZIP parts instead | Yes, in supported browsers
 
 It is one account for both. Start with Google or an email code, and your plan works on the phone and on the computer.
 
@@ -2643,7 +2646,7 @@ Someone buying for a parent cannot walk over and measure the wall. Three things 
 
 - Pick one seasonal room for upright art and one for wide art, plus a warm, ordinary room for shapes that fit neither.
 
-- Make the pictures together, up to 12 designs at a time, with the same frame as the other photos in the listing.
+- Make the pictures together, up to 100 designs in one run on Studio, with the same frame as the other photos in the listing.
 
 - Name them so next year is easy: birch-fog_christmas.jpg.
 
@@ -3407,7 +3410,7 @@ Count before you start, because the count picks the plan:
 
 - Test three designs: the palest, the darkest and the most colorful. A pale print that vanishes on a white wall shows up now, not after 240 photos.
 
-- Run the collection. In WallMock you heart the rooms, pick the product and frame, add the files, up to 12 designs at a time, and every design comes out in every room. This needs a computer; on a phone you make one artwork in one room at a time. A room that does not suit a shape says so and never stretches the art.
+- Run the collection. In WallMock you heart the rooms, pick the product and frame, add the files, up to 100 designs in one run on Studio, and every design comes out in every room. A computer is convenient for a large collection. Paid phone queues save the photos in smaller ZIP parts. A room that does not suit a shape says so and never stretches the art.
 
 - Download before you close the page. Results belong to the session. You get a ZIP per artwork, or one for the whole run.
 

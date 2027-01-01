@@ -24,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WallMock","item":"https://wallmock.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://wallmock.com/tools/"},{"@type":"ListItem","position":3,"name":"Aspect ratio calculator for prints","item":"https://wallmock.com/tools/aspect-ratio-calculator/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Aspect ratio calculator for prints","url":"https://wallmock.com/tools/aspect-ratio-calculator/","description":"Type 24x36, A4 or 4000 x 6000, or open your image. See the ratio, the print sizes that fit with nothing cut off, and how much every other size would crop.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://wallmock.com/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What ratio is 24 × 36?","acceptedAnswer":{"@type":"Answer","text":"2:3, the same shape as 8 × 12, 12 × 18, 16 × 24 and 20 × 30 inches. At 300 DPI it needs a file of 7200 × 10800 pixels."}},{"@type":"Question","name":"What ratio is 11 × 14?","acceptedAnswer":{"@type":"Answer","text":"11:14. It is close to 4:5 but not the same, so an 8 × 10 file loses 1.8% of its width at 11 × 14. The only other common size with this shape is 22 × 28 inches."}},{"@type":"Question","name":"Is A4 the same as 2:3?","acceptedAnswer":{"@type":"Answer","text":"No. Every A size is 1:1.414 and 2:3 is 1:1.5. A 2:3 file printed on A4 loses 5.7% of its height."}},{"@type":"Question","name":"Does the unit change the ratio?","acceptedAnswer":{"@type":"Answer","text":"No. 4000 × 6000 pixels, 12 × 18 inches and 40 × 60 cm are all 2:3."}}]}</script>
+<link rel="stylesheet" href="/shape-7.css?v=1">
 </head>
 <body class="p7">
 <a class="skip" href="#main">Skip to content</a>
@@ -53,6 +54,7 @@
 <div class="f7"><span class="lab7">Same shape at another size</span><div class="row7"><input type="text" inputmode="decimal" id="ar-new" value="16" autocomplete="off" aria-label="New side"><select id="ar-side" aria-label="Which side is that"><option value="wide">wide</option><option value="high">high</option></select></div><output class="ok7" id="ar-other" for="ar-new ar-side">16 wide × 24 high</output></div>
 </div>
 </form>
+<aside class="see7" id="sp-example"><img id="sp-photo" data-photo="shape-tall-2x3" src="/assets/p7/shape-tall-2x3-640.webp" srcset="/assets/p7/shape-tall-2x3-640.webp 640w, /assets/p7/shape-tall-2x3-960.webp 960w" sizes="(max-width:760px) 90vw,300px" alt="2:3 portrait print displayed on a wall" loading="lazy" width="640" height="801"><div><h2>How does that shape look on a wall?</h2><p id="sp-words" aria-live="polite">2:3 portrait print.</p><p id="sp-scale">A 24 × 36 print has the same proportions as a 12 × 18. The larger one takes up four times the wall area. This example shows shape only.</p><a href="/frame-mockup-generator/">See framed prints in rooms</a> · <a href="https://app.wallmock.com/?src=site-tools-aspect-ratio-calculator">Try your own print</a></div></aside>
 </div></div><div class="wrap plain body" style="margin-top:64px">
 <h2 id="ratios">Print ratios and the sizes in each</h2>
 <p>A file prints at every size in its own row with nothing lost. Order a size from another row and part of the picture goes. Sideways art uses the same rows turned around: 3:2, 5:4, 3:1.</p>
@@ -84,7 +86,7 @@
 <tr><td>A4</td><td>50×70&nbsp;cm (5:7)</td><td>1%</td></tr>
 </tbody></table></div>
 <p>One or two percent is harmless for most pictures, but not for a border or a signature on the edge. At 5.7%, a 2:3 picture printed on A4 loses 1.8 cm (0.7 in) of its height, which is enough to clip a signature. Make a separate crop for each shape with the <a href="/tools/printable-size-pack/">printable size pack maker</a> and look at every one.</p>
-<aside class="cta7"><img src="/assets/p7/shape-wide-3x1-960.webp" srcset="/assets/p7/shape-wide-3x1-640.webp 640w, /assets/p7/shape-wide-3x1-960.webp 960w, /assets/p7/shape-wide-3x1-1600.webp 1600w" sizes="(max-width:760px) calc(100vw - 32px), 440px" width="1600" height="1198" alt="Wide 3:1 beach painting in a white floating frame above a long cream sofa" loading="lazy" decoding="async"><div><h2>Now show it on a wall</h2><p>WallMock takes your file in the shape it has. A 3:1 panorama stays 3:1 and a square stays square, in every room and every frame, with nothing cropped and nothing redrawn.</p><p class="cta-row"><a class="btn" href="https://app.wallmock.com/try?src=site-tools-aspect-ratio-calculator">Try it with your art</a></p></div></aside>
+
 
 <h2 id="screens">Camera and screen sizes</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
@@ -109,5 +111,6 @@
 </div></footer>
 <script type="module" src="/assets/tools/aspect-ratio-calculator.js?v=7"></script>
 <script>(function(){try{var K="wm-utm",s=sessionStorage,u=JSON.parse(s.getItem(K)||"null");if(!u){u={};new URLSearchParams(location.search).forEach(function(v,n){if((/^utm_(source|medium|campaign|term|content)$/.test(n)&&/^[\w .~-]{1,100}$/.test(v)||/^(gclid|gbraid|wbraid)$/.test(n)&&/^[A-Za-z0-9_-]{20,200}$/.test(v)))u[n]=v});if(Object.keys(u).length)s.setItem(K,JSON.stringify(u))}var k=Object.keys(u);if(!k.length)return;document.querySelectorAll('a[href^="https://app.wallmock.com"]').forEach(function(a){var x=new URL(a.href);k.forEach(function(n){if(!x.searchParams.has(n))x.searchParams.set(n,u[n])});a.href=x.toString()})}catch(e){}})()</script>
+<script type="module" src="/assets/tools/shape-photo.js?v=1"></script>
 </body>
 </html>

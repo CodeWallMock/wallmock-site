@@ -1,0 +1,7 @@
+/* Aspect ratio calculator only: the finished photo under the answer. */
+.see7{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:center;border-top:1px solid var(--line);margin:0;padding:28px}
+.see7 img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;background:var(--soft)}
+.p7 .see7 h2{font-size:26px;line-height:1.2;margin:0 0 8px}.p7 .see7 p{margin:0 0 14px;max-width:52ch}.p7 .see7 #sp-words{color:var(--muted);min-height:1.55em}.p7 .see7 .cta-row{margin:0}
+@media (max-width:760px){.see7{grid-template-columns:minmax(0,1fr)}.p7 .see7 #sp-words{min-height:3.1em}}
+.see7[hidden]{display:none}
+.see7 img{object-fit:contain}

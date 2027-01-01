@@ -12,8 +12,8 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - Frame colors: black, white, natural oak, walnut, espresso, gold, silver, and natural wood on floating frames. Paid plans also save frames in your own color (5 on Lite and Pro, 25 on Studio).
 - Rooms: more than 500 curated, digitally staged interiors. Eighteen angled rooms show the art from the side, so the depth of the frame is visible (2 on Lite, all on Pro and Studio, none on Free).
 - Shapes: any, from square to 3:1 panoramas and 1:3 tall pieces. Art is never stretched or cropped to fit a room.
-- Collections: on a computer, every artwork is made in every chosen room that suits its shape: up to 12 artworks at a time with up to 20 rooms each, so at most 240 photos in one run; the next 12 use the same rooms. On a phone it is one artwork in one room at a time.
-- Photo size: 4096 pixels on the long side on every plan.
+- Collections: on a computer, every artwork is made in every chosen room that suits its shape: up to 100 artworks in one run on Studio, 25 on Pro or 12 on Lite, with up to 20 front-facing rooms each. Paid phone queues save smaller ZIP parts. Use a supported desktop browser to save directly to a folder.
+- Photo size: up to 4096 pixels on the long side on every plan. Square crops may be smaller.
 - Paid plans also include sets of 2, 3 or 4, listing kits (crops, alt text, checklist) and room suggestions based on what the artwork shows. Pro and Studio add short listing videos.
 - Free: no card, 50 previews and 10 clean photos every 30 days. The first 10 photos can use any room except the angled ones; after that, 8 rooms.
 - Prices for new subscribers (since December 26, 2026): Lite US$9 a month or US$79 a year (200 photos a month), Pro US$19 or US$179 (2,000 photos a month), Studio US$29 or US$279 (10,000 photos a month, for bulk sellers). Existing subscribers keep their price, and existing Pro and Studio subscribers keep unlimited photos, for as long as they stay subscribed. Coming soon, not on sale yet: Business, US$59 a month for 30,000 photos, and connecting your own ChatGPT or Claude on Studio and Business. More photos than that: a custom plan by email, hello@wallmock.com. Current prices and other currencies: https://wallmock.com/pricing/
@@ -29,7 +29,7 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [WallMock is for people with more art to list than time](https://wallmock.com/about/): Who builds WallMock, and how we check what we publish.
 - [A wall art mockup API, in early access](https://wallmock.com/api/): Room photos made from your own system. In early access.
 - [Akshit](https://wallmock.com/authors/ak/): Who is responsible for the guides on this site.
-- [Make listing photos for your whole wall art collection.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, up to 12 designs photographed at a time.
+- [Make listing photos for your whole wall art collection.](https://wallmock.com/bulk-mockup-generator/): Rooms and frames chosen once, then up to 100 designs in one run on Studio.
 - [Show the frames you make, in rooms people want to live in](https://wallmock.com/business/): For print labs, framers, marketplaces and large art shops.
 - [Canvas mockups, framed or stretched](https://wallmock.com/canvas-print-mockup-generator/): Bare stretched canvas or a floating frame, in the room you choose.
 - [How we write our guides](https://wallmock.com/editorial-policy/): Where facts come from, how AI tools are used and how we fix errors.
@@ -63,6 +63,9 @@ Open WallMock at https://app.wallmock.com or try it without an account at https:
 - [WallMock vs WallMockup: similar names, different tools.](https://wallmock.com/compare/wallmock-vs-wallmockup/): Two similar names, two companies, two strengths.
 
 ## Guides
+
+- [How to make 1,000 Etsy wall art mockups in batches](https://wallmock.com/guides/etsy-bulk-listing-wall-art/): Estimate photos, compare queues and inspect a sample collection.
+- [Toplu tablo mockup](https://wallmock.com/tr/toplu-tablo-mockup/): Turkish collection planner and size examples.
 - [Etsy wall-art mockups after the AI update: a practical guide for POD sellers](https://wallmock.com/guides/ai-wall-art-mockup-generator/): What AI mockups do well, what happens to your artwork, and a five-minute check.
 - [Etsy’s AI policy update: a detailed 2026 seller guide](https://wallmock.com/guides/are-ai-mockups-allowed-on-etsy/): Which listings need an unedited photo, what counts as editing, and the dates.
 - [Best print on demand for wall art: which provider for which seller](https://wallmock.com/guides/best-print-on-demand-for-wall-art/): Pick by product, region and largest size, then test one sample properly.

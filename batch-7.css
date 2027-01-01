@@ -1,0 +1,36 @@
+/* The Etsy batch guide only. Loads after /site.css and /pages-7.css and touches nothing outside .batch7. */
+.batch7 .crumb{margin-bottom:34px}
+.batch7 .hero7{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:32px 6%;align-items:center}
+.batch7 .hero7 h1{font-size:clamp(38px,4.55vw,64px);line-height:1.05;letter-spacing:-.03em;max-width:none;margin:0 0 18px;text-wrap:balance}
+.batch7 .hero7 .short{font-size:19px;margin:0 0 24px}
+.batch7 .hero7 .cta-row{margin:0}
+.batch7 .free7{font-size:15px;line-height:22px;margin:12px 0 0;max-width:56ch}
+.batch7 .six7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0}
+.batch7 .six7 img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.batch7 .six7 figcaption{grid-column:1/-1;text-align:center;font-size:15px;line-height:22px;color:var(--muted);margin:0}
+.batch7 .count7{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 6%;align-items:start;border-top:1px solid var(--line);margin-top:56px;padding:40px 0 48px}
+.batch7 .count7 h2,.batch7 .read7>h2{font-size:clamp(28px,2.9vw,40px);line-height:1.1;letter-spacing:-.022em;margin:0 0 16px;text-wrap:balance}
+.batch7 .count7 p{max-width:56ch;margin:0}
+.batch7 .sum7{background:var(--soft);padding:24px 28px}
+.batch7 .pair7{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.batch7 .sum7 label{font-size:16px;line-height:22px;font-weight:600;display:block}
+.batch7 .sum7 input{appearance:none;-webkit-appearance:none;-moz-appearance:textfield;display:block;width:100%;min-height:48px;margin-top:6px;padding:8px 12px;border:1px solid #6d7d7b;border-radius:0;background:var(--paper);color:var(--ink);font:400 18px/24px var(--sans);font-variant-numeric:tabular-nums}
+.batch7 .sum7 input::-webkit-inner-spin-button{appearance:none;-webkit-appearance:none}
+.batch7 .sum7 input:focus-visible{outline:3px solid #557422;outline-offset:2px}
+.batch7 .sum7 [aria-invalid=true]{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.batch7 .sum7 output{display:block;min-height:60px;font-size:25px;line-height:30px;letter-spacing:-.02em;font-weight:600;margin:18px 0 4px;font-variant-numeric:tabular-nums}
+.batch7 .sum7 output.bad7{font-size:18px;line-height:26px;letter-spacing:0;color:var(--bad)}
+.batch7 .sum7 small{display:block;font-size:15px;line-height:22px;color:var(--muted)}
+.batch7 .read7{max-width:740px;margin:0 auto;border-top:1px solid var(--line);padding:48px 0 24px}
+.batch7 .read7>h2{margin-top:56px;scroll-margin-top:24px}.batch7 .read7>h2:first-child{margin-top:0}
+.batch7 .read7 h3{font:600 19px/27px var(--sans);letter-spacing:0;margin:32px 0 6px}
+.batch7 .read7 p{margin:0 0 18px;text-wrap:pretty}.batch7 .read7 :is(ul,ol){margin:0 0 20px;padding-left:22px}.batch7 .read7 li{margin:0 0 8px;padding-left:4px}.batch7 .read7 li::marker{color:var(--muted)}
+.batch7 .sheet7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 32px}
+@media (min-width:1060px){.batch7 .sheet7{margin-left:-105px;margin-right:-105px;gap:16px}}
+.batch7 .sheet7 figure{margin:0}.batch7 .sheet7 img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.batch7 .sheet7 figcaption{font-size:15px;line-height:21px;margin:8px 0 0;color:var(--ink-2)}.batch7 .sheet7 strong{display:block;color:var(--ink)}
+@media (max-width:860px){
+.batch7 .hero7,.batch7 .count7{grid-template-columns:minmax(0,1fr)}.batch7 .count7{margin-top:40px;padding:32px 0 36px}
+.batch7 .sheet7{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.batch7 .read7{padding-top:36px}.batch7 .read7>h2{margin-top:44px}
+}
+@media (max-width:480px){.batch7 .sum7{padding:18px 16px}.batch7 .pair7{gap:12px}.batch7 .hero7 .short{font-size:18px}}
