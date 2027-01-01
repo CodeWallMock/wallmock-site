@@ -1792,7 +1792,7 @@ The rooms are curated, digitally staged interiors. How we check that the artwork
 # What's new in WallMock
 https://wallmock.com/whats-new/
 
-The latest is WallMock 7.2: nine new angled rooms with smooth walls and neatly made beds. WallMock 7 brought the angled rooms themselves and frames that look more real in every room.
+WallMock 7.2 added nine angled rooms with smooth walls and neatly made beds. WallMock 7 brought the angled rooms themselves and frames that look more real in every room.
 
 ## WallMock 7.2: December 26, 2026
 
@@ -3516,7 +3516,7 @@ Designs | Rooms for each | Photos | What this is
 
 ### What happened when we tested 125 designs?
 
-On January 1, 2027 we tested two separate Studio queues in WallMock 7.3.2 in Chrome on a computer. We used 125 numbered test designs, eight compatible rooms and 2K square downloads. The 25-design queue saved 200 JPEGs. The 100-design queue saved 800. We opened all 1,000 images and checked each design against the eight room names.
+On January 1, 2027 we tested two separate Studio queues in WallMock 7.3.2 in Chrome on a computer. We used 125 numbered test designs, eight compatible rooms and 2K square downloads. The 25-design queue saved 200 JPEGs. The 100-design queue saved 800. Across 17 ZIP parts, we opened all 1,000 images and checked each design against the eight room names.
 
 This was a controlled test with automatic folder saving. It measures delivered image files. It does not include listing, upload or review time.
 
