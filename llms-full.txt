@@ -1318,7 +1318,7 @@ Take the Shopify app if you want photos on your products without downloading and
 
 - It can edit products, because that is how photos get onto them.
 - It reads the store owner's name, email address, phone number and physical address, as Shopify lists them, and uses the sign-in and email to open your account.
-- It does not delete photos, and it does not change your artwork.
+- It never changes or removes a product photo by itself, and it does not change your artwork.
 
 ## If a print-on-demand app manages your products
 
